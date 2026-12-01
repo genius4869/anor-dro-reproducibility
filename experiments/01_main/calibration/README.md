@@ -1,0 +1,59 @@
+# Main-experiment AD, AM and single-source DRO calibration
+
+This directory contains the current paper's final exact-LP calibration inputs and score records. It is independent of the formal test samples. The frozen output consumed by the experiment is `data/main/frozen_dro_parameters.json`.
+
+## Design and selection
+
+Calibration uses five equally weighted cases at the cost ratio `alpha=0.6`:
+
+1. Uniform demand, zero shift.
+2. Normal demand, shift 0.30, direction -1.
+3. Normal demand, shift 0.30, direction +1.
+4. Lognormal demand, shift 0.30, direction -1.
+5. Lognormal demand, shift 0.30, direction +1.
+
+Each case has 30 independent information instances with 15 platform and 10 retailer observations. Coarse and fine stages use separate fixed random streams, giving 150 instances per stage and ten saved NPZ files. `design.json` contains the original seed, distribution, source-shift and cost settings. Normal source and target laws are lower-truncated at zero, with no upper truncation. The optimization support endpoint is `max(200, largest source observation)`.
+
+Each candidate is scored by the equal average of the five case mean regrets, using the exact conditional target cost. Candidates with any unresolved solver failure cannot be selected. The original score ordering is mean regret, maximum case mean regret, average case 95th-percentile regret, and maximum trial regret. The absolute mean-regret tie tolerance is `1e-10`: if the original reference configuration is present in the current grid's tied optimum set, retain it; otherwise use that score ordering. `tie_reference_parameters.json` is the fixed historical tie reference, not a test-data selection rule.
+
+The original **targeted** coarse and fine grids are preserved in the executable `candidate_grid` function. Fine grids are generated around the newly selected coarse-stage winners. AD keeps platform/retailer repair weights 3:1 throughout. AM retains the original targeted weight candidates. The archived grids contain:
+
+| Model | Coarse candidates | Fine candidates |
+|---|---:|---:|
+| AD | 36 | 105 |
+| AM | 36 | 162 |
+| DRO-S | 8 | 11 |
+
+The final frozen settings are AD radius multipliers `(0.10,0.24)` with budget multiplier `1.1`; AM retailer/mean-interval multipliers `(0.20,0.75)`, weights `(0.5,1)` and multiplier `1.0`; and DRO-S radius multiplier `0.25`. Numerical score ties can depend on solver/library versions, especially the essentially tied single-source radius choices; the archived configuration is retained as the manuscript's formal input.
+
+## Commands
+
+The module is `main_experiments.dro_calibration` under the repository's `src` directory. From the repository root, set `PYTHONPATH=src`, then run:
+
+```sh
+python -m main_experiments.dro_calibration verify
+python -m main_experiments.dro_calibration smoke
+python -m main_experiments.dro_calibration calibrate --workers 4
+```
+
+For PowerShell, the environment setting is `$env:PYTHONPATH = "src"`; for a POSIX shell it is `export PYTHONPATH=src`. The experiment's unified entry point also invokes this module.
+
+- `verify` reconstructs all ten random-stream sample files exactly, regenerates both archived candidate grids, repeats selection from the archived candidate scores, and checks the resulting parameters against the manuscript's frozen configuration.
+- `smoke` resolves the first and last information instance from each of the five fine-stage cases at each model's final parameters: 30 decisions in total. It compares them with `selected_trials/` and independently checks each robust objective against its probability LP.
+- `calibrate` executes both complete grids, using exact node LPs and the original selection rule. It records every candidate's 150 decisions, costs, regret, objective values, failure information and timing, followed by scores and selected parameters. This full search is substantially more expensive than the verification commands.
+
+The default destination is `experiments/01_main/outputs/dro_calibration/`; `--output PATH` selects another directory. The command refuses output destinations inside archived data, calibration inputs, reference or results. It never replaces the formal frozen parameter file. A freshly repeated search writes `recalibrated_parameters.json` and reports whether it matches the archived settings.
+
+## Files
+
+- `samples/`: ten original NPZ files, with `platform` and `retailer` arrays.
+- `coarse_candidates.csv`, `fine_candidates.csv`: full original candidate grids and IDs.
+- `coarse_scores.csv`, `fine_scores.csv`: final exact-LP scores for all candidates.
+- `coarse_selected.csv`, `fine_selected.csv`: selected candidates and tie diagnostics.
+- `selected_trials/`: 150 original exact-LP decisions for each final candidate, used by the smoke check.
+- `design.json`: original calibration sampling and evaluation configuration.
+- `tie_reference_parameters.json`: historical reference used by the declared tie rule.
+
+The original full candidate trial files can be regenerated by `calibrate`; they are not duplicated in this compact package. All required calibration samples and candidate aggregate scores are included. SAA-D weight calibration and the separately calibrated Wasserstein baselines have their own workflows and are not reselected by this command.
+
+中文说明：这里保留主实验最终精确LP校准的原粗细搜索、10份固定样本、完整候选评分及最终候选逐实例记录。verify复核网格、种子和选参；smoke重算30条并作概率LP核验；calibrate完整重新校准，输出另存，不覆盖论文参数。

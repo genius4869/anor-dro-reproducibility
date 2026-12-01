@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "table9_cells_matched": 60,
+  "manuscript_paired_intervals_matched": 3,
+  "manuscript_order_pairs_matched": 3,
+  "overall_mean_regret_percent": {
+    "AD": 3.4986578328688687,
+    "AM": 8.732520240909047,
+    "SAA_D": 3.4331726892692678,
+    "DRO_S": 12.262629736187943,
+    "ONLINE_SHARED": 7.273092902618296
+  },
+  "conflict_instances": 729
+}

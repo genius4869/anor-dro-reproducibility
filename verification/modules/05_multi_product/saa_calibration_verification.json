@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "candidates": 10201,
+  "max_score_difference": 0.0,
+  "selected_weights": [
+    0.76,
+    0.87
+  ]
+}

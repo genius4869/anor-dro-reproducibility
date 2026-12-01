@@ -1,0 +1,32 @@
+{
+  "group_id": "NR10",
+  "nr": 10,
+  "model": "AD",
+  "params": [
+    0.0,
+    0.664667087311,
+    2.106999604329,
+    1.151203932445
+  ],
+  "score": 0.05416222133065899,
+  "n": 400,
+  "baseline_params": {
+    "original": [
+      0.08,
+      0.32,
+      3.0,
+      1.1
+    ]
+  },
+  "baseline_scores": {
+    "original": 0.05434481084158837
+  },
+  "baseline_failures": {
+    "original": 0
+  },
+  "original_score": 0.05434481084158837,
+  "saa_score": 0.06773097278581255,
+  "coarse_candidates": 832,
+  "full_candidates": 34,
+  "failed_candidates": 0
+}

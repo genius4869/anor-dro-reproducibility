@@ -1,0 +1,2870 @@
+[
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\03_理论与核验\\求解器快照\\supplement_exact_solvers.py",
+    "sha256": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+    "target": "src\\main_experiments\\exact_solvers.py",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\exact_calibration.py",
+    "sha256": "ed5dddcaff8cd2d04925ed4157ac8fb0b7873de5b6ec6ff63636645d2d3bb4b2",
+    "target": null,
+    "operation": "selected functions, equations unchanged; imports and paths adapted"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\02_SAAD校准\\recalibrate_saad.py",
+    "sha256": "c06e260ae76322b2b40e626707267b92621b9212e004e33639c1146adb0f6d90",
+    "target": null,
+    "operation": "selected functions, equations unchanged; imports and paths adapted"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\代码\\evaluate_exact.py",
+    "sha256": "0b0c023609f376a6a39080ae5d75ddbb2a64df566aeaaa52036950a70019063a",
+    "target": null,
+    "operation": "selected functions, equations unchanged; imports and paths adapted"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\代码\\retry_am_boundary.py",
+    "sha256": "b3c824b430c0d25b1e329f40c8556f1a81c74806afd291a8e199e7490419c234",
+    "target": null,
+    "operation": "selected functions, equations unchanged; imports and paths adapted"
+  },
+  {
+    "source": "D-DRO for Newsvendor\\run_adaptive_experiments.py",
+    "sha256": "403b6172a2d45e5fe53956ab88106dd8d0481c815e1bb620c5165425e32b606e",
+    "target": null,
+    "operation": "selected functions, equations unchanged; imports and paths adapted"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\精确LP重校准_全部逐实例结果.csv",
+    "sha256": "c53606b152e51c5947f627a212f96d44f5f085667a0257ee3029be619d29aa12",
+    "target": "data\\main\\final_results.csv.gz",
+    "operation": "select final manuscript conditions/models and current fields only"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\conditions.json",
+    "sha256": "e4dacffff33f3fe7357fe96f67f2de1f5583a3da44815096b480089045723781",
+    "target": "data\\main\\conditions.json",
+    "operation": "exclude superseded separate main experiment"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\随机数种子.csv",
+    "sha256": "584cf1f5d93db467e770a2f745bc77b4d1f4c4062b7488f5e988259d15cf00eb",
+    "target": "data\\main\\seeds.csv",
+    "operation": "current conditions only"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p2_lognormal_shift0p3_downward.npz",
+    "sha256": "2f2eaa2ea293c9799edf23a1c328a8c19ccddb4ff586c1caf3de1d9442421cc0",
+    "target": "data\\main\\samples\\validation_cost_alpha0p2_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p2_lognormal_shift0p3_downward.npz",
+    "sha256": "84eb5c020ab4246716717b131cc548f538f2c8bdeba9d7d6749cf5a0f032b3ad",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p2_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p2_lognormal_shift0p3_downward.npz",
+    "sha256": "e884e6f0157060b513673077be61733a43cb09251caa4644b741c3cfdf937106",
+    "target": "data\\main\\samples\\test_cost_alpha0p2_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p2_lognormal_shift0p3_upward.npz",
+    "sha256": "0dc5c6c3add6980e1685d354dff75a15cfe588fd2f604aec83de53bc5c136810",
+    "target": "data\\main\\samples\\validation_cost_alpha0p2_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p2_lognormal_shift0p3_upward.npz",
+    "sha256": "78c27bdc082c4a1fb8eead0578fb7c5d6d54901ea2d2129a0e8e95ff78cb8526",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p2_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p2_lognormal_shift0p3_upward.npz",
+    "sha256": "19c4475738581d74dc436b3aa1a96046ebecffd63a6b51d694e70d9837855888",
+    "target": "data\\main\\samples\\test_cost_alpha0p2_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p2_normal_shift0p3_downward.npz",
+    "sha256": "0f76a71edf5c04dfe9ab0930c5bdc7793d29a42feeb809fcb8fd00db560c1e26",
+    "target": "data\\main\\samples\\validation_cost_alpha0p2_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p2_normal_shift0p3_downward.npz",
+    "sha256": "da68076e2de807db47e7bf3193d8d95ff32bd8b35cb5f1f24e9756e43bfe1610",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p2_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p2_normal_shift0p3_downward.npz",
+    "sha256": "eb5c0b50dca7e0c8fe364d3d7363528e96e21b851db08f872178dde74e25000d",
+    "target": "data\\main\\samples\\test_cost_alpha0p2_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p2_normal_shift0p3_upward.npz",
+    "sha256": "8e0c9ff63c3cd1bd5a87ed971859c10590848f6586983236c4870b9fbbc7da15",
+    "target": "data\\main\\samples\\validation_cost_alpha0p2_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p2_normal_shift0p3_upward.npz",
+    "sha256": "02eb24f8b8873a84ab3b1be340a9ae10af453e0083eb432610225b0c2128e155",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p2_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p2_normal_shift0p3_upward.npz",
+    "sha256": "21f1b6acaba2846a496dc26b13b20969b16b9d4cd228f8555604a718f7820d49",
+    "target": "data\\main\\samples\\test_cost_alpha0p2_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p2_uniform_shift0.npz",
+    "sha256": "9cdfddaf9a5e7a5144f64e2869edcbcc47803687ca72a7ad5fcc518574054b64",
+    "target": "data\\main\\samples\\validation_cost_alpha0p2_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p2_uniform_shift0.npz",
+    "sha256": "6d8e5f1d628db23eea7c897ee6c1683ad11ae2067b0a72350e1c5c172c86192f",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p2_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p2_uniform_shift0.npz",
+    "sha256": "14c19baa6a93c33e5e7236ccd2423a1fad88350521d7220d052b0cbbc941cbdd",
+    "target": "data\\main\\samples\\test_cost_alpha0p2_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p3_lognormal_shift0p3_downward.npz",
+    "sha256": "fce040a9d2be2dea4228432e6bfce0f9712425be47a8f018730028c4ec0f00a9",
+    "target": "data\\main\\samples\\validation_cost_alpha0p3_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p3_lognormal_shift0p3_downward.npz",
+    "sha256": "15e130f83ec7397a2e35b3bfa660d5c7c6c231442ac6f6a3d239db5e1c85d8d2",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p3_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p3_lognormal_shift0p3_downward.npz",
+    "sha256": "4ff362351ee97839dc7102e9f008d8006207462425baf7600d6dd74e949baa20",
+    "target": "data\\main\\samples\\test_cost_alpha0p3_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p3_lognormal_shift0p3_upward.npz",
+    "sha256": "0757b7ea1e2b7dd7ba99ff80ef31abb811c2c3aaf9668c9a7f767cd64a75d932",
+    "target": "data\\main\\samples\\validation_cost_alpha0p3_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p3_lognormal_shift0p3_upward.npz",
+    "sha256": "c495098e64802f6fd7472a8c6ce6d4922761046c6444c99066e170fb96cec88c",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p3_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p3_lognormal_shift0p3_upward.npz",
+    "sha256": "ed0bb56182739ad1c3a5b8d57a12698d70f35295bf9c11785397e566af78e2af",
+    "target": "data\\main\\samples\\test_cost_alpha0p3_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p3_normal_shift0p3_downward.npz",
+    "sha256": "53f013a7a307391e49a12e9f66016bef6181e94503f75978053d590693f84f44",
+    "target": "data\\main\\samples\\validation_cost_alpha0p3_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p3_normal_shift0p3_downward.npz",
+    "sha256": "ee8b655b5b04ca17f51cdb47c351f9a746b0b6c4b71a510416719a44fd2aeb47",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p3_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p3_normal_shift0p3_downward.npz",
+    "sha256": "c749572041a03c7bfef926a5a57a10fa4c8b6944674e13b61a76cec5555f721c",
+    "target": "data\\main\\samples\\test_cost_alpha0p3_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p3_normal_shift0p3_upward.npz",
+    "sha256": "7a20aec15fbadab6f2274ac868f69d1ab454e662215b5d811d18f801e27cc95d",
+    "target": "data\\main\\samples\\validation_cost_alpha0p3_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p3_normal_shift0p3_upward.npz",
+    "sha256": "c7918a3b383ab040161249a69e1bbdc724920b46d68c8a9702d121f4a8debad2",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p3_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p3_normal_shift0p3_upward.npz",
+    "sha256": "d78ff1a607e867a015120bde777ffcac7469384bbbdc0a3c322990ad6ce6c9d8",
+    "target": "data\\main\\samples\\test_cost_alpha0p3_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p3_uniform_shift0.npz",
+    "sha256": "ed615e52ca40e6c344410c69fc08088fb4669d4a28482ca348ea77a84cd70e0a",
+    "target": "data\\main\\samples\\validation_cost_alpha0p3_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p3_uniform_shift0.npz",
+    "sha256": "7701a3ef1d2d2835bdd5d0347ab37bc55d395166a4ee96c306339a8c7cf1b20e",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p3_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p3_uniform_shift0.npz",
+    "sha256": "dfa53049e54e47e257d9c42c6079ff6632905e6bcdd72373d59a759b2b9ca41d",
+    "target": "data\\main\\samples\\test_cost_alpha0p3_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p4_lognormal_shift0p3_downward.npz",
+    "sha256": "0a865a87eb4e1eb04ada37ab5eb9c6910a85136efefcafe4dc455261185e4749",
+    "target": "data\\main\\samples\\validation_cost_alpha0p4_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p4_lognormal_shift0p3_downward.npz",
+    "sha256": "034941acf3398b682d492dab775d026554e5773aa419ec12925cf832d8b2d561",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p4_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p4_lognormal_shift0p3_downward.npz",
+    "sha256": "002d1cd0613a039e43c1e96d253a16250e51f7fba459337e06f3d59f069e11e8",
+    "target": "data\\main\\samples\\test_cost_alpha0p4_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p4_lognormal_shift0p3_upward.npz",
+    "sha256": "56a191361eb0e0259a222fd5e3ef02643e514182f126994bdd25ce0745b11206",
+    "target": "data\\main\\samples\\validation_cost_alpha0p4_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p4_lognormal_shift0p3_upward.npz",
+    "sha256": "e1b1972060dd26963a217fb48b344913c44a32f1f8c0cee030198db2a84d3994",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p4_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p4_lognormal_shift0p3_upward.npz",
+    "sha256": "110519eade85a929359fb9074d7128a7ee512152cd5ab487866e5ea5e0d64e9c",
+    "target": "data\\main\\samples\\test_cost_alpha0p4_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p4_normal_shift0p3_downward.npz",
+    "sha256": "d7831494d8d437df13cc14782da8aa1b746a213148bad84cb239f005d74ae37d",
+    "target": "data\\main\\samples\\validation_cost_alpha0p4_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p4_normal_shift0p3_downward.npz",
+    "sha256": "017ed743061110e96c02095467631d18bbceeb863e27e00890a8870d3099496c",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p4_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p4_normal_shift0p3_downward.npz",
+    "sha256": "ff2382f0a66c81aa990512e1f57e045e841d327f402ae64791851d82ac0908f8",
+    "target": "data\\main\\samples\\test_cost_alpha0p4_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p4_normal_shift0p3_upward.npz",
+    "sha256": "339966b4b016f4183fbff84e5695ac582707aa110fb72795696c5a4f62318c4c",
+    "target": "data\\main\\samples\\validation_cost_alpha0p4_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p4_normal_shift0p3_upward.npz",
+    "sha256": "e1e1f6efdf176e3d6c6054bb9c63ec34223a99c7a5f9ab974ec3c6f201548565",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p4_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p4_normal_shift0p3_upward.npz",
+    "sha256": "6177edbda3c2e5f529ca3a026f50ce59b6352f785e76612468a1ac3e0ca13fe3",
+    "target": "data\\main\\samples\\test_cost_alpha0p4_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p4_uniform_shift0.npz",
+    "sha256": "1e052a3c81e1accc78271124eb39d03cb2267fb8135ee3a5d04bd7e80303fc93",
+    "target": "data\\main\\samples\\validation_cost_alpha0p4_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p4_uniform_shift0.npz",
+    "sha256": "07fd238f5d18742e81bdb41a2284e12dbf27c61752efb4f6cb293855cd5b822f",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p4_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p4_uniform_shift0.npz",
+    "sha256": "e69a6cf34bd9a64c50f3690008de0ddca1b1dc60b5a557e9d35b2416fbedfce4",
+    "target": "data\\main\\samples\\test_cost_alpha0p4_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p5_lognormal_shift0p3_downward.npz",
+    "sha256": "9324cd00a8a8f49cffac86b05d2f74845c261b0f8c7b58482076f03626e91da6",
+    "target": "data\\main\\samples\\validation_cost_alpha0p5_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p5_lognormal_shift0p3_downward.npz",
+    "sha256": "f3b61b32442671311fa3ab2fc9e2c91ce12eea768eb4a9d1aad245b59a33c583",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p5_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p5_lognormal_shift0p3_downward.npz",
+    "sha256": "4a8c9878b7c12878e54d43cfcd8fc8eca15e197c85ab62cc434a43fff9980866",
+    "target": "data\\main\\samples\\test_cost_alpha0p5_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p5_lognormal_shift0p3_upward.npz",
+    "sha256": "d41e28ee51d778280e38bb822f8c9f50ccc1b245ab169391c67e9eafcf7bcf68",
+    "target": "data\\main\\samples\\validation_cost_alpha0p5_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p5_lognormal_shift0p3_upward.npz",
+    "sha256": "8c9a9b76e86db1dd56d8277f9106dde37f70523e2f5518be3c1961ff43ebb043",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p5_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p5_lognormal_shift0p3_upward.npz",
+    "sha256": "c792c6fe04d0cfa60737f89f1c0f8491fb973031fa1a21064d63ea83807f6e06",
+    "target": "data\\main\\samples\\test_cost_alpha0p5_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p5_normal_shift0p3_downward.npz",
+    "sha256": "e81ffbc3318d4c6e7cbc8ac57da8d27ee92c7ee49faeed010233bad3b5ccd6dd",
+    "target": "data\\main\\samples\\validation_cost_alpha0p5_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p5_normal_shift0p3_downward.npz",
+    "sha256": "0a616fd4c4ceaaac03a6556b092a51d929a7872c7c7486380ad634c04cf089f1",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p5_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p5_normal_shift0p3_downward.npz",
+    "sha256": "dd8990cf19e09db49b1f9a9e8000fd08e1414567a71f8e14632eb183542d7f00",
+    "target": "data\\main\\samples\\test_cost_alpha0p5_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p5_normal_shift0p3_upward.npz",
+    "sha256": "1964c1714aa0521609a344a64a5f58c0a5be9a7685930929cc6cf4761d7775ce",
+    "target": "data\\main\\samples\\validation_cost_alpha0p5_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p5_normal_shift0p3_upward.npz",
+    "sha256": "f2c0673fd96e9f51b786c30e25e906c5189249df4007deecd9953fbccca0cf75",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p5_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p5_normal_shift0p3_upward.npz",
+    "sha256": "b7bd794079a830faf6e2778b1b14874ae52849062357a850013465ef59317cf3",
+    "target": "data\\main\\samples\\test_cost_alpha0p5_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p5_uniform_shift0.npz",
+    "sha256": "c51d2e0a973775a6cc018af1ad4f5208716fc7bd31e5a2bf8e0ffe6b6f92c8ec",
+    "target": "data\\main\\samples\\validation_cost_alpha0p5_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p5_uniform_shift0.npz",
+    "sha256": "511d7e96e43b4bf820f72f7e4e7aed64acf40159982497b7b23469c7ef797942",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p5_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p5_uniform_shift0.npz",
+    "sha256": "f5f7f2d0605e5ee128e9a7bb84836a06a1837b5bc22f1713ad38c24c2225b49d",
+    "target": "data\\main\\samples\\test_cost_alpha0p5_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p6_lognormal_shift0p3_downward.npz",
+    "sha256": "a4ce94497b05ab833e84d25f56f8084e3f86ac185e8d0dcf3ab1dc32d9bd2e20",
+    "target": "data\\main\\samples\\validation_cost_alpha0p6_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p6_lognormal_shift0p3_downward.npz",
+    "sha256": "6be40769c1b06538e444bbd0eb9703b8235e6f9350ca75d6d22dfb8a2ff3a725",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p6_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p6_lognormal_shift0p3_downward.npz",
+    "sha256": "7674831944873631d73465dda1d1ed787c58a39aa488a964cc5f64004f035bd7",
+    "target": "data\\main\\samples\\test_cost_alpha0p6_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p6_lognormal_shift0p3_upward.npz",
+    "sha256": "bbb89b497ab430afde98bf6ff63e32a461c4291af8997763fb2f21e29952399b",
+    "target": "data\\main\\samples\\validation_cost_alpha0p6_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p6_lognormal_shift0p3_upward.npz",
+    "sha256": "fff75f2b7b05dfc7a0e64da4ee9e6bdcbbb93e73d0f3fafaa55a974ff4736494",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p6_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p6_lognormal_shift0p3_upward.npz",
+    "sha256": "e1a98588adf2c7ff8af2e5c24dd05f406cb6fd3a0a96039a6c60b7bc5d633c55",
+    "target": "data\\main\\samples\\test_cost_alpha0p6_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p6_normal_shift0p3_downward.npz",
+    "sha256": "bde9b2ffe70585915cada944ff079e8d463282608e98b5e0cf80987c8a55f104",
+    "target": "data\\main\\samples\\validation_cost_alpha0p6_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p6_normal_shift0p3_downward.npz",
+    "sha256": "ccb05f659b97f65302a0e9d5fd2f53a8effe247e4c2e63b513dcc758af1ac3f2",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p6_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p6_normal_shift0p3_downward.npz",
+    "sha256": "911c310a309dbcd4a5caa443188594e2a789571c24f05f7c063b52dbddde12d6",
+    "target": "data\\main\\samples\\test_cost_alpha0p6_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p6_normal_shift0p3_upward.npz",
+    "sha256": "ae10e9ad411e8095b1e7a8818ffde1e92506a0a992289d6a53651f16883f4b3d",
+    "target": "data\\main\\samples\\validation_cost_alpha0p6_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p6_normal_shift0p3_upward.npz",
+    "sha256": "111e90dbfb20a9ab61275e87834554a9de3a7d219fbee7a6b966b3d2dfdba514",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p6_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p6_normal_shift0p3_upward.npz",
+    "sha256": "1e6dfd15c04896661f28baec2236890641054b3fe3287f00e9a53a46f70b68c5",
+    "target": "data\\main\\samples\\test_cost_alpha0p6_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p6_uniform_shift0.npz",
+    "sha256": "d6fbef80d077d53a74fee8e6d1cad2b0eb39814b8fbef0b53f75c8ac1b86675b",
+    "target": "data\\main\\samples\\validation_cost_alpha0p6_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p6_uniform_shift0.npz",
+    "sha256": "51fdca01444e8155d6b25f381ab07d5c2cf45fdec3032f6fc83ed3f518d2fb1b",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p6_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p6_uniform_shift0.npz",
+    "sha256": "6b1499ce0409c1379bf0e8e074ad5d0cf70d79645b7d5a6856a559b383aa16fe",
+    "target": "data\\main\\samples\\test_cost_alpha0p6_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p7_lognormal_shift0p3_downward.npz",
+    "sha256": "c35f18e298c548d1d67af93d25c1fc7c81dd6dff88e8676b698bdaa24d13ada6",
+    "target": "data\\main\\samples\\validation_cost_alpha0p7_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p7_lognormal_shift0p3_downward.npz",
+    "sha256": "6b22195bd3b9d993354c3da5dafaf087106e16806a71f0d62d3a9b166bf891e8",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p7_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p7_lognormal_shift0p3_downward.npz",
+    "sha256": "c5dbee329b43f20b387a074f2a2ef07858966909cb0d9c654cab5cdcbd41b351",
+    "target": "data\\main\\samples\\test_cost_alpha0p7_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p7_lognormal_shift0p3_upward.npz",
+    "sha256": "8597fc2a65142445af27e9cef0c04796d943ab65f224e712f9642792cb9fd07b",
+    "target": "data\\main\\samples\\validation_cost_alpha0p7_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p7_lognormal_shift0p3_upward.npz",
+    "sha256": "47ce86eef4a226eeca3ea1e660d0fb1323b9f0bc6697a7953ee844be8e4c2b13",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p7_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p7_lognormal_shift0p3_upward.npz",
+    "sha256": "1eb179b3918045c2e33645d0a2db9380eda4280cecbd7a927f68d1673c048d34",
+    "target": "data\\main\\samples\\test_cost_alpha0p7_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p7_normal_shift0p3_downward.npz",
+    "sha256": "c8f6e0eb02fc756335d3faa154ffdd1c792e2929f99e93986c0020fb7f3c3907",
+    "target": "data\\main\\samples\\validation_cost_alpha0p7_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p7_normal_shift0p3_downward.npz",
+    "sha256": "115804f119c623b9666157a86c8e31477188e24d584346eb0999472d03f90fa8",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p7_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p7_normal_shift0p3_downward.npz",
+    "sha256": "c6f8e37f47eb981185ff9adef01695a448d89e19f385bf011ff28054ab426324",
+    "target": "data\\main\\samples\\test_cost_alpha0p7_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p7_normal_shift0p3_upward.npz",
+    "sha256": "ba2dc4483d86cd9acc3f7042c80e210508057e3f2cb61143f141459a34c5d098",
+    "target": "data\\main\\samples\\validation_cost_alpha0p7_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p7_normal_shift0p3_upward.npz",
+    "sha256": "16feb9021c9e7b30eaee70b856e25278ed2b1cc8d6983e15b505dbcf655cc212",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p7_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p7_normal_shift0p3_upward.npz",
+    "sha256": "f22145ce1bd49e97b680cfecf2d62624cc46c1f96b5652492054562ec6441442",
+    "target": "data\\main\\samples\\test_cost_alpha0p7_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p7_uniform_shift0.npz",
+    "sha256": "81128ae67819bada1bc9ea35ab7334ead6d0611e1cbf0b422249a53f6e29af57",
+    "target": "data\\main\\samples\\validation_cost_alpha0p7_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p7_uniform_shift0.npz",
+    "sha256": "43135ef0733115f57eb860f57c94e5103262de1bc7369005c77dafabc73d00a4",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p7_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p7_uniform_shift0.npz",
+    "sha256": "46e0f6f1a4f0f83eda86648870f176fd583e9de0112bb2e3459742dfcf099069",
+    "target": "data\\main\\samples\\test_cost_alpha0p7_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p8_lognormal_shift0p3_downward.npz",
+    "sha256": "a763241346f577fffd84b01e389356fb6d667f1c5aa9d9cc01fe1dfc4f59eda0",
+    "target": "data\\main\\samples\\validation_cost_alpha0p8_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p8_lognormal_shift0p3_downward.npz",
+    "sha256": "3fbaa7658c9d2da7e5109734c301bc4a909fe6283f21ec7581f0c47cbfe6d421",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p8_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p8_lognormal_shift0p3_downward.npz",
+    "sha256": "f2398f4ffcc82c4347ce1a433630615975088ede04b582b6b1b4f348254c26a8",
+    "target": "data\\main\\samples\\test_cost_alpha0p8_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p8_lognormal_shift0p3_upward.npz",
+    "sha256": "6bd01e1bba8746bbc84a4061a16aa49ce62f505cf3dec0b4954d94fffe47012d",
+    "target": "data\\main\\samples\\validation_cost_alpha0p8_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p8_lognormal_shift0p3_upward.npz",
+    "sha256": "ee68511e0cd781ec1170c2685dae6e29908c0784b478e21a11b764717cb19de8",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p8_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p8_lognormal_shift0p3_upward.npz",
+    "sha256": "ed53916fe2bf706f7c8a8fead08677329dd24fb1a593a9255a6d9b934016f0ca",
+    "target": "data\\main\\samples\\test_cost_alpha0p8_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p8_normal_shift0p3_downward.npz",
+    "sha256": "29cc4c803d3b874b8555b93b93b362daa031795a24d1c44cf90cc396f94465a6",
+    "target": "data\\main\\samples\\validation_cost_alpha0p8_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p8_normal_shift0p3_downward.npz",
+    "sha256": "2c3e2be5fca5b1afffe5e4bb01d126113a8bdebbb077a711bd3cc49940005a2c",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p8_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p8_normal_shift0p3_downward.npz",
+    "sha256": "08641d20f6e3877c9418fdbf07839e19693cc72b3decfb112cbcbe03bb464ba3",
+    "target": "data\\main\\samples\\test_cost_alpha0p8_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p8_normal_shift0p3_upward.npz",
+    "sha256": "e9fce6ce8888e6c3a4d65347bdd61c23ec4ea998694763ea8595124d572e4082",
+    "target": "data\\main\\samples\\validation_cost_alpha0p8_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p8_normal_shift0p3_upward.npz",
+    "sha256": "b2a9ce3b0baf63ca4804e4ec4a6131601da109a84bee6bf371289b1585c6a628",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p8_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p8_normal_shift0p3_upward.npz",
+    "sha256": "58d08b0d2f57785a13033b9fd8a7163fd7ffc6264831038680b6a45a9034a0ca",
+    "target": "data\\main\\samples\\test_cost_alpha0p8_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cost_alpha0p8_uniform_shift0.npz",
+    "sha256": "40df31e7a5d2c463b9391c472d377c3a6f27e3df12d1300a3a1facb51f0c4a4d",
+    "target": "data\\main\\samples\\validation_cost_alpha0p8_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cost_alpha0p8_uniform_shift0.npz",
+    "sha256": "baa3f3bcadcb25f001d06982e55ad9d49b86e2e75b4f2f46d4e2daf7e096e2c4",
+    "target": "data\\main\\samples\\confirmation_cost_alpha0p8_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cost_alpha0p8_uniform_shift0.npz",
+    "sha256": "0f3e1776a22ff200c88e5db316d1ea3e11c2a40ae61c2d470746aebee9912e49",
+    "target": "data\\main\\samples\\test_cost_alpha0p8_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p2_lognormal_shift0p3_downward.npz",
+    "sha256": "4f90595c7df5ed95f2693cec714d6cb17ae47cf3d1e193666091b26862e5e4d6",
+    "target": "data\\main\\samples\\validation_cv_0p2_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p2_lognormal_shift0p3_downward.npz",
+    "sha256": "ede16e86dcb71a861dfea32bb14769828bd873f76656e017e4a915eec8fc6fa6",
+    "target": "data\\main\\samples\\confirmation_cv_0p2_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p2_lognormal_shift0p3_downward.npz",
+    "sha256": "4c6c3d74b564b4a4c3cd7f56657f58cca212279672f6103e7de8738ea15deb47",
+    "target": "data\\main\\samples\\test_cv_0p2_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p2_lognormal_shift0p3_upward.npz",
+    "sha256": "aa9db25311ef1c7189f3929c831956ed90796b6aeaa872e8915c99c8a2c46692",
+    "target": "data\\main\\samples\\validation_cv_0p2_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p2_lognormal_shift0p3_upward.npz",
+    "sha256": "2ee06070046617d1e559db9cbc90b57332b7f76b151ac8b81e61b58ee2590a80",
+    "target": "data\\main\\samples\\confirmation_cv_0p2_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p2_lognormal_shift0p3_upward.npz",
+    "sha256": "89c992cb12f1e370c3c9b92fb1cea255d9b872a85d87202b8b8d72aa8ee695b3",
+    "target": "data\\main\\samples\\test_cv_0p2_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p2_normal_shift0p3_downward.npz",
+    "sha256": "9d14f0c416dea6de3c20bc114d1073ce601dbac07df004887336c4c391a75f38",
+    "target": "data\\main\\samples\\validation_cv_0p2_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p2_normal_shift0p3_downward.npz",
+    "sha256": "5c48fcdf03ccbe83425056931a6536c55979d45cfe02edd9d396cc77cc2c5fae",
+    "target": "data\\main\\samples\\confirmation_cv_0p2_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p2_normal_shift0p3_downward.npz",
+    "sha256": "4e82968c51d40b6c18c5e22b95d62a54ff354c4eb6471f66dab791048474bab0",
+    "target": "data\\main\\samples\\test_cv_0p2_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p2_normal_shift0p3_upward.npz",
+    "sha256": "bcdf620733932773f506549826070585aa23c130520495ce211a921b0c371103",
+    "target": "data\\main\\samples\\validation_cv_0p2_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p2_normal_shift0p3_upward.npz",
+    "sha256": "b34a80cc6d98489d4c2962b7670f01b45f9c532cca4f2063f0b300deabd04d25",
+    "target": "data\\main\\samples\\confirmation_cv_0p2_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p2_normal_shift0p3_upward.npz",
+    "sha256": "b57260ef3cc5f6c033c7a632c7c85d5daaf79597f3a7c71357cd6ad2ac528a18",
+    "target": "data\\main\\samples\\test_cv_0p2_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p2_uniform_shift0.npz",
+    "sha256": "27b5d7ac08cbdad67fe8cdf42ef10f51ea294fc4a882e784e819f3e78ec84e2c",
+    "target": "data\\main\\samples\\validation_cv_0p2_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p2_uniform_shift0.npz",
+    "sha256": "1e4c24e78111fd58ceeda020eef4f547aaf01a084a39db724f6dd1bab7e99ae6",
+    "target": "data\\main\\samples\\confirmation_cv_0p2_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p2_uniform_shift0.npz",
+    "sha256": "c4bea236d2bc2569c0cd8489d27bec58740db6873c779c7f13f550bbbebb66ca",
+    "target": "data\\main\\samples\\test_cv_0p2_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p3_lognormal_shift0p3_downward.npz",
+    "sha256": "c7a586a2525961a69a84b6f5f21fd79d15e57dbec43888c1dffedb93b5194dd1",
+    "target": "data\\main\\samples\\validation_cv_0p3_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p3_lognormal_shift0p3_downward.npz",
+    "sha256": "54a28d3f546f629f182e3f096038cff5bcad9de48dcecaad8667fb96af44517f",
+    "target": "data\\main\\samples\\confirmation_cv_0p3_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p3_lognormal_shift0p3_downward.npz",
+    "sha256": "7f5c49beada060ac60df0dea2879d33e5d6bd4bce950da25650b22051da3d4b8",
+    "target": "data\\main\\samples\\test_cv_0p3_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p3_lognormal_shift0p3_upward.npz",
+    "sha256": "dd5abb66d1d1a7cbdb08295fdcab9a8f26505df424d6ae5edd50e099724d4305",
+    "target": "data\\main\\samples\\validation_cv_0p3_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p3_lognormal_shift0p3_upward.npz",
+    "sha256": "49f6c806245f33c0a4a29c9d3b5793dba66302ce5ba64b4e3299942bc66743e0",
+    "target": "data\\main\\samples\\confirmation_cv_0p3_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p3_lognormal_shift0p3_upward.npz",
+    "sha256": "f510b43a67640cc3b1b63eadebffa47933ad9cb3b7a08dae6d1dccca1f1056fe",
+    "target": "data\\main\\samples\\test_cv_0p3_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p3_normal_shift0p3_downward.npz",
+    "sha256": "90678a3fbe940d99899e84bc277ae2d7545f4704e1f07134003cefb44b7347b3",
+    "target": "data\\main\\samples\\validation_cv_0p3_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p3_normal_shift0p3_downward.npz",
+    "sha256": "ae82ff06a1a128ad41f7ea37c7c216a6c5d3a6f81119a63b37264131fc5ce71d",
+    "target": "data\\main\\samples\\confirmation_cv_0p3_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p3_normal_shift0p3_downward.npz",
+    "sha256": "a3719eafe1c8d9c7d997b0c92b0c2146a3bc5bc018d6540b4a0effe8cc4ba8c4",
+    "target": "data\\main\\samples\\test_cv_0p3_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p3_normal_shift0p3_upward.npz",
+    "sha256": "f08717ed59765f0eab09241aad3d01ca7dd4867f89cffa825e777dd6705b1a29",
+    "target": "data\\main\\samples\\validation_cv_0p3_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p3_normal_shift0p3_upward.npz",
+    "sha256": "23442c700f2c2b834954716d7a74d2a5dfc6aa757d1605d8bb9e5bbe05c64c51",
+    "target": "data\\main\\samples\\confirmation_cv_0p3_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p3_normal_shift0p3_upward.npz",
+    "sha256": "6ccef0d0ff4ff4711a4455b96e9439bf63f2cd3c1b9ae887a0d138d42377581b",
+    "target": "data\\main\\samples\\test_cv_0p3_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p3_uniform_shift0.npz",
+    "sha256": "229d1e17e37461906c0bf25abcc020b084ec44d6338813b2bbc40dbca195d60f",
+    "target": "data\\main\\samples\\validation_cv_0p3_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p3_uniform_shift0.npz",
+    "sha256": "6be835653011457f1bdc45f869d1458267c97bb8870175c5f6ac5ab1ff6df4fe",
+    "target": "data\\main\\samples\\confirmation_cv_0p3_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p3_uniform_shift0.npz",
+    "sha256": "ac716cea493cdae84c4ddb5e84e9169a909cb7319b00b01fec16f90ff481b350",
+    "target": "data\\main\\samples\\test_cv_0p3_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p4_lognormal_shift0p3_downward.npz",
+    "sha256": "6646071de970459a14733e4373229815b36053869dad0acd6675d8b1291bdab5",
+    "target": "data\\main\\samples\\validation_cv_0p4_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p4_lognormal_shift0p3_downward.npz",
+    "sha256": "c0de10637743c24fd0b5cc42c05133bf406de595013e64a653138b2261ff1a02",
+    "target": "data\\main\\samples\\confirmation_cv_0p4_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p4_lognormal_shift0p3_downward.npz",
+    "sha256": "e23fa229f1d8d43dec7b35d15420f8be0b6a5600c1db4fed762054113b285cee",
+    "target": "data\\main\\samples\\test_cv_0p4_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p4_lognormal_shift0p3_upward.npz",
+    "sha256": "cef0318d3a9dfe28e1b8e963210ae80756fb0459427d35693b611a479bff864a",
+    "target": "data\\main\\samples\\validation_cv_0p4_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p4_lognormal_shift0p3_upward.npz",
+    "sha256": "276d55be95e5031a527f9191f389f6a5bb7481b42166ae1d2089abb9e6f88286",
+    "target": "data\\main\\samples\\confirmation_cv_0p4_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p4_lognormal_shift0p3_upward.npz",
+    "sha256": "143684c726de3ed044b3fb2099e0ea94db9eb257b339e23a4b05f63912d9be47",
+    "target": "data\\main\\samples\\test_cv_0p4_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p4_normal_shift0p3_downward.npz",
+    "sha256": "2eacf8ec563da64034ff6f02fd001e424cbc919f4de032f78c51e6ae05c020df",
+    "target": "data\\main\\samples\\validation_cv_0p4_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p4_normal_shift0p3_downward.npz",
+    "sha256": "b5d9516a4f532f468dd473fb293df2ece41644fbb754da8fb7514464f082b16d",
+    "target": "data\\main\\samples\\confirmation_cv_0p4_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p4_normal_shift0p3_downward.npz",
+    "sha256": "1c98273b2b1d46f0acd1da44dfd77e411645b32ed9f552d3767e6e610d9dc4d9",
+    "target": "data\\main\\samples\\test_cv_0p4_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p4_normal_shift0p3_upward.npz",
+    "sha256": "d8cb023d421c1eebd103287cc7f5dde1157f91bc174886c06e518a1e7debdd47",
+    "target": "data\\main\\samples\\validation_cv_0p4_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p4_normal_shift0p3_upward.npz",
+    "sha256": "5869f27e137e463feb552632f5aa3e6448c9c1abf379df115e0cc25420bb75e1",
+    "target": "data\\main\\samples\\confirmation_cv_0p4_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p4_normal_shift0p3_upward.npz",
+    "sha256": "87d6be44dbe16c4e0c5e420a755c245e0523a46fcc1e694e1a198bb24d1d9efe",
+    "target": "data\\main\\samples\\test_cv_0p4_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p4_uniform_shift0.npz",
+    "sha256": "dbebae419082b164a8a0323834e575230610e73e44f7e5bbf2bdf42f079cd14a",
+    "target": "data\\main\\samples\\validation_cv_0p4_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p4_uniform_shift0.npz",
+    "sha256": "f9bcb253819ba5a388acc55f828a72e21f687ffd9e72565e28202131fdb289ea",
+    "target": "data\\main\\samples\\confirmation_cv_0p4_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p4_uniform_shift0.npz",
+    "sha256": "65cb5c536f091bbb99f6c15dd461e04f225d9c38c3a59aba5db07d88083a0b9a",
+    "target": "data\\main\\samples\\test_cv_0p4_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p5_lognormal_shift0p3_downward.npz",
+    "sha256": "bd90568ecc6c154e643f7cfe90e36d47ab0b74400e6c375790c76a0f4af9bee5",
+    "target": "data\\main\\samples\\validation_cv_0p5_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p5_lognormal_shift0p3_downward.npz",
+    "sha256": "77ca90daf8ce77216eca6136fbd323d27215386921d876059803c35607d3ce97",
+    "target": "data\\main\\samples\\confirmation_cv_0p5_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p5_lognormal_shift0p3_downward.npz",
+    "sha256": "4cc72d3e7be404282b05d88ec7ba427702a6d84db6a053dddf388bfd3ebe577b",
+    "target": "data\\main\\samples\\test_cv_0p5_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p5_lognormal_shift0p3_upward.npz",
+    "sha256": "e94b0d8a6cf9fa5a49ddd177d8d9699c64835f2948ab0cab61543901298417b7",
+    "target": "data\\main\\samples\\validation_cv_0p5_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p5_lognormal_shift0p3_upward.npz",
+    "sha256": "0190425639bc8960360db997eec774a89e40cf897190460b041ed8242c530ed4",
+    "target": "data\\main\\samples\\confirmation_cv_0p5_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p5_lognormal_shift0p3_upward.npz",
+    "sha256": "40b2c82d30d7934b7d14d7a0c844c1e26c98cc18417b5b384e75cdc054faa8c7",
+    "target": "data\\main\\samples\\test_cv_0p5_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p5_normal_shift0p3_downward.npz",
+    "sha256": "9941288b6a22395ae788ef4921679f4d84f1c9b8ebf0d07a122b6421d382f053",
+    "target": "data\\main\\samples\\validation_cv_0p5_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p5_normal_shift0p3_downward.npz",
+    "sha256": "6e1346bc09cebaaa45fe6bd7aa91ee47160d8d82edead7c15ad59989e91e2bb8",
+    "target": "data\\main\\samples\\confirmation_cv_0p5_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p5_normal_shift0p3_downward.npz",
+    "sha256": "a8b76c79e740975cba1dcaa14072d582d4c1c1ccfdf8b36260826d913df8230e",
+    "target": "data\\main\\samples\\test_cv_0p5_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p5_normal_shift0p3_upward.npz",
+    "sha256": "aea1cce5edc48738e4736f1433de8383e8327b698c5066c60a1731199e7d73ab",
+    "target": "data\\main\\samples\\validation_cv_0p5_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p5_normal_shift0p3_upward.npz",
+    "sha256": "7577e6f74620d1c81e7455712f2551567824e4e8f62319296bcc3db8f94edf5e",
+    "target": "data\\main\\samples\\confirmation_cv_0p5_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p5_normal_shift0p3_upward.npz",
+    "sha256": "7fabf6c404e2acda171386d9b4535e4b126027914f13381fe28fa5cff73428c3",
+    "target": "data\\main\\samples\\test_cv_0p5_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p5_uniform_shift0.npz",
+    "sha256": "2b2d18ac64d7150616d46fbb1719b8f40c3af1ca3d8514dc61f92bcff16661d3",
+    "target": "data\\main\\samples\\validation_cv_0p5_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p5_uniform_shift0.npz",
+    "sha256": "20e63ae2278f59afeb2b6726068f3f98a5af8398cff43008e04491ac3a2c369e",
+    "target": "data\\main\\samples\\confirmation_cv_0p5_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p5_uniform_shift0.npz",
+    "sha256": "e99a60179e518de67feaf0b5aac98031641c2d006dedb2f8261adfc4bf055c3c",
+    "target": "data\\main\\samples\\test_cv_0p5_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p6_lognormal_shift0p3_downward.npz",
+    "sha256": "dbc35bb78ed9f81451f4557319e454bfa870156c57bff291ee8e4f0102996a8b",
+    "target": "data\\main\\samples\\validation_cv_0p6_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p6_lognormal_shift0p3_downward.npz",
+    "sha256": "bd7a93ba320ceb9dc2022b56dd9c2c9c24b6215890d7353301863aa0a657cf48",
+    "target": "data\\main\\samples\\confirmation_cv_0p6_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p6_lognormal_shift0p3_downward.npz",
+    "sha256": "bd1b66a2d97ce70dc7b7f6e8cc30446834e0daa1c82b6fa269315e455c080adb",
+    "target": "data\\main\\samples\\test_cv_0p6_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p6_lognormal_shift0p3_upward.npz",
+    "sha256": "912231d25e1baa56d10fa6e5d62695fbf81795438a52c457bee884c44842a764",
+    "target": "data\\main\\samples\\validation_cv_0p6_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p6_lognormal_shift0p3_upward.npz",
+    "sha256": "ca292d1ec96ca5b127bb8fecaed17c3fe7b46497dae8ca127c4103d79191732b",
+    "target": "data\\main\\samples\\confirmation_cv_0p6_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p6_lognormal_shift0p3_upward.npz",
+    "sha256": "71645f92830c9038dfeb6ff34adb5dc7271a1700acae126f6c3001f37237e283",
+    "target": "data\\main\\samples\\test_cv_0p6_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p6_normal_shift0p3_downward.npz",
+    "sha256": "09ef9af44f37eb04c60722715a15adaf5a3dd00c2e067c9a0a77ff54362459ad",
+    "target": "data\\main\\samples\\validation_cv_0p6_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p6_normal_shift0p3_downward.npz",
+    "sha256": "78a8ef409b02fbf88f6998f9436daea3f08d0928ba9c6fc35e6622bfa542db5c",
+    "target": "data\\main\\samples\\confirmation_cv_0p6_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p6_normal_shift0p3_downward.npz",
+    "sha256": "b163b67d5fe4328ded2967ec6dc66e0d4174273d1b3d4c5c2ccc1e62d3658a9f",
+    "target": "data\\main\\samples\\test_cv_0p6_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p6_normal_shift0p3_upward.npz",
+    "sha256": "6fc6d1190d394d348a72398cfc3dd369cb00895b6c5d905fee6333869843a7c2",
+    "target": "data\\main\\samples\\validation_cv_0p6_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p6_normal_shift0p3_upward.npz",
+    "sha256": "77d534cf9a3a01a0868e0ae5f6704a1cd368dcade6b2e4199bf9d9b793c3de25",
+    "target": "data\\main\\samples\\confirmation_cv_0p6_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p6_normal_shift0p3_upward.npz",
+    "sha256": "a68184e0484cf91912a73e01f0a96b858a4193952a89bbe33ff96fe48e1d69ac",
+    "target": "data\\main\\samples\\test_cv_0p6_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p6_uniform_shift0.npz",
+    "sha256": "62e7478164f3fef789e58bca280a9e49f801a44d212eda631e4ac071c49bd6f7",
+    "target": "data\\main\\samples\\validation_cv_0p6_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p6_uniform_shift0.npz",
+    "sha256": "7d9dbafab6a9ee55446a53f0c72187e250e6e0093d7796d245c6995086442755",
+    "target": "data\\main\\samples\\confirmation_cv_0p6_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p6_uniform_shift0.npz",
+    "sha256": "67f6b4d87fcd3de8ceb0ff850843d404f80c27b2de588e4f2766cab98a2128e2",
+    "target": "data\\main\\samples\\test_cv_0p6_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p8_lognormal_shift0p3_downward.npz",
+    "sha256": "7f1b99839e7297cb22531785e3c841175749e9635e5d69d40dd2c09adb5c7ce6",
+    "target": "data\\main\\samples\\validation_cv_0p8_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p8_lognormal_shift0p3_downward.npz",
+    "sha256": "a442a2d48267d3a1130473e0af3950d1219d33fc508db54542081a07f39c001d",
+    "target": "data\\main\\samples\\confirmation_cv_0p8_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p8_lognormal_shift0p3_downward.npz",
+    "sha256": "20bd10e23f31a062358bbe221bc9fd1191c9999684a997d95afe9d3ccd6083e9",
+    "target": "data\\main\\samples\\test_cv_0p8_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p8_lognormal_shift0p3_upward.npz",
+    "sha256": "b46a7eb1cbf3f0d690803f1ca96a37ef0c863c8e3b3d38b71a857177bb823b7a",
+    "target": "data\\main\\samples\\validation_cv_0p8_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p8_lognormal_shift0p3_upward.npz",
+    "sha256": "b858509739a96be3d11d54eac0c88fbf14eb9c1a3788af44cd8f118e5703ec6d",
+    "target": "data\\main\\samples\\confirmation_cv_0p8_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p8_lognormal_shift0p3_upward.npz",
+    "sha256": "273779c5ea84b71728732f9c7d2139213a17fe983b889679929ba49ddebbc5d0",
+    "target": "data\\main\\samples\\test_cv_0p8_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p8_normal_shift0p3_downward.npz",
+    "sha256": "5a85d165592f655dce72c20336179b9133c4886a5ac80518a9be0e4a9722f9d6",
+    "target": "data\\main\\samples\\validation_cv_0p8_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p8_normal_shift0p3_downward.npz",
+    "sha256": "8c0113b707ad8b581cba083a9a9149dd74be158ef450f3414d9af74895a89d22",
+    "target": "data\\main\\samples\\confirmation_cv_0p8_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p8_normal_shift0p3_downward.npz",
+    "sha256": "e489f4d65d1f58d60b5fef64b3a84cfc701b78497b9d3afb8c25385812937875",
+    "target": "data\\main\\samples\\test_cv_0p8_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p8_normal_shift0p3_upward.npz",
+    "sha256": "5785265d314b902b5f95c8a12e286a78bd846ef3656001bbc1506500db423398",
+    "target": "data\\main\\samples\\validation_cv_0p8_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p8_normal_shift0p3_upward.npz",
+    "sha256": "0f7bfa4e31eda8f72e42d9c69d53de789243dae00b8ed8751172012183c44347",
+    "target": "data\\main\\samples\\confirmation_cv_0p8_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p8_normal_shift0p3_upward.npz",
+    "sha256": "648311aa24aa3c7b56462a6055e32b6759368204269d612f478e51851f7c2305",
+    "target": "data\\main\\samples\\test_cv_0p8_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_cv_0p8_uniform_shift0.npz",
+    "sha256": "0bc81890eca900962337e6285bd9cd05a6bd73cc9de5cfd0037bfb3f709206a9",
+    "target": "data\\main\\samples\\validation_cv_0p8_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_cv_0p8_uniform_shift0.npz",
+    "sha256": "fa15855ca569a242f33af9c94fddc85a8d86dfb2829ab662f8c78a1c5ac30eea",
+    "target": "data\\main\\samples\\confirmation_cv_0p8_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_cv_0p8_uniform_shift0.npz",
+    "sha256": "50347f9670346d061627caa360d27151ca74dc1c0e911bb5f894406bc817143b",
+    "target": "data\\main\\samples\\test_cv_0p8_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p05_r0p1.npz",
+    "sha256": "fb902f8210c114f7717b366c9a5fe0c49d4acd24c1e21d15ae8a254f2f186457",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p05_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p05_r0p1.npz",
+    "sha256": "c51f60c3ee832473e002dcb932673c245e38faba8983ef4f2e8359c47a0c7cf0",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p05_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p05_r0p1.npz",
+    "sha256": "dd4fb2e77671b51d617a1c76f78822e858cd79ed9c33749489197aeb85147214",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p05_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p05_r0p2.npz",
+    "sha256": "968881f6a680b0e59ee8142b6cbab0dac5f47c48ff043aff546b8f075bb1aa0d",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p05_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p05_r0p2.npz",
+    "sha256": "e26cde347ea4e1e203945ed3592d592c296f67fa7934fa3feff30e43c775111b",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p05_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p05_r0p2.npz",
+    "sha256": "a0274a13da95290c15243808a08f0d5dda82bf3b0aed89015738635d0a4cb32a",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p05_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p05_r0p35.npz",
+    "sha256": "13b153365225944a7e0eb9e9e93d4168142204ef7bbf4a687feeae472d6768c5",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p05_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p05_r0p35.npz",
+    "sha256": "942175d63326143e6b250eecc9f2f3a9b51d0949ba919051fbe7cc85864a5963",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p05_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p05_r0p35.npz",
+    "sha256": "4a968bcc2d6cbacbce5cb61427bc44f54f1bd8b11f53bdad51587205b83765a9",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p05_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p05_r0p5.npz",
+    "sha256": "b37b8c411b4970b46351a409c6b7083dc18f4d5d56b178265f30be39af2aa591",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p05_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p05_r0p5.npz",
+    "sha256": "92e7cabbdda7458fb1a42d80261a79f81bef12604f73310e97921d73b1a36c60",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p05_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p05_r0p5.npz",
+    "sha256": "42dbe9aa5fb47ba61f938140df0dc5a19ee440bb68126c377237acba18b869b4",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p05_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p1_r0p1.npz",
+    "sha256": "ab4c0bae1b436299b4d415dca9664846615b15df5eb95d1b5e6aa65f8ba0924a",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p1_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p1_r0p1.npz",
+    "sha256": "965077f3fd660809dd5a5e3ef3ea00c6b49205d6be1f7450ba9dc3e240e35187",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p1_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p1_r0p1.npz",
+    "sha256": "75d3ccf9cdc67288492e4b8f400af270c349e4aff2c1ba6a29aca0102cc33897",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p1_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p1_r0p2.npz",
+    "sha256": "e5f5b9dd797222fec8f175e3b59779ebe436b851bbf11d66991356baed4213e3",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p1_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p1_r0p2.npz",
+    "sha256": "fec045e866beab814e83c43636bdc8cc6ce74f5ac8c5cd78123f7d19fef18443",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p1_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p1_r0p2.npz",
+    "sha256": "c9c2d426eb0c622f33726b4fa2260454ba9d595b3b9454c985f6ff6efa0993f3",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p1_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p1_r0p35.npz",
+    "sha256": "023c758bef2515d56055b96925e5612ad28892bd5749f57d56520421652d8ff1",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p1_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p1_r0p35.npz",
+    "sha256": "a727b39b95886ccc769a47518f3f3e7965c262b3944143f53d82f1906ee27cf2",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p1_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p1_r0p35.npz",
+    "sha256": "225aa8ebce0bb3ddd1093f61d8c52e441b12f62adbe102dcf3c4df464751be37",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p1_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p1_r0p5.npz",
+    "sha256": "83049897681793ed9d2d374eeda0fa55b6b0a3f9c3e6383c193e05e4835e5cbc",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p1_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p1_r0p5.npz",
+    "sha256": "898d8a12531b07a69fcaf86ac1e2128e92565d80d8c487ee32ef5027d1e0ca53",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p1_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p1_r0p5.npz",
+    "sha256": "4c8eec236b644c2f5bc065bdc3dc18d02924d55d6a5728e532aa757373ab6edb",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p1_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p2_r0p1.npz",
+    "sha256": "3be35db1b7e50312be907c9c894101b1bbeb45d337df9464cc180356ceedb0db",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p2_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p2_r0p1.npz",
+    "sha256": "7057351f8ab1eceb9e84a2558f18a733bfa751daf6c15c7623bb62a523d69d97",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p2_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p2_r0p1.npz",
+    "sha256": "6b96c76f38744474549e78d5a63178bc2b864dcabf3778bfc868df6895e867a3",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p2_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p2_r0p2.npz",
+    "sha256": "30aca4d73ee27ab40a6424923f9b9741c9d2775f53c6d1a25fdf78cb7e2d5fde",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p2_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p2_r0p2.npz",
+    "sha256": "8d8e3df58f9f41f1118fa9d0ba8b50026d4591b4f9b8f6233c818a872ba2dd02",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p2_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p2_r0p2.npz",
+    "sha256": "c7adde0867d8e25ebd18225de99623b461fa99876f588112753c3be6faca9ad4",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p2_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p2_r0p35.npz",
+    "sha256": "4e59601e3fa7977dc98d2d78d2bff606d417938355eda93ba3fdd03d270bd1ce",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p2_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p2_r0p35.npz",
+    "sha256": "00c19e0e0287a7652527030f80c36934ccf43a8887d43c0253c2f141f5ab35a0",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p2_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p2_r0p35.npz",
+    "sha256": "eb0e3166742ca67c7c50b024d968a85862cb85de5d3e656e73cde20edcfc0640",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p2_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p2_r0p5.npz",
+    "sha256": "ab3f554f74bc890ff2206d32122391775dd9a9f7a1d9bb9e4fad2d52dd52d47d",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p2_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p2_r0p5.npz",
+    "sha256": "a6b49c927ac7df4a3eaac30b3a9353cfc2dbd40341c3c642020314561c8159f9",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p2_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p2_r0p5.npz",
+    "sha256": "f11776595a471efe2ffb4c8037aa0bb83b7c135b97cadddecd34d842ab5b1b71",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p2_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p3_r0p1.npz",
+    "sha256": "356217c65f620fb48ca62137a6189c6efe72fd4f9fcb95f5246bb6162bde275c",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p3_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p3_r0p1.npz",
+    "sha256": "0a429265f23baab80b52972818f43d166be485744516e23a8bff01e291676fcc",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p3_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p3_r0p1.npz",
+    "sha256": "cf182aa20163d6cdf20f0a4bc1b818fec4daea300aa0163f919e2e3fc711fbb4",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p3_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p3_r0p2.npz",
+    "sha256": "e5689de4f8c33217197740985fe886eff3b06a6aff6bd2706a5522e45e24711c",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p3_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p3_r0p2.npz",
+    "sha256": "08473e7feeec740afc25d828b4a04414f22d6842842452d209fdd8ee0838cb07",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p3_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p3_r0p2.npz",
+    "sha256": "e563c4df124c08f394caa4c67d7b51fc17390ec4a072ed25b816820225728f36",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p3_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p3_r0p35.npz",
+    "sha256": "ecd1fee7342185f794b024fd3e5b5967cf43d664d1afdcfe8e331264f22c8adb",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p3_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p3_r0p35.npz",
+    "sha256": "7f37424c52b4861fe8dcaddf0d15440cfce48b9a9dc1cdcc456b1a6076154a35",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p3_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p3_r0p35.npz",
+    "sha256": "20e24f1cd079f03816adeca907194e9c9a7f926ecbb987f7696fcf2ccb4c1825",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p3_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_lognormal_p0p3_r0p5.npz",
+    "sha256": "5d1a89c30ebc8dd168e742c8c3669835d8e94f118e0d43bfa78891102e026da1",
+    "target": "data\\main\\samples\\validation_quality_lognormal_p0p3_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_lognormal_p0p3_r0p5.npz",
+    "sha256": "295e7cc7e269c2efbdb85544d0120eef3d2ddb8bf63ac3cf39167a5f2b79bda7",
+    "target": "data\\main\\samples\\confirmation_quality_lognormal_p0p3_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_lognormal_p0p3_r0p5.npz",
+    "sha256": "6b759ac588a63a964327c55a8def8f458e2e9908a36d5683405aca38731b45d5",
+    "target": "data\\main\\samples\\test_quality_lognormal_p0p3_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p05_r0p1.npz",
+    "sha256": "9ed56f1041296d6a34fd41c199387aa8e8d8ef43a31d0d02abf95a0c354d3206",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p05_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p05_r0p1.npz",
+    "sha256": "4ac93dbea5200859f2b53fa071afda09b9ad80285507b5e83b9ebb7108251f6d",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p05_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p05_r0p1.npz",
+    "sha256": "4fc07b966b2b20512af1538ca26e763ff641fa82d12f7642b1e3e585ef30c84a",
+    "target": "data\\main\\samples\\test_quality_normal_p0p05_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p05_r0p2.npz",
+    "sha256": "2f55dda0609babc552f8a869c4a0bbba6c4b95c4a8b9b84766b6d8942c4d76d0",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p05_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p05_r0p2.npz",
+    "sha256": "cd62bff3ecf9f9e3f6e158f1c7b3c39de06bab4b828a40f690198d8a8114895e",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p05_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p05_r0p2.npz",
+    "sha256": "a4d8c8fa0bb4b9d838ae756bb19aa89e0fe7ff6ac6691230b4e433a5fc863e40",
+    "target": "data\\main\\samples\\test_quality_normal_p0p05_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p05_r0p35.npz",
+    "sha256": "6771c155a375759746f27a08afcc335106cd9bf794c9cc40c017428f07353b38",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p05_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p05_r0p35.npz",
+    "sha256": "cb02fb148cd4ae7ea251b6137ba9b28f5f436d7a5f3a8fbea1afb2c930bbfec8",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p05_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p05_r0p35.npz",
+    "sha256": "c671c628bc351824f98682409f4ad1bb042cfdd2790ac957d9c4c5d1a816e563",
+    "target": "data\\main\\samples\\test_quality_normal_p0p05_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p05_r0p5.npz",
+    "sha256": "1629862bad6657818e9d62f9dc2a7488a0ec48d3035432d44aaf25b9cba11344",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p05_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p05_r0p5.npz",
+    "sha256": "9d6251614336b74ce447f9392ad7f83dbd8f217fe24051f034e14f79d55e7a5b",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p05_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p05_r0p5.npz",
+    "sha256": "1880218a1a1304711d4e4715fc84c540ff506a3a87f0d14710da26cb510628a5",
+    "target": "data\\main\\samples\\test_quality_normal_p0p05_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p1_r0p1.npz",
+    "sha256": "6714d564781e5ae975c71053a34b47f3f1f8149a78ebf70f6057d0bf3c1cc1c4",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p1_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p1_r0p1.npz",
+    "sha256": "382140eba528d78e06234e9f49b400ae1da25a9f932b297378b652504a6966f4",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p1_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p1_r0p1.npz",
+    "sha256": "816a44220c0bc360c532d0448bb0b3f84ad4c31215e61d70b3bcf70d201d6e84",
+    "target": "data\\main\\samples\\test_quality_normal_p0p1_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p1_r0p2.npz",
+    "sha256": "bb187a6ced2d48a3cd9f8dae9d1f123987bbb176178d14e4a03ea292bda69163",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p1_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p1_r0p2.npz",
+    "sha256": "6ba4c8009ea8c29bd0e605b3f479fb47faa8c508e3d657286d7be5a7532f1a57",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p1_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p1_r0p2.npz",
+    "sha256": "0125a84b7d5a3847906a9aa3cba81b90f2044bbb61d910047a381ba89e7865b1",
+    "target": "data\\main\\samples\\test_quality_normal_p0p1_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p1_r0p35.npz",
+    "sha256": "acfe80fcc0b6a8b7a34cea23fbc9ef655770dc464a0081bf261820c4a557a923",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p1_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p1_r0p35.npz",
+    "sha256": "9ab5102150e305c96aa2469c371afe436d16b8b8ff9b8c85ce4dcbfba9f13b6a",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p1_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p1_r0p35.npz",
+    "sha256": "4926db1dc22452b9a5f2508a9ea7d4207d4cc94a992caa709ced6e54d6677b9d",
+    "target": "data\\main\\samples\\test_quality_normal_p0p1_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p1_r0p5.npz",
+    "sha256": "5ce6caab10b7fb509f311453b9f3cacfb9ec4e5e2127f0ccdbfffe656f876ee8",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p1_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p1_r0p5.npz",
+    "sha256": "5c1f10e0bb7ac00c030430f3aa37ed848b03ac6b783530d678a29c9e9405ee0c",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p1_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p1_r0p5.npz",
+    "sha256": "1b1ec2eb53b88b3568a6850cdab1d33244666087bb57d3e1e86ec29174869bf0",
+    "target": "data\\main\\samples\\test_quality_normal_p0p1_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p2_r0p1.npz",
+    "sha256": "1ac999805414e423ecead340d596742bae00c8f0ec5d1233f785a987f86c4964",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p2_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p2_r0p1.npz",
+    "sha256": "dd6f796501e09cd50db1fa3ef7980821f78a47775b83b0562e713b37c8e242ac",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p2_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p2_r0p1.npz",
+    "sha256": "658f85ebf33fc9c4909e73508ae33f8e3f611d0e9582f4a1dfa19a7a9c425812",
+    "target": "data\\main\\samples\\test_quality_normal_p0p2_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p2_r0p2.npz",
+    "sha256": "8dc45a9f32d70de2fa66c9d7a48ce1394f7c3de2c976896a7645f057ce9db1d6",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p2_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p2_r0p2.npz",
+    "sha256": "b1e84188e19f8ffa5600fc2fbb00f46d84380445d587d30fe17bee1ad304c8e6",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p2_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p2_r0p2.npz",
+    "sha256": "888674b8969e6b36643f1f5029cdc57bcb919c19cac3afd8af9fe6dc559fc3d6",
+    "target": "data\\main\\samples\\test_quality_normal_p0p2_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p2_r0p35.npz",
+    "sha256": "ee2689011b7d43b457317e787bd2ad5cae82a7a545e5686f632233068beeffef",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p2_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p2_r0p35.npz",
+    "sha256": "97b95b9bf879f437813e18c90cd6fcb1dd605001464f826d67c0031196743b06",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p2_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p2_r0p35.npz",
+    "sha256": "689a0fe5f0dcadd061aac03153708390f7a85d231e3014c17a30edcc20f8b726",
+    "target": "data\\main\\samples\\test_quality_normal_p0p2_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p2_r0p5.npz",
+    "sha256": "afea000484632988101bab2c3bfb8590e5e660d584e528ce1911397ebf872fd4",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p2_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p2_r0p5.npz",
+    "sha256": "d6203adf9e7ef5bc75c2c609a8367124c2b92b019c5533b589c259391fa1be7e",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p2_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p2_r0p5.npz",
+    "sha256": "9ef9fc400c912a99b76867df1cbaeeee7a6602d65439a166ac785e622d12c228",
+    "target": "data\\main\\samples\\test_quality_normal_p0p2_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p3_r0p1.npz",
+    "sha256": "f32c83c44bcd9828ee5ab6394a9ed8fca73dc64b4133ea9f7a6aaddbab2d7bd2",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p3_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p3_r0p1.npz",
+    "sha256": "ee91cd54b915747185d7d04d0ebcace4ced0b22b50148454c8ecb70050b72058",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p3_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p3_r0p1.npz",
+    "sha256": "67664e5d6da2a72cedc6f978b0f727dad55e6d4c05963eb27db5b971174fe631",
+    "target": "data\\main\\samples\\test_quality_normal_p0p3_r0p1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p3_r0p2.npz",
+    "sha256": "b88f5a52d7334c152ad968c323c2e4aaecb560272258619cff6df2159ad6abe6",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p3_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p3_r0p2.npz",
+    "sha256": "583d34e852168dcc12709561c98a5a56a7512aebaa1bf8b6b822be1843ffa2c2",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p3_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p3_r0p2.npz",
+    "sha256": "9f5bf57dc101084a6b6fd6eec71e8ef1af9de55967fb9433e1c7d2d3cc110778",
+    "target": "data\\main\\samples\\test_quality_normal_p0p3_r0p2.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p3_r0p35.npz",
+    "sha256": "da32d4b4f148711b239b17ec905bfca574dab51eae0e3b7ad202a4200618fc37",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p3_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p3_r0p35.npz",
+    "sha256": "66af6e17be0877aa7b38286b2ed7fcb280a91fda8cbfd53b01ba0092b5695c8d",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p3_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p3_r0p35.npz",
+    "sha256": "5084aafb94426c4bac44e622b17336a4c99a63d7755b748dc15172400f647974",
+    "target": "data\\main\\samples\\test_quality_normal_p0p3_r0p35.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_quality_normal_p0p3_r0p5.npz",
+    "sha256": "e36441554d419977ad4024f945c5ce650d1475e21e00814f1594a5b05ba3247e",
+    "target": "data\\main\\samples\\validation_quality_normal_p0p3_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_quality_normal_p0p3_r0p5.npz",
+    "sha256": "21ce4abcb6ea2fcab0ca5d0262dc559607cc96e30cbd0c2bb0e38e8d727e6c96",
+    "target": "data\\main\\samples\\confirmation_quality_normal_p0p3_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_quality_normal_p0p3_r0p5.npz",
+    "sha256": "477d913ffb8f6f1fdc3109c22fe6ad9b18a7e57a8d260c937e378fc66177684b",
+    "target": "data\\main\\samples\\test_quality_normal_p0p3_r0p5.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np10_lognormal_shift0p3_downward.npz",
+    "sha256": "8f4904499eee8aaf136ad89a6f2792faf660d88f18409a0ff0e996a07b0ce9bb",
+    "target": "data\\main\\samples\\validation_sample_np10_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np10_lognormal_shift0p3_downward.npz",
+    "sha256": "d9d32cf28d1de25a48d7c3be2b03ec680cb02983620c8122aa30d584680f295b",
+    "target": "data\\main\\samples\\confirmation_sample_np10_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np10_lognormal_shift0p3_downward.npz",
+    "sha256": "2774b42c4f5326259b7dabf602e1ab8c50cb8834e9acac6d8d216cc4d01bf87e",
+    "target": "data\\main\\samples\\test_sample_np10_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np10_lognormal_shift0p3_upward.npz",
+    "sha256": "9c03139642622fbc4f4711a56fd926b7a90404025635264818de0d4209b53892",
+    "target": "data\\main\\samples\\validation_sample_np10_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np10_lognormal_shift0p3_upward.npz",
+    "sha256": "fb3dc1aa02b0e675a6c36f0169d901999a2561eb1ff4d4cc722a8312d297eb5f",
+    "target": "data\\main\\samples\\confirmation_sample_np10_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np10_lognormal_shift0p3_upward.npz",
+    "sha256": "f1dfae8b8b4477c07f10db894ca2ed1551193ff5fd836ec8aebd7516cc0484aa",
+    "target": "data\\main\\samples\\test_sample_np10_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np10_normal_shift0p3_downward.npz",
+    "sha256": "7c1d8022339e7b344a663b88cb32ff99f3e7e34374cf30bea647beb2d0ab7b74",
+    "target": "data\\main\\samples\\validation_sample_np10_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np10_normal_shift0p3_downward.npz",
+    "sha256": "328a87dd8e01d10d395de333267691cf8728adbdebc493f95e9a429281509a20",
+    "target": "data\\main\\samples\\confirmation_sample_np10_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np10_normal_shift0p3_downward.npz",
+    "sha256": "06c4bfb2be05b96875d54d13737dfd9111dff6df625d0b9b6ab3fde5884da78d",
+    "target": "data\\main\\samples\\test_sample_np10_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np10_normal_shift0p3_upward.npz",
+    "sha256": "c749c7ff0f8eb6fb07bffb8436ab7bc9f7349f3887af16838201c208eb8c9a69",
+    "target": "data\\main\\samples\\validation_sample_np10_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np10_normal_shift0p3_upward.npz",
+    "sha256": "586138f6b0d3d71d457b5c27aaa46577e2f788e3eb0eafd7704dbdc22fc3d526",
+    "target": "data\\main\\samples\\confirmation_sample_np10_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np10_normal_shift0p3_upward.npz",
+    "sha256": "5ceefaee0231d693868db38871634034a4f922ab24b93333a4659773cb0e0780",
+    "target": "data\\main\\samples\\test_sample_np10_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np10_uniform_shift0.npz",
+    "sha256": "95fffd1c58d4f3207eb43b1187b4f25666945485cec7fb445af6d29039fdac23",
+    "target": "data\\main\\samples\\validation_sample_np10_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np10_uniform_shift0.npz",
+    "sha256": "38ef117c0fe7ec90c091a75becb8fce4ae500f7d8ca7d6a8fcddf040e9facb9e",
+    "target": "data\\main\\samples\\confirmation_sample_np10_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np10_uniform_shift0.npz",
+    "sha256": "4d87da400e1e024524b937c719b55375868de89e71ff58da851d3f14f74a9bfc",
+    "target": "data\\main\\samples\\test_sample_np10_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np15_lognormal_shift0p3_downward.npz",
+    "sha256": "359f706b5ff6ae17dd4c781284d2bdfcef23a389971d5c85031f84709698bc7b",
+    "target": "data\\main\\samples\\validation_sample_np15_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np15_lognormal_shift0p3_downward.npz",
+    "sha256": "99a56ae6736fc4b5e1a8aa8e9af3e2d0fc14a69c59ced44a98dfeb7603070fd6",
+    "target": "data\\main\\samples\\confirmation_sample_np15_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np15_lognormal_shift0p3_downward.npz",
+    "sha256": "dfe3d4e463fb8fba6e7389b8f9dd10b4112eed9e2927a850196fa9b2613b44a7",
+    "target": "data\\main\\samples\\test_sample_np15_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np15_lognormal_shift0p3_upward.npz",
+    "sha256": "e6ce7028fdfa78e16c48c14cd05e806790309c7d6ea8fbf4922eb6fe8ee8c1b1",
+    "target": "data\\main\\samples\\validation_sample_np15_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np15_lognormal_shift0p3_upward.npz",
+    "sha256": "6590dc5aa6928d7ad6ffab574ef9f9a48ea16561e9fe1d813fc952695f6247fa",
+    "target": "data\\main\\samples\\confirmation_sample_np15_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np15_lognormal_shift0p3_upward.npz",
+    "sha256": "6ffe9b3b27df9f5c1121a8c2a813df625b963d26afca3d378cd625c029c6f576",
+    "target": "data\\main\\samples\\test_sample_np15_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np15_normal_shift0p3_downward.npz",
+    "sha256": "8ec9243cc9ec2cd188eabff96c3c504f556f83a9e31210a121bd8726f035a72f",
+    "target": "data\\main\\samples\\validation_sample_np15_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np15_normal_shift0p3_downward.npz",
+    "sha256": "8033760afe81d613fcda5b2bcd19dafd7b7ecf9d65c37f44d62f25bbca370f79",
+    "target": "data\\main\\samples\\confirmation_sample_np15_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np15_normal_shift0p3_downward.npz",
+    "sha256": "41defff6e09cb878a0d0771eea249816ff5b9e045b75dae22aaa75d8cc02ae1e",
+    "target": "data\\main\\samples\\test_sample_np15_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np15_normal_shift0p3_upward.npz",
+    "sha256": "c64aa5aacb531866975985ee3cf0724f9f607b5af2de3ea0e0896a96cfd19a45",
+    "target": "data\\main\\samples\\validation_sample_np15_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np15_normal_shift0p3_upward.npz",
+    "sha256": "19b7bd01b239863b8f2656d9eabc73098a93faddf307f7fa9548dc912f8d8fb5",
+    "target": "data\\main\\samples\\confirmation_sample_np15_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np15_normal_shift0p3_upward.npz",
+    "sha256": "ac4d720b770fc8e2a1384a9b09b1f7a1596e2413b726ce580e60b3d4ccef0d6e",
+    "target": "data\\main\\samples\\test_sample_np15_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np15_uniform_shift0.npz",
+    "sha256": "82ed48a54bcd58c0e7d226dcd2f3cd7382c72691cf8568c8e3fccd7092fcc373",
+    "target": "data\\main\\samples\\validation_sample_np15_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np15_uniform_shift0.npz",
+    "sha256": "a6efe3530657b1caadd83ee7396b0c30b526a1e3977ae1d500e37ca10b3b1e14",
+    "target": "data\\main\\samples\\confirmation_sample_np15_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np15_uniform_shift0.npz",
+    "sha256": "fc3dd9aa7bff1ed7a6ba4c0d6a070a33df5c5f6d13ae5867e90f93c8adcb252d",
+    "target": "data\\main\\samples\\test_sample_np15_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np20_lognormal_shift0p3_downward.npz",
+    "sha256": "657ef4e699abb00fdbac61425ab2df36216c4e2e66b3a0c201a953ab7ce3bd4c",
+    "target": "data\\main\\samples\\validation_sample_np20_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np20_lognormal_shift0p3_downward.npz",
+    "sha256": "87b1f0c397ebe071774abd4352ddc68bd76e9686854e34f13d9c575c46070f8d",
+    "target": "data\\main\\samples\\confirmation_sample_np20_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np20_lognormal_shift0p3_downward.npz",
+    "sha256": "19ae828d0ac43c1ca92928636acd8fba3b0bdbf77e007fe3cbc75b26c90cb634",
+    "target": "data\\main\\samples\\test_sample_np20_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np20_lognormal_shift0p3_upward.npz",
+    "sha256": "ff5230f5df47dd1f887a1796dcc9beafbe035a2e03ca88e241c646dedb6e8436",
+    "target": "data\\main\\samples\\validation_sample_np20_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np20_lognormal_shift0p3_upward.npz",
+    "sha256": "e0ccdc1a47c1463966298450e9648aed47383e5556c9d64d1fe9725b731b725d",
+    "target": "data\\main\\samples\\confirmation_sample_np20_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np20_lognormal_shift0p3_upward.npz",
+    "sha256": "3fc90ecd67ab5c30b8ed4275331b5630d4bcdf87b3ed81625decfc5f9a32362f",
+    "target": "data\\main\\samples\\test_sample_np20_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np20_normal_shift0p3_downward.npz",
+    "sha256": "71ea129d2118234079e2946383e48c1eb4d2a378dc7855624678d00c5d9ac901",
+    "target": "data\\main\\samples\\validation_sample_np20_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np20_normal_shift0p3_downward.npz",
+    "sha256": "3bc2813c1465ac973752106cd1015cc5a915d1515905bba57222ec05427baf37",
+    "target": "data\\main\\samples\\confirmation_sample_np20_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np20_normal_shift0p3_downward.npz",
+    "sha256": "7f3a95c8a39029876d988911cd59ed0bfecc0abe9e7e20e2d87e78821012a697",
+    "target": "data\\main\\samples\\test_sample_np20_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np20_normal_shift0p3_upward.npz",
+    "sha256": "a3def56fcac1166b5f88db4fd6d7996e10bd9fcb8cd47a6f8d023628ecbcb5d2",
+    "target": "data\\main\\samples\\validation_sample_np20_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np20_normal_shift0p3_upward.npz",
+    "sha256": "c3a1920fcf0babacac613cc33ec3be418400b1ae78fcc4c24f622f43cdc4ee32",
+    "target": "data\\main\\samples\\confirmation_sample_np20_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np20_normal_shift0p3_upward.npz",
+    "sha256": "00832736fd1adbf642dcbd3343c64acd6a78e45b92ede7b04d38057da8cf906e",
+    "target": "data\\main\\samples\\test_sample_np20_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np20_uniform_shift0.npz",
+    "sha256": "e8c66f65f6bafeac07383b56879ea49baad3193170f2e8e301674f333637d1da",
+    "target": "data\\main\\samples\\validation_sample_np20_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np20_uniform_shift0.npz",
+    "sha256": "94b451c0b07c3cdc93a88dcfc54eb1bd682578273dac062fe20da57ffcf1100a",
+    "target": "data\\main\\samples\\confirmation_sample_np20_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np20_uniform_shift0.npz",
+    "sha256": "73e4790cff257da421d5803901ce8834733d9813330ce2237fdc040aa692563d",
+    "target": "data\\main\\samples\\test_sample_np20_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np25_lognormal_shift0p3_downward.npz",
+    "sha256": "769252d27b1fe3db476b280194a3052d88f3494b680c670951105b3255cb72a5",
+    "target": "data\\main\\samples\\validation_sample_np25_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np25_lognormal_shift0p3_downward.npz",
+    "sha256": "b74dcaa17e059bef17702158903cbf68aa41560b1349b74da07f7ddf625eb7f8",
+    "target": "data\\main\\samples\\confirmation_sample_np25_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np25_lognormal_shift0p3_downward.npz",
+    "sha256": "606fd749b944dabf22d5e50dc78bbe4e4509c61ade4598473ada4c0e0e64edb8",
+    "target": "data\\main\\samples\\test_sample_np25_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np25_lognormal_shift0p3_upward.npz",
+    "sha256": "4abed8443e1fa44c2de28d64709da105ee959de0f947a60b257259f6d961db16",
+    "target": "data\\main\\samples\\validation_sample_np25_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np25_lognormal_shift0p3_upward.npz",
+    "sha256": "3a16d4dabc5ecb25e15e5c38b5958c41215c4128acb58cfe18bea30c964de28a",
+    "target": "data\\main\\samples\\confirmation_sample_np25_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np25_lognormal_shift0p3_upward.npz",
+    "sha256": "72e023b7b1eeb68815149433963c812978120c4fd06d766539d93ddd46295504",
+    "target": "data\\main\\samples\\test_sample_np25_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np25_normal_shift0p3_downward.npz",
+    "sha256": "017ec641485f14c95979a55b18aacfa41d2e47bc2da1cb0cfe049f987a1f507a",
+    "target": "data\\main\\samples\\validation_sample_np25_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np25_normal_shift0p3_downward.npz",
+    "sha256": "ed5afde5a93e96a2919f7c567e5369b316800ec519c2984bcf257dd914eb28f5",
+    "target": "data\\main\\samples\\confirmation_sample_np25_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np25_normal_shift0p3_downward.npz",
+    "sha256": "ac5fb87e261d1cb8eb3b316d5b95556b53424e5a931d13072692d777a6c969ab",
+    "target": "data\\main\\samples\\test_sample_np25_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np25_normal_shift0p3_upward.npz",
+    "sha256": "d766c3c8b476177b424e0f6a5856756e2bf4aac552a0688bd2ddcdb5ff28f3a7",
+    "target": "data\\main\\samples\\validation_sample_np25_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np25_normal_shift0p3_upward.npz",
+    "sha256": "d19c911c514369f1230e162568601541faad7e3724fddc231c2eeb7021346e7e",
+    "target": "data\\main\\samples\\confirmation_sample_np25_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np25_normal_shift0p3_upward.npz",
+    "sha256": "c5feb8437bcc3363b62e0c1d61499eefbba082ace75f8175089aa0732f3bf53a",
+    "target": "data\\main\\samples\\test_sample_np25_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np25_uniform_shift0.npz",
+    "sha256": "c73133a80bfd267669d03e1076b8dcc857297e4c0b4ecc39f14fe04a88d4e580",
+    "target": "data\\main\\samples\\validation_sample_np25_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np25_uniform_shift0.npz",
+    "sha256": "d434763bb213669117ff1169a31f837df24373e6e95454949172bf71987a0f8e",
+    "target": "data\\main\\samples\\confirmation_sample_np25_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np25_uniform_shift0.npz",
+    "sha256": "318e6b4285a45ed4aeb1d516a5ad6d6382872cc5b3c4038d286b0b8cc41ca400",
+    "target": "data\\main\\samples\\test_sample_np25_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np30_lognormal_shift0p3_downward.npz",
+    "sha256": "757ce0b2e49a0dc40aed69c86d1042a0059a15e6d0d6a0cb9877bbad364a80ad",
+    "target": "data\\main\\samples\\validation_sample_np30_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np30_lognormal_shift0p3_downward.npz",
+    "sha256": "9304a7a6bca1e24aefbdc2299a67e0a95e580e3fb10cd0d18f06dd7f8dd9ab38",
+    "target": "data\\main\\samples\\confirmation_sample_np30_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np30_lognormal_shift0p3_downward.npz",
+    "sha256": "679b06a14fe87204e3890fc3106d448576fdfea52ad069e2fd333ff84a4de833",
+    "target": "data\\main\\samples\\test_sample_np30_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np30_lognormal_shift0p3_upward.npz",
+    "sha256": "cc232bf898bceb46754dbcc3c9adeaa822750789d77f9772bffacaf8580b6c9e",
+    "target": "data\\main\\samples\\validation_sample_np30_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np30_lognormal_shift0p3_upward.npz",
+    "sha256": "3b90f27bb6ad84025f01891218c51cc3de4a342ec629c1440e294fa8ebbb16ea",
+    "target": "data\\main\\samples\\confirmation_sample_np30_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np30_lognormal_shift0p3_upward.npz",
+    "sha256": "2e83a151eff9a9ef6e6197dc2da5e9e6aacde6c813e177bf3e9481982ff02a35",
+    "target": "data\\main\\samples\\test_sample_np30_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np30_normal_shift0p3_downward.npz",
+    "sha256": "c3374710ebfeacd435bafbd9b188d26cd693bca2582a5f53f502b5ddd979ca1c",
+    "target": "data\\main\\samples\\validation_sample_np30_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np30_normal_shift0p3_downward.npz",
+    "sha256": "67a36f800887bbaa572932d6f3b2918a768a2be925614fa669e418d490e584c8",
+    "target": "data\\main\\samples\\confirmation_sample_np30_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np30_normal_shift0p3_downward.npz",
+    "sha256": "2c4b86d2db177e190da8d6ed6112781bdf677c3809ffe2e36436c2cb3be8902a",
+    "target": "data\\main\\samples\\test_sample_np30_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np30_normal_shift0p3_upward.npz",
+    "sha256": "fa60d409b1556180b91f890ee016b0f8a503e290b8f966560a5a78c79edd1865",
+    "target": "data\\main\\samples\\validation_sample_np30_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np30_normal_shift0p3_upward.npz",
+    "sha256": "5432b4bd3089a08fcc64deaa23bf7b6be876c81ab5ac2192403ce8cd1df61ff0",
+    "target": "data\\main\\samples\\confirmation_sample_np30_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np30_normal_shift0p3_upward.npz",
+    "sha256": "e1f03cbdb22332fa5ad01e02d85e849a3420e7b82a202b05fac53e8e7e17b4f8",
+    "target": "data\\main\\samples\\test_sample_np30_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_sample_np30_uniform_shift0.npz",
+    "sha256": "beb34d4cd309e83398cfb2def85a04edd5bf7a8fd070bf3a0edf4f457bd38b65",
+    "target": "data\\main\\samples\\validation_sample_np30_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_sample_np30_uniform_shift0.npz",
+    "sha256": "17fd3b8686b4827bd4d6f57b6973d5d9a89fe4dfc7fdaa68aed0dd4ecd5fa958",
+    "target": "data\\main\\samples\\confirmation_sample_np30_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_sample_np30_uniform_shift0.npz",
+    "sha256": "5cafe4bb1a49a276a1323e534bee5424ea883f6f83ee42bf25059e9b4b5390ec",
+    "target": "data\\main\\samples\\test_sample_np30_uniform_shift0.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_lognormal_shift0_none.npz",
+    "sha256": "8033b0f04abb1298702bb6059cfd10d8f84ba7e5e9134f6979fdf03f4f85b512",
+    "target": "data\\main\\samples\\validation_shift_sens_lognormal_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_lognormal_shift0_none.npz",
+    "sha256": "ace97654d2353c07ec2624e403aeca79fae76f33aa4f4f15ba9be7cdb38e53b9",
+    "target": "data\\main\\samples\\confirmation_shift_sens_lognormal_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_lognormal_shift0_none.npz",
+    "sha256": "1b11920f9e7530700465de8be74fbec0d67ef0386871aa6b77dd5f7a36191806",
+    "target": "data\\main\\samples\\test_shift_sens_lognormal_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_lognormal_shift0p15_downward.npz",
+    "sha256": "e0b136f99879063bd522b5675da9143bc9abaa392b2df2bbb2c78816854f89b4",
+    "target": "data\\main\\samples\\validation_shift_sens_lognormal_shift0p15_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_lognormal_shift0p15_downward.npz",
+    "sha256": "e50bc0bb18b5c1f30adda6b966ab6f5dca17cbdbddbc0c991460fd9ba877e915",
+    "target": "data\\main\\samples\\confirmation_shift_sens_lognormal_shift0p15_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_lognormal_shift0p15_downward.npz",
+    "sha256": "a1b6227488f2da193a5c984ff7edd367de768c11690ebe3bebb6b758734d2c54",
+    "target": "data\\main\\samples\\test_shift_sens_lognormal_shift0p15_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_lognormal_shift0p15_upward.npz",
+    "sha256": "7a714a5ee1d73c4435fd6fbf904764e668fa67a8038e986d0165a221cef777a4",
+    "target": "data\\main\\samples\\validation_shift_sens_lognormal_shift0p15_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_lognormal_shift0p15_upward.npz",
+    "sha256": "674bcc94a12f769f8b3aa61b4033b22d804fd0e492b6e29d6ad046f202c6af40",
+    "target": "data\\main\\samples\\confirmation_shift_sens_lognormal_shift0p15_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_lognormal_shift0p15_upward.npz",
+    "sha256": "bb2474de8b25fd2d7962af2b4611145eafbdc563b9b2ab187813cf0e319d9c0c",
+    "target": "data\\main\\samples\\test_shift_sens_lognormal_shift0p15_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_lognormal_shift0p3_downward.npz",
+    "sha256": "9342d7e013d1597f3837abc29f2fb1f835d6be7c9fa9ff3711566e5914f049f7",
+    "target": "data\\main\\samples\\validation_shift_sens_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_lognormal_shift0p3_downward.npz",
+    "sha256": "3325662c4c0e3cdcab093d994d9e85abb9b940ccea46c0a8383f4e72d4aff333",
+    "target": "data\\main\\samples\\confirmation_shift_sens_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_lognormal_shift0p3_downward.npz",
+    "sha256": "48eda0d0dc8de660ec182486b09673322c489ea82577111269beb5f3a5effb5a",
+    "target": "data\\main\\samples\\test_shift_sens_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_lognormal_shift0p3_upward.npz",
+    "sha256": "821e5d114e2cb567816724fc04be7d28bc34c275f473bd677d84a19a06f394f8",
+    "target": "data\\main\\samples\\validation_shift_sens_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_lognormal_shift0p3_upward.npz",
+    "sha256": "dadce7f675bcf3a3181dc5bb6269a56a6f89391be62961f623d4cbe4972b9672",
+    "target": "data\\main\\samples\\confirmation_shift_sens_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_lognormal_shift0p3_upward.npz",
+    "sha256": "11ec26fdd940b805398de6417551791880c66a74dff3d9cb3a3371c1b1bcaef4",
+    "target": "data\\main\\samples\\test_shift_sens_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_lognormal_shift0p45_downward.npz",
+    "sha256": "c353c5a1e078a2a1bd5a59027af4e212a5e135366746793a56a3fa119f72f2b3",
+    "target": "data\\main\\samples\\validation_shift_sens_lognormal_shift0p45_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_lognormal_shift0p45_downward.npz",
+    "sha256": "b933cd41c3db4922e00d5249507eb8a94473876e4b23f192dac8e4c722aadb8f",
+    "target": "data\\main\\samples\\confirmation_shift_sens_lognormal_shift0p45_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_lognormal_shift0p45_downward.npz",
+    "sha256": "9d42255439fe5d074e2b82893a04cec8a5e6dcf7ddffbbaeee3b3fc148db3d32",
+    "target": "data\\main\\samples\\test_shift_sens_lognormal_shift0p45_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_lognormal_shift0p45_upward.npz",
+    "sha256": "07e66c49a7e78008b3fab3e25f50c794abec1332658049533c1e95b92656c298",
+    "target": "data\\main\\samples\\validation_shift_sens_lognormal_shift0p45_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_lognormal_shift0p45_upward.npz",
+    "sha256": "4da308dffe3715231961f895fac03d6b63d86f22467c4ee1ad5d625b0efedc20",
+    "target": "data\\main\\samples\\confirmation_shift_sens_lognormal_shift0p45_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_lognormal_shift0p45_upward.npz",
+    "sha256": "e5827fef3f279341e58697ba8605a88f7bbe52b21188fdc3fa3e6d64ba866c0c",
+    "target": "data\\main\\samples\\test_shift_sens_lognormal_shift0p45_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_normal_shift0_none.npz",
+    "sha256": "e73784f9bed50695216e908958c207de06147988861a5d1e8af4dd893ab8422a",
+    "target": "data\\main\\samples\\validation_shift_sens_normal_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_normal_shift0_none.npz",
+    "sha256": "641464c40a4d1fb20c180d6055cd886fc1401617b10d664775f985680a729bc7",
+    "target": "data\\main\\samples\\confirmation_shift_sens_normal_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_normal_shift0_none.npz",
+    "sha256": "4400f9bc92a67cb3d62284e228a706bf68383bf970dcbb499bda2b751b9c5944",
+    "target": "data\\main\\samples\\test_shift_sens_normal_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_normal_shift0p15_downward.npz",
+    "sha256": "a0934d28cd5877674ecc366a2d19dbe45e8689d6f180272e4b499ef0e7d262da",
+    "target": "data\\main\\samples\\validation_shift_sens_normal_shift0p15_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_normal_shift0p15_downward.npz",
+    "sha256": "3ecc2f8d01a237fb9bc8040bddb2a7a5232fe3ba541e8057d8df7319f31aaf42",
+    "target": "data\\main\\samples\\confirmation_shift_sens_normal_shift0p15_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_normal_shift0p15_downward.npz",
+    "sha256": "2362747386921120d5f48261c09d287490bb536963aef7fc70c9d5c849d17a76",
+    "target": "data\\main\\samples\\test_shift_sens_normal_shift0p15_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_normal_shift0p15_upward.npz",
+    "sha256": "88b95678d650914f92bdac60b52480509b6244e7f95215d50b609ba3682e2019",
+    "target": "data\\main\\samples\\validation_shift_sens_normal_shift0p15_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_normal_shift0p15_upward.npz",
+    "sha256": "adc258c8df62a1084800cbbb94d1eec86b736f0d41fa48dbe332324795af0303",
+    "target": "data\\main\\samples\\confirmation_shift_sens_normal_shift0p15_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_normal_shift0p15_upward.npz",
+    "sha256": "85bca821f438b38c2758f561dacbbe97e3da42b1840b5470319c4766e620e507",
+    "target": "data\\main\\samples\\test_shift_sens_normal_shift0p15_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_normal_shift0p3_downward.npz",
+    "sha256": "4d8aa60f90f85746f1d335dcfc9cc10a9a90d3ec48300eabcf5f684783d6b0a5",
+    "target": "data\\main\\samples\\validation_shift_sens_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_normal_shift0p3_downward.npz",
+    "sha256": "df3959476fb201cb6cccd3469554b88616d4bdaf60c45e5b2460d5ac08fdbc45",
+    "target": "data\\main\\samples\\confirmation_shift_sens_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_normal_shift0p3_downward.npz",
+    "sha256": "7b8fe3882d8bfc8e8b59b094ef4260212e9bbe5cfb154436cebd405db8312f1c",
+    "target": "data\\main\\samples\\test_shift_sens_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_normal_shift0p3_upward.npz",
+    "sha256": "2d01667a0789d12e9ad90b5cb4f5ad85c6c82f7c1cb4c96651a2cb366c7b5e8c",
+    "target": "data\\main\\samples\\validation_shift_sens_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_normal_shift0p3_upward.npz",
+    "sha256": "5b0a794349c992f317f58dcf6d250a963e05b77728bc39053f9f928f5c93550a",
+    "target": "data\\main\\samples\\confirmation_shift_sens_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_normal_shift0p3_upward.npz",
+    "sha256": "2887e006b47aaebbcb72b69355544e66dd37d6d4245393aa585f4e979803e28c",
+    "target": "data\\main\\samples\\test_shift_sens_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_normal_shift0p45_downward.npz",
+    "sha256": "383bc830284e051dfa2f9987ec22ef90c4b111a1834ad6c43fa7e7ae61b52bb1",
+    "target": "data\\main\\samples\\validation_shift_sens_normal_shift0p45_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_normal_shift0p45_downward.npz",
+    "sha256": "61ac07d5eb5c5f6421cefa0b11988994451649a5e387e4f3cf78128b61a3cb8f",
+    "target": "data\\main\\samples\\confirmation_shift_sens_normal_shift0p45_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_normal_shift0p45_downward.npz",
+    "sha256": "ab1c5a0bd703c35f3eb185613807ec1223046110377aecac4eddb3391955c34a",
+    "target": "data\\main\\samples\\test_shift_sens_normal_shift0p45_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\validation_shift_sens_normal_shift0p45_upward.npz",
+    "sha256": "65bfe241a22fa5fab7e30b931f694982e8786b21733139cb74fe21e558402f8c",
+    "target": "data\\main\\samples\\validation_shift_sens_normal_shift0p45_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\confirmation_shift_sens_normal_shift0p45_upward.npz",
+    "sha256": "3e861062fbeaefe7b890a3fc53085badf0a5f8dd1f521921a89c28ac76982c82",
+    "target": "data\\main\\samples\\confirmation_shift_sens_normal_shift0p45_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\01_原论文实验\\数据\\test_shift_sens_normal_shift0p45_upward.npz",
+    "sha256": "126448b314b13ec97373338659f895953860bd0fea64f02e8eedff683a488b20",
+    "target": "data\\main\\samples\\test_shift_sens_normal_shift0p45_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1_lognormal_shift0p3_downward.npz",
+    "sha256": "36921805025bec59f28092892bad18d1a85859b867f9ea36fcf7dbebdc9f098f",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1_lognormal_shift0p3_upward.npz",
+    "sha256": "c1f9dd641ba59ae87eb3c8fac1fe516a7f3e3a0bda43539e112716dda429ccc1",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1_normal_shift0p3_downward.npz",
+    "sha256": "e3fa1714dda104a9d7e5e041a6fb53913fddb196975b1a28374d8ec324d18af5",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1_normal_shift0p3_upward.npz",
+    "sha256": "caae29b87b0554cd1f23f66cdb905d36eea55d5faf4761aabdb2f5021e237d4d",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1_uniform_shift0_none.npz",
+    "sha256": "9206857a67f182724e8320878ad1e49e5d4d16b6f1b2934415cce51d47d0d98b",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1_uniform_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p2_lognormal_shift0p3_downward.npz",
+    "sha256": "c0be242d1e5b935b346f2a0e332d19ce75b9a4b77a815bea719d7c4529b49ddf",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p2_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p2_lognormal_shift0p3_upward.npz",
+    "sha256": "46601922edf5b5208ec4c6f44583cb2d5e0cb2d89a6e58833ef426b8dd7099e9",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p2_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p2_normal_shift0p3_downward.npz",
+    "sha256": "acd5312f8a04c91574f15f29d411285403891e9b14a74c3a208df835b5416848",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p2_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p2_normal_shift0p3_upward.npz",
+    "sha256": "ae3bad82f8420fa52439fecdc083f728fd48b8e7ec26b905a29faeb6d7ba0f87",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p2_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p2_uniform_shift0_none.npz",
+    "sha256": "de18cd46b7ba759fb62b90b0ebeac0af40e71a3813f08bdc8cd22770197d3150",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p2_uniform_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p3_lognormal_shift0p3_downward.npz",
+    "sha256": "2c65418401fbe0c301ba050d733f03fc36fdde6d857880e3fb7c767fe3ec3f28",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p3_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p3_lognormal_shift0p3_upward.npz",
+    "sha256": "684371a81276533d31ed7affc49a00dfef3c33536a17b98f04bbd42478bf30bc",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p3_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p3_normal_shift0p3_downward.npz",
+    "sha256": "c7c2e526c8680ae403315324ef0455c9d245a02cf381e50533dd013e699b61e1",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p3_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p3_normal_shift0p3_upward.npz",
+    "sha256": "564cfe354e021f8e8c82d547761c191d3f538ca0a31549fca0c24511905801dd",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p3_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_ad_kappa_1p3_uniform_shift0_none.npz",
+    "sha256": "3ea3a098e9446d17373386845f22a020e982fb409579d9d188aee238f309f2ec",
+    "target": "data\\main\\samples\\test_param_ad_kappa_1p3_uniform_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1_lognormal_shift0p3_downward.npz",
+    "sha256": "521618035f617ff0e06f4a2529c346f763f9d2c74cf441b76c98cef5835dbde7",
+    "target": "data\\main\\samples\\test_param_am_kappa_1_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1_lognormal_shift0p3_upward.npz",
+    "sha256": "5a383f29e26ed0e1dff6cf7f2122111607a64d830562bceb8c622162236f5d31",
+    "target": "data\\main\\samples\\test_param_am_kappa_1_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1_normal_shift0p3_downward.npz",
+    "sha256": "467d3ac291aa61c9846fb904cd6e7c9ef71085ad6b4480c0b00485b40de41699",
+    "target": "data\\main\\samples\\test_param_am_kappa_1_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1_normal_shift0p3_upward.npz",
+    "sha256": "ca28603e57b31121c6653a85ecaa6b66cf8e13edac1e282d3844c20d60d2fe54",
+    "target": "data\\main\\samples\\test_param_am_kappa_1_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1_uniform_shift0_none.npz",
+    "sha256": "255399e5ec5cfe99dafb5465216fe7dc547d247f4e071d5313631f34abc9b325",
+    "target": "data\\main\\samples\\test_param_am_kappa_1_uniform_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p2_lognormal_shift0p3_downward.npz",
+    "sha256": "ece5a1a0e4c09ed52767187647d8f2969744c360151ea09bf556160792f5d6ce",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p2_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p2_lognormal_shift0p3_upward.npz",
+    "sha256": "978d7620d5f86f0cb33c8815af79093a1e7f9566b91070924a59b30fc1bc6dbf",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p2_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p2_normal_shift0p3_downward.npz",
+    "sha256": "aa53748dc56fcbae2deae921ee7f120d764430cb186341a11dba72f22b277078",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p2_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p2_normal_shift0p3_upward.npz",
+    "sha256": "332bc5cda9507c4cab206d9f3ea3d2826d372ac655e698c15c42b168f266317d",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p2_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p2_uniform_shift0_none.npz",
+    "sha256": "04b0467c2bfe90d337b6f4d209a310b7861d97d4ad179c72465530069f534dc1",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p2_uniform_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p3_lognormal_shift0p3_downward.npz",
+    "sha256": "1ed8ed3045cb316e3468ff80910b19f9d40f981dcf32fdc695164b0887dc9c98",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p3_lognormal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p3_lognormal_shift0p3_upward.npz",
+    "sha256": "b5e56e66406222a306cc97a04b135029442b632b321e11e296e3c1f6deae1e28",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p3_lognormal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p3_normal_shift0p3_downward.npz",
+    "sha256": "d2e9e76d4289b14880355965e74b97be4fa8ee79b0c7f165c722527d6e109ae9",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p3_normal_shift0p3_downward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p3_normal_shift0p3_upward.npz",
+    "sha256": "8a1dfd43cc1a375c821668717423f52d34b719195938dfbe7cf9b660ceaf121b",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p3_normal_shift0p3_upward.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\02_正式评价\\参数敏感性样本\\param_am_kappa_1p3_uniform_shift0_none.npz",
+    "sha256": "b76d6b0665845c80e572c0f0bda307b9a9673f75485e3b1c7d52b7c1fc5a96f3",
+    "target": "data\\main\\samples\\test_param_am_kappa_1p3_uniform_shift0_none.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\冻结参数.json",
+    "sha256": "d4364c2206165e884da45898daec216e8c8272ee77bd0f588cc692ae561e75fa",
+    "target": "data\\main\\frozen_dro_parameters.json",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\02_SAAD校准\\原论文\\冻结权重.json",
+    "sha256": "60cd005847e556a70233662650dace82a344adb3b8b17d04291b440292db2cc4",
+    "target": "data\\main\\frozen_saa_weights.json",
+    "operation": "current calibration groups only"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\02_SAAD校准\\原论文\\全部候选逐情景评分.csv",
+    "sha256": "82eb7601026abd09f4d17f4cce1e2f7f1582c073c16a2ee0ed60e9ec2fad52b0",
+    "target": "data\\main\\saa_condition_scores.csv.gz",
+    "operation": "current groups only"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\02_SAAD校准\\原论文\\全部候选汇总评分.csv",
+    "sha256": "5a106a05150745346f6597de1ddb4ed8fe04fc1e603b5661cfb7e5994422f8e4",
+    "target": "data\\main\\saa_aggregate_scores.csv",
+    "operation": "current groups only"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\coarse_候选参数.csv",
+    "sha256": "b39d603c298f375485d8c151e574327824e4402608e2e1d5298590d69db130c1",
+    "target": "experiments\\01_main\\calibration\\coarse_candidates.csv",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\coarse_全部候选评分.csv",
+    "sha256": "e28a658227fb24685742cc3564f11347a7df3161b365a48ba0350d26fd09aa50",
+    "target": "experiments\\01_main\\calibration\\coarse_scores.csv",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\coarse_选择结果.csv",
+    "sha256": "06b31282febe2a783a295556bf8e1a7108f630185e176367a9e07bde338cf791",
+    "target": "experiments\\01_main\\calibration\\coarse_selected.csv",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\fine_候选参数.csv",
+    "sha256": "b259dc5fe691e4abe2a90bef9bba3fa8c36552de71086318ec6be90fbce52235",
+    "target": "experiments\\01_main\\calibration\\fine_candidates.csv",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\fine_全部候选评分.csv",
+    "sha256": "33d1fea298fde1b0a446d4bdbb9e8d0da1d356d9995f77844e2f88c31ef1aee2",
+    "target": "experiments\\01_main\\calibration\\fine_scores.csv",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\fine_选择结果.csv",
+    "sha256": "20bb03894a9500de1fa98e6b9c8f751cf40f19e5b6a9074d7b52e2587135594e",
+    "target": "experiments\\01_main\\calibration\\fine_selected.csv",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\coarse_0_uniform_1.npz",
+    "sha256": "d697d2380b2667d90bc8c6c681a33baaac96d55e67f93efaf1d194c24919278a",
+    "target": "experiments\\01_main\\calibration\\samples\\coarse_0_uniform_1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\coarse_1_normal_-1.npz",
+    "sha256": "bec452896e33c38e41a41af8bee7f3f7f97c9e26a559b8a32a9160838adcedd0",
+    "target": "experiments\\01_main\\calibration\\samples\\coarse_1_normal_-1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\coarse_2_normal_1.npz",
+    "sha256": "d97ea636f6a170848be951b954c170cd600f8eb2e4d3c21a82d311141d620003",
+    "target": "experiments\\01_main\\calibration\\samples\\coarse_2_normal_1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\coarse_3_lognormal_-1.npz",
+    "sha256": "9cf7eaac8eb7e7f3cf0e5d20706f76ee5aa9a68197209abd1d9f30395c7761c0",
+    "target": "experiments\\01_main\\calibration\\samples\\coarse_3_lognormal_-1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\coarse_4_lognormal_1.npz",
+    "sha256": "b23eb1d7ed2a9828e97179ad9176baa2ed9daeb74325fe476c098f6e58cbe6e4",
+    "target": "experiments\\01_main\\calibration\\samples\\coarse_4_lognormal_1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\fine_0_uniform_1.npz",
+    "sha256": "9be9f04a0adb2ee65a0db665abb974ce80db3b3d5a215818f8d4ce61122c0b60",
+    "target": "experiments\\01_main\\calibration\\samples\\fine_0_uniform_1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\fine_1_normal_-1.npz",
+    "sha256": "d5c78669d61d2e7a5e719629607c4767f39ac059a41f5f7d1da4ce0823762e67",
+    "target": "experiments\\01_main\\calibration\\samples\\fine_1_normal_-1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\fine_2_normal_1.npz",
+    "sha256": "f3e02e92c04feea0720907671f717a14ba5f4cf3d1ba102641b6d092a1a72a83",
+    "target": "experiments\\01_main\\calibration\\samples\\fine_2_normal_1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\fine_3_lognormal_-1.npz",
+    "sha256": "491df2e2b07172a2e96a4bb062c0bb7ca47af16d4b873ac329709d112c7c75fe",
+    "target": "experiments\\01_main\\calibration\\samples\\fine_3_lognormal_-1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\校准样本\\fine_4_lognormal_1.npz",
+    "sha256": "ea3f65356cc2b82b7c7652545ff0d49e08f9cdd5d3b0bfaca54385904371804d",
+    "target": "experiments\\01_main\\calibration\\samples\\fine_4_lognormal_1.npz",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\01_原DRO校准\\冻结参数.json",
+    "sha256": "3f22024f4f7c942d8883d2bf8ee341621e39b2d2f730d8d3998dba78fb454c92",
+    "target": "experiments\\01_main\\calibration\\tie_reference_parameters.json",
+    "operation": "copy"
+  },
+  {
+    "source": "D-DRO for Newsvendor\\实验结果\\ANOR重跑_shift0p30_alpha0p6\\00_calibration\\calibration_config.json",
+    "sha256": "ccddfcdc3d8fb5e0c6655cf372ab1756b9a0663e47f45cf28c0da3a49196db5f",
+    "target": "experiments\\01_main\\calibration\\design.json",
+    "operation": "remove machine path"
+  },
+  {
+    "source": "DRO大修修改\\批注修改_20261130\\01_代码与核验\\rebuild_figures_original_style.py",
+    "sha256": "cfb5a7de0c3039fa02907924e572cefffdc94583fffbccf63b856b2bc2bfcbf4",
+    "target": null,
+    "operation": "selected functions, equations unchanged; imports and paths adapted"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\04_统计与图表\\三张主表_模型均值.csv",
+    "sha256": "8d84d8230e8dddfe95a38b53898d9f181f13095ed1a4ef4614241d738d035219",
+    "target": "experiments\\01_main\\reference\\means.csv",
+    "operation": "current columns only"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\04_统计与图表\\三张主表_分布明细.csv",
+    "sha256": "483dd435a1caa738e35ebd912c5878d11cb8663eed6578594fc9595cb9ef9523",
+    "target": "experiments\\01_main\\reference\\family_means.csv",
+    "operation": "current columns only"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\04_统计与图表\\主实验24项_旧新配对统计.csv",
+    "sha256": "9dbdb8c52fd6a49748a1ca5ae899414b2ea7f0fa8ed87e9fc7acc2264dcbc247",
+    "target": "experiments\\01_main\\reference\\paired_tests.csv",
+    "operation": "current columns only"
+  },
+  {
+    "source": "DRO大修修改\\批注修改_20261130\\03_图表\\数据\\saa_weight_frozen_curve.csv",
+    "sha256": "5fd2deb997230d4b348fbc777619481c0a187269d06f84b5aa5fc4824b2e9dcf",
+    "target": "experiments\\07_saa_weight\\reference\\curve.csv",
+    "operation": "copy"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\候选逐实例\\fine\\DRO_AD_0048.csv",
+    "target": "experiments\\01_main\\calibration\\selected_trials\\DRO_AD_0048.csv",
+    "sha256": "1e9c233b75a7ed3438b778c5055a69eb2bab82b89dcca3447cf4cd4e19bd183d",
+    "operation": "final candidate details"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\候选逐实例\\fine\\DRO_AM_0072.csv",
+    "target": "experiments\\01_main\\calibration\\selected_trials\\DRO_AM_0072.csv",
+    "sha256": "92134d8985bf04be27eaafe8d426b1cd1e928c4a907c2988c014fa61603170b3",
+    "operation": "final candidate details"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\01_校准\\候选逐实例\\fine\\DRO_S_0010.csv",
+    "target": "experiments\\01_main\\calibration\\selected_trials\\DRO_S_0010.csv",
+    "sha256": "b05f5c450523d95d8fb383d13890701a7979e398e953226c13b9b07df97d0709",
+    "operation": "final candidate details"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.13_2.14_精确LP统一重算\\05_Wasserstein对照同步\\正式结果\\test_results.csv",
+    "target": "data/main/final_results.csv.gz",
+    "sha256": "cc55c9abe8d4374566704dc83416cd196bfddcdb8b774c507b348052da772189",
+    "operation": "Replace only the 1800 W-S rows by final exact radius-zero model; align paired references. All other formal records unchanged."
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "source": "DRO大修修改\\审稿人1.1_补充实验归档\\01_原权重3比1_AD内生修复与等量扩大\\代码\\supplement_exact_solvers.py",
+    "source_sha256": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+    "packaged_file": "src\\conflicts\\supplement_exact_solvers.py",
+    "adaptation": "Byte-identical solver.",
+    "packaged_sha256": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704"
+  },
+  {
+    "source": "DRO大修修改\\审稿人1.1_补充实验归档\\01_原权重3比1_AD内生修复与等量扩大\\代码\\hard_intersection_solver.py",
+    "source_sha256": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df",
+    "packaged_file": "src\\conflicts\\hard_intersection_solver.py",
+    "adaptation": "Byte-identical solver.",
+    "packaged_sha256": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df"
+  },
+  {
+    "source": "DRO大修修改\\审稿人1.1_补充实验归档\\02_AD统计半径与调优半径对照\\代码\\r1_conflict_experiments.py",
+    "source_sha256": "5f4bf0349c3d1f6578eaac783b765f7bda59081503ab79c21be16078032ff4e5",
+    "packaged_file": "src\\conflicts\\laws.py",
+    "adaptation": "Extracted Law, source_law, discrepancy and ks; no formula changed.",
+    "packaged_sha256": "4470d51ee098dab7c32fb34c3bf80fe6e1e84335228198bc5ffcb245dfd7e219"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\02_SAAD校准\\回复1.1原数据\\正式逐实例结果.csv",
+    "source_sha256": "8866bfa8bbe6407fc25ca5ca9afc7a98f5e7b123c72b2108dbd0709351445f87",
+    "packaged_file": "experiments\\03_repair_comparison\\results\\trial_results.csv",
+    "packaged_sha256": "15cd14de910fbee7f77b8229e83914ab029f7f1d0108ff453f44df81c76c0381",
+    "adaptation": "Selected final experiment/method rows; numerical values retained."
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\02_SAAD校准\\回复1.1原数据\\候选权重评分.csv",
+    "source_sha256": "c8fb7d7f51b8a18b7c1affb7e90611024a562770ed8d24405c4fadeca1f22ef1",
+    "packaged_file": "experiments\\03_repair_comparison\\results\\calibration_scores.csv",
+    "packaged_sha256": "212d6d5e0898ffeda6f8773402644f0c838d2d72b798d7a73a1b1f5d3cc1246b",
+    "adaptation": "Selected final experiment/method rows; numerical values retained."
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\02_SAAD校准\\回复1.1原数据\\配对差置信区间_新旧.csv",
+    "source_sha256": "3fd14baa3a0f0742029caa5485eb3a4977ea1a415230b392d244551b78f2261e",
+    "packaged_file": "experiments\\03_repair_comparison\\results\\reference_paired_statistics.csv",
+    "packaged_sha256": "a0096d77341fc8f0742ac3509a7e49b24fdbdc091d3f725ebcce984ca32bda59",
+    "adaptation": "Selected final experiment/method rows; numerical values retained."
+  },
+  {
+    "source": "DRO大修修改\\审稿人1.1_补充实验归档\\01_原权重3比1_AD内生修复与等量扩大\\数据\\all_source_samples.csv",
+    "source_sha256": "bc2005caa2768250af2a8cccedbeb2d97cea9678d6d522ad7a84948585f01028",
+    "packaged_file": "experiments\\03_repair_comparison\\data\\test_samples.csv",
+    "packaged_sha256": "0fe5491fcb6e33b101e7903d2122bf4dde9a24958a9a1473194545dcb793fa9f",
+    "adaptation": "Selected final experiment/method rows; numerical values retained."
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\02_回复1.1\\校准样本.csv",
+    "source_sha256": "373057c39081c644d91fe300453157d8d057bbc26506257537bb971a33501b70",
+    "packaged_file": "experiments\\03_repair_comparison\\data\\calibration_samples.csv",
+    "packaged_sha256": "e9c4e66d20932988cc4f37d3edbe800d2bc912899f3f20097b21cc1eb5b3556a",
+    "adaptation": "Selected final experiment/method rows; numerical values retained."
+  },
+  {
+    "source": "DRO大修修改\\审稿人1.1_补充实验归档\\02_AD统计半径与调优半径对照\\代码\\run_adaptive_experiments.py",
+    "source_sha256": "403b6172a2d45e5fe53956ab88106dd8d0481c815e1bb620c5165425e32b606e",
+    "packaged_file": "src/conflicts/workflow.py",
+    "adaptation": "Retained random-stream construction, rejection/quantile sampling, weighted quantile, conditional target evaluation and stratified bootstrap rules in a self-contained experiment entry. Removed original path/import dependencies and superseded comparisons.",
+    "packaged_sha256": "8ed17faf35ee68b37aadcba5d879ac15edcfe651627a8991f6387d160515578a"
+  },
+  {
+    "source": "DRO大修修改\\审稿人1.1_补充实验归档\\02_AD统计半径与调优半径对照\\代码\\shift_stress_experiment.py",
+    "source_sha256": "9e3313d32e6fa545180857508be068900d45931664c1cd15df27ddaff44bba77",
+    "packaged_file": "src/conflicts/workflow.py",
+    "adaptation": "Retained random-stream construction, rejection/quantile sampling, weighted quantile, conditional target evaluation and stratified bootstrap rules in a self-contained experiment entry. Removed original path/import dependencies and superseded comparisons.",
+    "packaged_sha256": "8ed17faf35ee68b37aadcba5d879ac15edcfe651627a8991f6387d160515578a"
+  },
+  {
+    "source": "DRO大修修改\\审稿人1.1_补充实验归档\\02_AD统计半径与调优半径对照\\代码\\anor_shift_alpha06_refresh.py",
+    "source_sha256": "3c3dc0e4d88e67d0fb89c6a9d0ccdd7fc9b69b12d2d548cc606e0e72e55e8d6f",
+    "packaged_file": "src/conflicts/workflow.py",
+    "adaptation": "Retained random-stream construction, rejection/quantile sampling, weighted quantile, conditional target evaluation and stratified bootstrap rules in a self-contained experiment entry. Removed original path/import dependencies and superseded comparisons.",
+    "packaged_sha256": "8ed17faf35ee68b37aadcba5d879ac15edcfe651627a8991f6387d160515578a"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.5_SAAD权重校准全面复核\\02_回复1.1\\run_r11_wsaa.py",
+    "source_sha256": "baeb3501b15c05ee402ef42185eee503047e6b2c4b472756e56247aab947085b",
+    "packaged_file": "src/conflicts/workflow.py",
+    "adaptation": "Retained random-stream construction, rejection/quantile sampling, weighted quantile, conditional target evaluation and stratified bootstrap rules in a self-contained experiment entry. Removed original path/import dependencies and superseded comparisons.",
+    "packaged_sha256": "8ed17faf35ee68b37aadcba5d879ac15edcfe651627a8991f6387d160515578a"
+  },
+  {
+    "source": "DRO大修修改\\审稿人2.12_下截断校准复核\\02_SAAD校准\\recalibrate_saad.py",
+    "source_sha256": "c06e260ae76322b2b40e626707267b92621b9212e004e33639c1146adb0f6d90",
+    "packaged_file": "src/conflicts/workflow.py",
+    "adaptation": "Retained random-stream construction, rejection/quantile sampling, weighted quantile, conditional target evaluation and stratified bootstrap rules in a self-contained experiment entry. Removed original path/import dependencies and superseded comparisons.",
+    "packaged_sha256": "8ed17faf35ee68b37aadcba5d879ac15edcfe651627a8991f6387d160515578a"
+  }
+]

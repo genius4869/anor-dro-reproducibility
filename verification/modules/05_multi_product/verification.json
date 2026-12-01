@@ -1,0 +1,18 @@
+{
+  "calibration_instances": 400,
+  "calibration_sample_max_difference": 5.684341886080802e-14,
+  "test_instances": 800,
+  "test_sample_max_difference": 2.842170943040401e-14,
+  "formal_rows": 12000,
+  "conflict_instances": 729,
+  "max_integration_error": 1.1368683772161603e-12,
+  "independent_probability_cases": 48,
+  "max_probability_gap": 6.210711944731884e-10,
+  "independent_cutting_plane_cases": 24,
+  "max_cutting_plane_gap": 2.2737367544323206e-13,
+  "weighted_saa_lp_cases": 12,
+  "max_weighted_saa_order_gap": 2.5579538487363607e-12,
+  "redundant_capacity_cases": 16,
+  "max_redundant_capacity_gap": 5.684341886080802e-14,
+  "status": "passed"
+}

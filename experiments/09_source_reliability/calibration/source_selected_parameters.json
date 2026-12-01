@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-11-13T12:21:28.023251+00:00",
+  "parameters": {
+    "A": {
+      "AD": [
+        0.238161734179,
+        1.183172585258,
+        2.075028777122,
+        1.959375242703
+      ],
+      "AM": [
+        0.195505902752,
+        0.855462484061
+      ],
+      "DRO_S": [
+        0.385127487935
+      ],
+      "WSAA_D": [
+        1.0
+      ]
+    },
+    "B": {
+      "AD": [
+        0.215474073752,
+        0.0,
+        0.8,
+        1.05
+      ],
+      "AM": [
+        0.016076845078,
+        2.92017947766
+      ],
+      "DRO_S": [
+        0.385127487935
+      ],
+      "WSAA_D": [
+        0.0
+      ]
+    },
+    "C": {
+      "AD": [
+        0.311019999427,
+        0.432737167099,
+        2.38768906258,
+        1.510787138026
+      ],
+      "AM": [
+        0.000282126486,
+        0.468710853718
+      ],
+      "DRO_S": [
+        0.385127487935
+      ],
+      "WSAA_D": [
+        0.54
+      ]
+    }
+  },
+  "records": [
+    {
+      "group_id": "A",
+      "model": "AD",
+      "params": [
+        0.238161734179,
+        1.183172585258,
+        2.075028777122,
+        1.959375242703
+      ],
+      "score": 0.07407239121346933,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.08,
+          0.32,
+          3.0,
+          1.1
+        ],
+        "previous_joint": [
+          0.207242081692,
+          0.276036854466,
+          1.591766153773,
+          1.261959102005
+        ],
+        "radius_only": [
+          0.564595561602,
+          0.384364715344,
+          3.0,
+          1.1
+        ],
+        "AD_POOLED": [
+          0.30773219666,
+          0.307538149052,
+          2.312098383158,
+          1.540791883133
+        ],
+        "diagnostic_rep0": [
+          0.30773219666,
+          0.307538149052,
+          2.312098383158,
+          1.540791883133
+        ],
+        "diagnostic_rep1": [
+          0.163198847441,
+          0.358524886396,
+          0.822839349974,
+          1.047758278623
+        ],
+        "diagnostic_rep2": [
+          0.207242081692,
+          0.276036854466,
+          1.591766153773,
+          1.261959102005
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.07543330867655867,
+        "previous_joint": 0.13436661815461354,
+        "radius_only": 0.1557764926114629,
+        "AD_POOLED": 0.14424941904183514,
+        "diagnostic_rep0": 0.14424941904183514,
+        "diagnostic_rep1": 0.2082871139053574,
+        "diagnostic_rep2": 0.13436661815461354
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0,
+        "radius_only": 0,
+        "AD_POOLED": 0,
+        "diagnostic_rep0": 0,
+        "diagnostic_rep1": 0,
+        "diagnostic_rep2": 0
+      },
+      "previous_score": 0.13436661815461354,
+      "original_score": 0.07543330867655867,
+      "pooled_score": 0.14424941904183514,
+      "saa_score": 0.14176290401610733,
+      "coarse_candidates": 846,
+      "full_candidates": 39,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "A",
+      "model": "AM",
+      "params": [
+        0.195505902752,
+        0.855462484061
+      ],
+      "score": 0.2788408214795835,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.21,
+          0.75
+        ],
+        "previous_joint": [
+          0.006349417034,
+          0.488729421422
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.28719619098407423,
+        "previous_joint": 0.3378710308112982
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0
+      },
+      "previous_score": 0.3378710308112982,
+      "original_score": 0.28719619098407423,
+      "pooled_score": null,
+      "saa_score": 0.14176290401610733,
+      "coarse_candidates": 650,
+      "full_candidates": 35,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "A",
+      "model": "DRO_S",
+      "params": [
+        0.385127487935
+      ],
+      "score": 0.3864088844564249,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.2
+        ],
+        "previous_joint": [
+          0.377599131
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.3949786059759193,
+        "previous_joint": 0.39497860642357296
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0
+      },
+      "previous_score": 0.39497860642357296,
+      "original_score": 0.3949786059759193,
+      "pooled_score": null,
+      "saa_score": 0.14176290401610733,
+      "coarse_candidates": 476,
+      "full_candidates": 35,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "A",
+      "model": "WSAA_D",
+      "params": [
+        1.0
+      ],
+      "score": 0.08400801885503727,
+      "n": 600,
+      "baseline_params": {
+        "pooled_sample_weight": [
+          0.6
+        ]
+      },
+      "baseline_scores": {
+        "pooled_sample_weight": 0.14176290401610733
+      },
+      "baseline_failures": {
+        "pooled_sample_weight": 0
+      },
+      "previous_score": null,
+      "original_score": null,
+      "pooled_score": null,
+      "saa_score": 0.14176290401610733,
+      "coarse_candidates": 0,
+      "full_candidates": 101,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "B",
+      "model": "AD",
+      "params": [
+        0.215474073752,
+        0.0,
+        0.8,
+        1.05
+      ],
+      "score": 0.09244165958374992,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.08,
+          0.32,
+          3.0,
+          1.1
+        ],
+        "previous_joint": [
+          0.207242081692,
+          0.276036854466,
+          1.591766153773,
+          1.261959102005
+        ],
+        "radius_only": [
+          0.564595561602,
+          0.384364715344,
+          3.0,
+          1.1
+        ],
+        "AD_POOLED": [
+          0.30773219666,
+          0.307538149052,
+          2.312098383158,
+          1.540791883133
+        ],
+        "diagnostic_rep0": [
+          0.30773219666,
+          0.307538149052,
+          2.312098383158,
+          1.540791883133
+        ],
+        "diagnostic_rep1": [
+          0.163198847441,
+          0.358524886396,
+          0.822839349974,
+          1.047758278623
+        ],
+        "diagnostic_rep2": [
+          0.207242081692,
+          0.276036854466,
+          1.591766153773,
+          1.261959102005
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.35797053920340055,
+        "previous_joint": 0.2023058214867777,
+        "radius_only": 0.18681000530067227,
+        "AD_POOLED": 0.18978131532192297,
+        "diagnostic_rep0": 0.18978131532192297,
+        "diagnostic_rep1": 0.150485905354993,
+        "diagnostic_rep2": 0.2023058214867777
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0,
+        "radius_only": 0,
+        "AD_POOLED": 0,
+        "diagnostic_rep0": 0,
+        "diagnostic_rep1": 0,
+        "diagnostic_rep2": 0
+      },
+      "previous_score": 0.2023058214867777,
+      "original_score": 0.35797053920340055,
+      "pooled_score": 0.18978131532192297,
+      "saa_score": 0.18903054113455903,
+      "coarse_candidates": 841,
+      "full_candidates": 38,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "B",
+      "model": "AM",
+      "params": [
+        0.016076845078,
+        2.92017947766
+      ],
+      "score": 0.09327341752536462,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.21,
+          0.75
+        ],
+        "previous_joint": [
+          0.006349417034,
+          0.488729421422
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.17144888591913104,
+        "previous_joint": 0.10561849155209506
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0
+      },
+      "previous_score": 0.10561849155209506,
+      "original_score": 0.17144888591913104,
+      "pooled_score": null,
+      "saa_score": 0.18903054113455903,
+      "coarse_candidates": 628,
+      "full_candidates": 36,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "B",
+      "model": "DRO_S",
+      "params": [
+        0.385127487935
+      ],
+      "score": 0.0877815838771548,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.2
+        ],
+        "previous_joint": [
+          0.377599131
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.09714004134497196,
+        "previous_joint": 0.0971400406042853
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0
+      },
+      "previous_score": 0.0971400406042853,
+      "original_score": 0.09714004134497196,
+      "pooled_score": null,
+      "saa_score": 0.18903054113455903,
+      "coarse_candidates": 432,
+      "full_candidates": 36,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "B",
+      "model": "WSAA_D",
+      "params": [
+        0.0
+      ],
+      "score": 0.10363143374553922,
+      "n": 600,
+      "baseline_params": {
+        "pooled_sample_weight": [
+          0.6
+        ]
+      },
+      "baseline_scores": {
+        "pooled_sample_weight": 0.18903054113455903
+      },
+      "baseline_failures": {
+        "pooled_sample_weight": 0
+      },
+      "previous_score": null,
+      "original_score": null,
+      "pooled_score": null,
+      "saa_score": 0.18903054113455903,
+      "coarse_candidates": 0,
+      "full_candidates": 101,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "C",
+      "model": "AD",
+      "params": [
+        0.311019999427,
+        0.432737167099,
+        2.38768906258,
+        1.510787138026
+      ],
+      "score": 0.16194107055721813,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.08,
+          0.32,
+          3.0,
+          1.1
+        ],
+        "previous_joint": [
+          0.207242081692,
+          0.276036854466,
+          1.591766153773,
+          1.261959102005
+        ],
+        "radius_only": [
+          0.564595561602,
+          0.384364715344,
+          3.0,
+          1.1
+        ],
+        "AD_POOLED": [
+          0.30773219666,
+          0.307538149052,
+          2.312098383158,
+          1.540791883133
+        ],
+        "diagnostic_rep0": [
+          0.30773219666,
+          0.307538149052,
+          2.312098383158,
+          1.540791883133
+        ],
+        "diagnostic_rep1": [
+          0.163198847441,
+          0.358524886396,
+          0.822839349974,
+          1.047758278623
+        ],
+        "diagnostic_rep2": [
+          0.207242081692,
+          0.276036854466,
+          1.591766153773,
+          1.261959102005
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.17867123100335913,
+        "previous_joint": 0.1660099440637258,
+        "radius_only": 0.17128986536106636,
+        "AD_POOLED": 0.16454490487898782,
+        "diagnostic_rep0": 0.16454490487898782,
+        "diagnostic_rep1": 0.17225585443570804,
+        "diagnostic_rep2": 0.1660099440637258
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0,
+        "radius_only": 0,
+        "AD_POOLED": 0,
+        "diagnostic_rep0": 0,
+        "diagnostic_rep1": 0,
+        "diagnostic_rep2": 0
+      },
+      "previous_score": 0.1660099440637258,
+      "original_score": 0.17867123100335913,
+      "pooled_score": 0.16454490487898782,
+      "saa_score": 0.17351805132919354,
+      "coarse_candidates": 846,
+      "full_candidates": 38,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "C",
+      "model": "AM",
+      "params": [
+        0.000282126486,
+        0.468710853718
+      ],
+      "score": 0.20335188531803342,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.21,
+          0.75
+        ],
+        "previous_joint": [
+          0.006349417034,
+          0.488729421422
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.2488931746399743,
+        "previous_joint": 0.20404104289111735
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0
+      },
+      "previous_score": 0.20404104289111735,
+      "original_score": 0.2488931746399743,
+      "pooled_score": null,
+      "saa_score": 0.17351805132919354,
+      "coarse_candidates": 647,
+      "full_candidates": 35,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "C",
+      "model": "DRO_S",
+      "params": [
+        0.385127487935
+      ],
+      "score": 0.20585971389755353,
+      "n": 600,
+      "baseline_params": {
+        "original": [
+          0.2
+        ],
+        "previous_joint": [
+          0.377599131
+        ]
+      },
+      "baseline_scores": {
+        "original": 0.21399524671132256,
+        "previous_joint": 0.21399524640362852
+      },
+      "baseline_failures": {
+        "original": 0,
+        "previous_joint": 0
+      },
+      "previous_score": 0.21399524640362852,
+      "original_score": 0.21399524671132256,
+      "pooled_score": null,
+      "saa_score": 0.17351805132919354,
+      "coarse_candidates": 476,
+      "full_candidates": 34,
+      "failed_candidates": 0
+    },
+    {
+      "group_id": "C",
+      "model": "WSAA_D",
+      "params": [
+        0.54
+      ],
+      "score": 0.17206018132819292,
+      "n": 600,
+      "baseline_params": {
+        "pooled_sample_weight": [
+          0.6
+        ]
+      },
+      "baseline_scores": {
+        "pooled_sample_weight": 0.17351805132919354
+      },
+      "baseline_failures": {
+        "pooled_sample_weight": 0
+      },
+      "previous_score": null,
+      "original_score": null,
+      "pooled_score": null,
+      "saa_score": 0.17351805132919354,
+      "coarse_candidates": 0,
+      "full_candidates": 101,
+      "failed_candidates": 0
+    }
+  ],
+  "objective": "mean population regret within each full source-environment calibration group",
+  "selection_rule": "minimum successful complete-calibration score with 1e-10 lexicographic tie rule; not a global-optimum claim",
+  "calibration_data_sha256": "cf97721846fbd13c0eb4b5e09e8cec6687b019161a12e6855dbc7e738c384c87",
+  "groups_sha256": "bae38901755427eae3aa87ae76101c5fdda5459855eb2917ee255ce5a49992ae",
+  "source_hashes": {
+    "r13_conditional_search.py": "5a3436c6288df7690f90ad921029e1d4d693b91db05dcff031f717ceba930b31",
+    "r13_conditional_core.py": "435fe0565ff3620e97ac143e0fc5fb427f63e374f19650627b42d0d02a328957",
+    "r13_tuned_core.py": "64d91c8152b72ac9fef54a9ed80354c667fdd5c0bd1dead02174fadc068d1cb1",
+    "r13_distributions.py": "c1553e1f1bff6e6fb97249ec404eea24d579a9fabc97c582826d4931add3ef3b",
+    "r12_core.py": "bb4df7525e2c78f791e52d727b9831288e959838cd0eb13f2bdc2ade22110663",
+    "supplement_exact_solvers.py": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+    "hard_intersection_solver.py": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df"
+  },
+  "history_sha256": {
+    "previous_joint_parameters.json": "cf9155768c0534a26f8e450e60106bf9713bd922863d1d1908328d85910dd363",
+    "previous_radius_parameters.json": "60b1949f78fadcf265b91e420f1777505f15d48ea777424b771c5cb667c9f20e",
+    "previous_diagnostic_parameters.json": "b047b69541cda634bb9ccaa138e889f292158ef9527ace08ba5bf009e2b93617"
+  },
+  "search_manifest_sha256": "84ad0a9f1225676841a53f3f9db705ae86a72daa0d5cc647916712a177702867",
+  "elapsed_seconds": 1172.8409397001378
+}

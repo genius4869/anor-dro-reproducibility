@@ -1,0 +1,81 @@
+{
+  "group_id": "B",
+  "model": "AD",
+  "params": [
+    0.215474073752,
+    0.0,
+    0.8,
+    1.05
+  ],
+  "score": 0.09244165958374992,
+  "n": 600,
+  "baseline_params": {
+    "original": [
+      0.08,
+      0.32,
+      3.0,
+      1.1
+    ],
+    "previous_joint": [
+      0.207242081692,
+      0.276036854466,
+      1.591766153773,
+      1.261959102005
+    ],
+    "radius_only": [
+      0.564595561602,
+      0.384364715344,
+      3.0,
+      1.1
+    ],
+    "AD_POOLED": [
+      0.30773219666,
+      0.307538149052,
+      2.312098383158,
+      1.540791883133
+    ],
+    "diagnostic_rep0": [
+      0.30773219666,
+      0.307538149052,
+      2.312098383158,
+      1.540791883133
+    ],
+    "diagnostic_rep1": [
+      0.163198847441,
+      0.358524886396,
+      0.822839349974,
+      1.047758278623
+    ],
+    "diagnostic_rep2": [
+      0.207242081692,
+      0.276036854466,
+      1.591766153773,
+      1.261959102005
+    ]
+  },
+  "baseline_scores": {
+    "original": 0.35797053920340055,
+    "previous_joint": 0.2023058214867777,
+    "radius_only": 0.18681000530067227,
+    "AD_POOLED": 0.18978131532192297,
+    "diagnostic_rep0": 0.18978131532192297,
+    "diagnostic_rep1": 0.150485905354993,
+    "diagnostic_rep2": 0.2023058214867777
+  },
+  "baseline_failures": {
+    "original": 0,
+    "previous_joint": 0,
+    "radius_only": 0,
+    "AD_POOLED": 0,
+    "diagnostic_rep0": 0,
+    "diagnostic_rep1": 0,
+    "diagnostic_rep2": 0
+  },
+  "previous_score": 0.2023058214867777,
+  "original_score": 0.35797053920340055,
+  "pooled_score": 0.18978131532192297,
+  "saa_score": 0.18903054113455903,
+  "coarse_candidates": 841,
+  "full_candidates": 38,
+  "failed_candidates": 0
+}

@@ -1,0 +1,9 @@
+{
+  "experiment": "weight",
+  "shared_data": "../../data/main",
+  "frozen_dro": "../../data/main/frozen_dro_parameters.json",
+  "frozen_saa": "../../data/main/frozen_saa_weights.json",
+  "figure": [
+    4
+  ]
+}

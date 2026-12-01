@@ -1,0 +1,12 @@
+{
+  "stage": "evaluate",
+  "instances": 800,
+  "decisions": 2400,
+  "maximum_errors": {
+    "q": 1.8744827912087203e-10,
+    "cost": 1.979643116101215e-10,
+    "regret": 6.493527937578847e-12,
+    "robust_cost": 1.5631940186722204e-13
+  },
+  "status": "passed"
+}

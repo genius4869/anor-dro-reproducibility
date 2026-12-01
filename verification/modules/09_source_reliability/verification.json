@@ -1,0 +1,25 @@
+{
+  "experiment": "09_source_reliability",
+  "manuscript_figure": 6,
+  "methods": [
+    "AD",
+    "AM",
+    "DRO_S",
+    "SAA_D",
+    "SAA_S"
+  ],
+  "test_information_rows": 3600,
+  "test_cases": 3600,
+  "results_rows": 18000,
+  "calibration_rows": 1800,
+  "source_design": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准",
+  "bootstrap": 10000,
+  "output_directory": "outputs",
+  "frozen_parameters": "calibration/frozen_parameters.json",
+  "passed": true,
+  "regenerated_calibration_and_test": true,
+  "calibration_test_disjoint": true,
+  "max_sample_error": 0.0,
+  "max_cost_error": 4.263256414560601e-14,
+  "max_regret_error": 1.4710455076283324e-15
+}

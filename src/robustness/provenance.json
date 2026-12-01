@@ -1,0 +1,104 @@
+{
+  "files": [
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\代码\\r12_core.py",
+      "source_sha256": "bb4df7525e2c78f791e52d727b9831288e959838cd0eb13f2bdc2ade22110663",
+      "destination": "src\\robustness\\r12_core.py",
+      "packaged_sha256": "bb4df7525e2c78f791e52d727b9831288e959838cd0eb13f2bdc2ade22110663",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\代码\\supplement_exact_solvers.py",
+      "source_sha256": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+      "destination": "src\\robustness\\supplement_exact_solvers.py",
+      "packaged_sha256": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\代码\\hard_intersection_solver.py",
+      "source_sha256": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df",
+      "destination": "src\\robustness\\hard_intersection_solver.py",
+      "packaged_sha256": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\代码\\r13_distributions.py",
+      "source_sha256": "c1553e1f1bff6e6fb97249ec404eea24d579a9fabc97c582826d4931add3ef3b",
+      "destination": "src\\robustness\\r13_distributions.py",
+      "packaged_sha256": "8cde4793e5ee237134201a41cb17cf15a959388dee608b359b2070f7e6e1056f",
+      "adapted": true,
+      "change": "Removed standalone audit entry point that wrote outside experiment outputs; distribution definitions unchanged."
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\代码\\r13_tuned_core.py",
+      "source_sha256": "64d91c8152b72ac9fef54a9ed80354c667fdd5c0bd1dead02174fadc068d1cb1",
+      "destination": "src\\robustness\\r13_tuned_core.py",
+      "packaged_sha256": "39c3dd1b9c2ac6ba07324e97024ca6addf35820b3748074b86a496432a930fba",
+      "adapted": true
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\代码\\r13_conditional_core.py",
+      "source_sha256": "435fe0565ff3620e97ac143e0fc5fb427f63e374f19650627b42d0d02a328957",
+      "destination": "src\\robustness\\r13_conditional_core.py",
+      "packaged_sha256": "a826d41358e6a992b9c37db95a51bd9df32e421a205cab98ffc300eee4643a71",
+      "adapted": true
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\代码\\r14_core.py",
+      "source_sha256": "09fc4710fbd3047c19abf052073f1d17e40b5bc6c08274e5b118599389f38be9",
+      "destination": "src\\robustness\\r14_core.py",
+      "packaged_sha256": "967567b1744d9c51e84211e648d249a0b21be7cdf7f3cb15df58cec12fcb5b1e",
+      "adapted": true
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\代码\\r13_conditional_search.py",
+      "source_sha256": "5a3436c6288df7690f90ad921029e1d4d693b91db05dcff031f717ceba930b31",
+      "destination": "src\\robustness\\r13_conditional_search.py",
+      "packaged_sha256": "150c76df2bb40475f266c61c3e5f6e67380b8fbb554a26782a788d927b942925",
+      "adapted": true
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\代码\\r13_calibration.py",
+      "source_sha256": "db87df7ebe65861f1608169818ee09f7ba854ca445ba95ef1999c58dbe2e1c36",
+      "destination": "src\\robustness\\r13_calibration.py",
+      "packaged_sha256": "54a8d4ab2ea6a505304d1d36ff623bf8cc95f388eb1be2911eb715c983b3d930",
+      "adapted": true
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\代码\\r14_search.py",
+      "source_sha256": "d8ae7c97cfc2e9ed77cc720dccea32d72321fb90e7a5fd2ec0a2a71c5dca1f37",
+      "destination": "src\\robustness\\r14_search.py",
+      "packaged_sha256": "176bc5abfa90f9672c78cde1c8f238ea8fe296aff07cf2f0c4fc72a5837a0763",
+      "adapted": true
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\代码\\r13_calibration.py",
+      "source_sha256": "97c8398354f3017ac44b4caf37c99116c1aa5c374216110decf1a26fa2f182f2",
+      "destination": "src\\robustness\\r13_radius_calibration.py",
+      "packaged_sha256": "8d048bdb786486c85f56a4b1873c3ec111b147844fab5349e16d527680b42fac",
+      "adapted": true
+    },
+    {
+      "source": "灵敏度图表调整_20261130/01_代码与核验/preview_supplementary_sensitivity.py",
+      "source_sha256": "c2aff0f435363034e82afc1e859e82312707dd0d30c8382da75df5554a54ede3",
+      "destination": "src\\robustness\\plots.py",
+      "packaged_sha256": "5048fd520c44222ae70fbbe84bab458f994c268d6723d4ae77df601dd7fed766",
+      "adapted": true,
+      "change": "Extracted approved Figures 6–8 styles and rendering; plot input recomputed from packaged results."
+    },
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核/04_回复1.3与1.4/代码/run_review.py",
+      "source_sha256": "7c5db272b80d6941d5d19a1f5b508c53f11d2a0efec64d8102c51b88d29dc276",
+      "destination": "src\\robustness\\runner.py",
+      "packaged_sha256": "a56c38dd4d4fc41f515f8a474e0104084eb5e882ec159e500e9df0a9414f4a04",
+      "adapted": true,
+      "change": "Retained bootstrap seed/stratification and paired statistics; removed obsolete comparison methods; added portable orchestration and verification."
+    }
+  ],
+  "adaptations": [
+    "Preserve mathematical LP construction, HiGHS numerical options and lexicographic decision rule.",
+    "Extract reusable data/design and solver functions; remove old experiment orchestration.",
+    "Calibration modules use English package subdirectories.",
+    "Only experiments/*/run.py are execution entry points; old distribution standalone output writer removed."
+  ]
+}

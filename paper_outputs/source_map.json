@@ -1,0 +1,130 @@
+[
+  {
+    "file": "paper_outputs\\figures\\figure_01.png",
+    "generated_from": "experiments\\01_main\\outputs\\figures\\main_regret_original_style.png"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_01.pdf",
+    "generated_from": "experiments\\01_main\\outputs\\figures\\main_regret_original_style.pdf"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_01.svg",
+    "generated_from": "experiments\\01_main\\outputs\\figures\\main_regret_original_style.svg"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_02.png",
+    "generated_from": "experiments\\06_original_sensitivity\\outputs\\figures\\sensitivity_original_style.png"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_02.pdf",
+    "generated_from": "experiments\\06_original_sensitivity\\outputs\\figures\\sensitivity_original_style.pdf"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_02.svg",
+    "generated_from": "experiments\\06_original_sensitivity\\outputs\\figures\\sensitivity_original_style.svg"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_03.png",
+    "generated_from": "experiments\\06_original_sensitivity\\outputs\\figures\\shift_sensitivity_original_style.png"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_03.pdf",
+    "generated_from": "experiments\\06_original_sensitivity\\outputs\\figures\\shift_sensitivity_original_style.pdf"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_03.svg",
+    "generated_from": "experiments\\06_original_sensitivity\\outputs\\figures\\shift_sensitivity_original_style.svg"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_04.png",
+    "generated_from": "experiments\\07_saa_weight\\outputs\\figures\\saa_weight_original_style.png"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_04.pdf",
+    "generated_from": "experiments\\07_saa_weight\\outputs\\figures\\saa_weight_original_style.pdf"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_04.svg",
+    "generated_from": "experiments\\07_saa_weight\\outputs\\figures\\saa_weight_original_style.svg"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_05.png",
+    "generated_from": "experiments\\08_information_quality\\outputs\\figures\\information_quality_original_style.png"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_05.pdf",
+    "generated_from": "experiments\\08_information_quality\\outputs\\figures\\information_quality_original_style.pdf"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_05.svg",
+    "generated_from": "experiments\\08_information_quality\\outputs\\figures\\information_quality_original_style.svg"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_06.png",
+    "generated_from": "experiments\\09_source_reliability\\outputs\\figure.png"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_06.pdf",
+    "generated_from": "experiments\\09_source_reliability\\outputs\\figure.pdf"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_06.svg",
+    "generated_from": "experiments\\09_source_reliability\\outputs\\figure.svg"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_07.png",
+    "generated_from": "experiments\\10_distribution_shape\\outputs\\figure.png"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_07.pdf",
+    "generated_from": "experiments\\10_distribution_shape\\outputs\\figure.pdf"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_07.svg",
+    "generated_from": "experiments\\10_distribution_shape\\outputs\\figure.svg"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_08.png",
+    "generated_from": "experiments\\11_retailer_samples\\outputs\\figure.png"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_08.pdf",
+    "generated_from": "experiments\\11_retailer_samples\\outputs\\figure.pdf"
+  },
+  {
+    "file": "paper_outputs\\figures\\figure_08.svg",
+    "generated_from": "experiments\\11_retailer_samples\\outputs\\figure.svg"
+  },
+  {
+    "file": "paper_outputs\\tables\\table03_family_detail.csv",
+    "generated_from": "experiments\\01_main\\outputs\\family_means.csv"
+  },
+  {
+    "file": "paper_outputs\\tables\\table04_main_means.csv",
+    "generated_from": "experiments\\01_main\\outputs\\means.csv"
+  },
+  {
+    "file": "paper_outputs\\tables\\table05_main_paired_statistics.csv",
+    "generated_from": "experiments\\01_main\\outputs\\paired_tests.csv"
+  },
+  {
+    "file": "paper_outputs\\tables\\table06_wasserstein.csv",
+    "generated_from": "experiments\\02_wasserstein\\outputs\\table6_mean_regret_percent.csv"
+  },
+  {
+    "file": "paper_outputs\\tables\\table07_repair_comparison.csv",
+    "generated_from": "experiments\\03_repair_comparison\\outputs\\paper_table.csv"
+  },
+  {
+    "file": "paper_outputs\\tables\\table08_statistical_calibration.csv",
+    "generated_from": "experiments\\04_statistical_calibration\\outputs\\paper_table.csv"
+  },
+  {
+    "file": "paper_outputs\\tables\\table09_multi_product.csv",
+    "generated_from": "experiments\\05_multi_product\\outputs\\table9_mean_regret_percent.csv"
+  },
+  {
+    "file": "paper_outputs\\tables\\table10_ordering.csv",
+    "generated_from": "experiments\\08_information_quality\\outputs\\table10_ordering.csv"
+  }
+]

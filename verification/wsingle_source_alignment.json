@@ -1,0 +1,12 @@
+{
+  "reason": "Use the final exact calibrated W-S with radius zero consistently in both the main paired comparisons and Table 6.",
+  "scope": "local reproducibility package only; original archives and manuscript unchanged",
+  "rows": 1800,
+  "max_order_difference": 3.481463089372028e-05,
+  "max_cost_difference": 4.6368628915161025e-05,
+  "max_regret_difference": 8.750041176064371e-07,
+  "max_paired_regret_or_ci_difference": 6.365147209308475e-08,
+  "win_tie_loss_unchanged": true,
+  "max_holm_p_difference": 4.0389678347315804e-28,
+  "published_main_table_values_unchanged": true
+}

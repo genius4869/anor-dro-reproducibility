@@ -1,0 +1,23 @@
+{
+  "weights": [
+    0.76,
+    0.87
+  ],
+  "mean_calibration_regret": 0.03654660368669338,
+  "grid_minimum": 0.03654660368669338,
+  "candidates": 10201,
+  "calibration_instances": 400,
+  "objective": "equal mean regret across 4 scenarios and 3 capacities",
+  "score_tolerance": 1e-10,
+  "selection": "minimum grid score then lexicographic omega1,omega2 within tolerance",
+  "range": [
+    0,
+    1
+  ],
+  "step": 0.01,
+  "shared_across_scenarios_and_capacities": true,
+  "selected_before_test": true,
+  "limitations": "Grid optimum only; no claim of continuous global optimality.",
+  "method": "SAA_D",
+  "display_name": "SAA-D"
+}

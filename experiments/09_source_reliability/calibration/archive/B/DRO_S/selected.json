@@ -1,0 +1,32 @@
+{
+  "group_id": "B",
+  "model": "DRO_S",
+  "params": [
+    0.385127487935
+  ],
+  "score": 0.0877815838771548,
+  "n": 600,
+  "baseline_params": {
+    "original": [
+      0.2
+    ],
+    "previous_joint": [
+      0.377599131
+    ]
+  },
+  "baseline_scores": {
+    "original": 0.09714004134497196,
+    "previous_joint": 0.0971400406042853
+  },
+  "baseline_failures": {
+    "original": 0,
+    "previous_joint": 0
+  },
+  "previous_score": 0.0971400406042853,
+  "original_score": 0.09714004134497196,
+  "pooled_score": null,
+  "saa_score": 0.18903054113455903,
+  "coarse_candidates": 432,
+  "full_candidates": 36,
+  "failed_candidates": 0
+}

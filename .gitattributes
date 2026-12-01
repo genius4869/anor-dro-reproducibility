@@ -1,0 +1,2 @@
+# Preserve exact file bytes so SHA-256 checks are stable across platforms.
+* -text

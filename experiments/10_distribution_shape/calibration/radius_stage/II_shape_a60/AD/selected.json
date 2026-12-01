@@ -1,0 +1,118 @@
+{
+  "group_id": "II_shape_a60",
+  "model": "AD",
+  "params": [
+    0.404018109579,
+    0.360322385759
+  ],
+  "subset": "full",
+  "n": 800,
+  "score": 0.029028851418146075,
+  "failures": 0,
+  "errors": [],
+  "numerical_retries": [],
+  "numerical_messages": [],
+  "cells": [
+    {
+      "cell_id": "II_skew_b02_Pbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3131.7063079631266,
+      "regret_sum": 2.730037968053711,
+      "mean_cost": 31.317063079631268,
+      "mean_regret": 0.02730037968053711
+    },
+    {
+      "cell_id": "II_skew_b02_Rbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3169.1849049612674,
+      "regret_sum": 3.959456474769464,
+      "mean_cost": 31.691849049612674,
+      "mean_regret": 0.03959456474769464
+    },
+    {
+      "cell_id": "II_skew_b05_Pbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3125.2429441130694,
+      "regret_sum": 2.518018848626884,
+      "mean_cost": 31.252429441130694,
+      "mean_regret": 0.02518018848626884
+    },
+    {
+      "cell_id": "II_skew_b05_Rbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3127.2397338826067,
+      "regret_sum": 2.583519974424388,
+      "mean_cost": 31.272397338826067,
+      "mean_regret": 0.02583519974424388
+    },
+    {
+      "cell_id": "II_tail_b02_Pbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3144.6371777632025,
+      "regret_sum": 3.1542120811063716,
+      "mean_cost": 31.446371777632024,
+      "mean_regret": 0.031542120811063716
+    },
+    {
+      "cell_id": "II_tail_b02_Rbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3131.1663960715114,
+      "regret_sum": 2.712327121738392,
+      "mean_cost": 31.311663960715112,
+      "mean_regret": 0.02712327121738392
+    },
+    {
+      "cell_id": "II_tail_b05_Pbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3141.2631250907266,
+      "regret_sum": 3.0435323030351276,
+      "mean_cost": 31.412631250907268,
+      "mean_regret": 0.030435323030351277
+    },
+    {
+      "cell_id": "II_tail_b05_Rbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3125.3635882034214,
+      "regret_sum": 2.5219763627625227,
+      "mean_cost": 31.253635882034214,
+      "mean_regret": 0.025219763627625225
+    }
+  ],
+  "elapsed_seconds": 5.461513499962166,
+  "completed_at_utc": "2026-11-12T09:52:16.450927+00:00",
+  "first_requested_stage": "local_start2_scale2_sweep2_coord1",
+  "original_params": [
+    0.08,
+    0.32
+  ],
+  "original_score": 0.04366857253701919,
+  "original_failures": 0,
+  "search_elapsed_seconds": 809.0689179999754,
+  "candidate_evaluations": 232,
+  "coarse_candidates": 133,
+  "full_candidates": 99
+}

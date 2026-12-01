@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "rows": 535,
+  "failures": 0,
+  "seconds": 8.00105999992229,
+  "max_saved_q_error": 2.842170943040401e-14,
+  "max_saved_cost_error": 1.8687273950490635e-11,
+  "max_primal_dual_error": 2.5579538487363607e-13,
+  "matches_frozen": true
+}

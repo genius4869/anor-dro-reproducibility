@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "input_rows": 35600,
+  "source": "data/main/final_results.csv.gz",
+  "calibration_rerun": false,
+  "optimization_rerun": false
+}

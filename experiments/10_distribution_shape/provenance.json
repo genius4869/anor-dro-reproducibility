@@ -1,0 +1,354 @@
+{
+  "files": [
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核\\04_回复1.3与1.4\\1.3_分布形态\\数据\\instances.jsonl",
+      "source_sha256": "d78c39b045485aa527b994439f8f128f17bbf4f89587778e9743ce4fa9b8c49c",
+      "destination": "experiments\\10_distribution_shape\\data\\instances.jsonl",
+      "packaged_sha256": "d78c39b045485aa527b994439f8f128f17bbf4f89587778e9743ce4fa9b8c49c",
+      "adapted": false
+    },
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核\\04_回复1.3与1.4\\1.3_分布形态\\数据\\calibration_instances.jsonl",
+      "source_sha256": "49c74fef6c034d1e00715d6e409e570689b116ffabbd991cd9740e116a2de4fd",
+      "destination": "experiments\\10_distribution_shape\\data\\calibration_instances.jsonl",
+      "packaged_sha256": "49c74fef6c034d1e00715d6e409e570689b116ffabbd991cd9740e116a2de4fd",
+      "adapted": false
+    },
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核\\04_回复1.3与1.4\\1.3_分布形态\\正式结果\\results.csv",
+      "source_sha256": "157b1fe2f475fe0fe3aca9cd940fcd608e45da67a5f0e8a59f7f2c8f1ad17ea9",
+      "destination": "experiments\\10_distribution_shape\\results\\results.csv",
+      "packaged_sha256": "ca3d74326ab1d0dca10f4c6b90bd1cde44188fe62b46821b669d562727c94340",
+      "adapted": true,
+      "change": "Keep five manuscript methods; calibrated WSAA_D renamed SAA_D; obsolete fixed-mixture and pooled-AD references excluded."
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\selected_parameters.json",
+      "source_sha256": "cf9155768c0534a26f8e450e60106bf9713bd922863d1d1908328d85910dd363",
+      "destination": "experiments\\10_distribution_shape\\calibration\\source_selected_parameters.json",
+      "packaged_sha256": "cf9155768c0534a26f8e450e60106bf9713bd922863d1d1908328d85910dd363",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\calibration_manifest.json",
+      "source_sha256": "33e740e879095980aa37a4ff15e21c2828f53fc5e7f8c31a7568cb49ddf6a4c4",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\calibration_manifest.json",
+      "packaged_sha256": "33e740e879095980aa37a4ff15e21c2828f53fc5e7f8c31a7568cb49ddf6a4c4",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\candidates.csv",
+      "source_sha256": "337f6490ad05a7aee4f1a25edab9909bdafbd4b461ad4512c37bfc4cbe2082ab",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\candidates.csv",
+      "packaged_sha256": "337f6490ad05a7aee4f1a25edab9909bdafbd4b461ad4512c37bfc4cbe2082ab",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_1\\candidates.csv",
+      "source_sha256": "ba145b3dd909cf8ad39d7161c42af2432fb08eba932774b1109d0df68dd391fa",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_1\\candidates.csv",
+      "packaged_sha256": "ba145b3dd909cf8ad39d7161c42af2432fb08eba932774b1109d0df68dd391fa",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_1\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_1\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_1\\search_trace.json",
+      "source_sha256": "792d2051e015a9de5572da5c85a2907cd9b3792a8308adb2322b760e08b6ecb8",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_1\\search_trace.json",
+      "packaged_sha256": "792d2051e015a9de5572da5c85a2907cd9b3792a8308adb2322b760e08b6ecb8",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_2\\candidates.csv",
+      "source_sha256": "26530cee470a6b89578eed41a3cb3132bb5d94320686e27eb7076fbafb4f8046",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_2\\candidates.csv",
+      "packaged_sha256": "26530cee470a6b89578eed41a3cb3132bb5d94320686e27eb7076fbafb4f8046",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_2\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_2\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_2\\search_trace.json",
+      "source_sha256": "b54468c133d86f3d541cfdf694d760080dc43b928134edd0637b16f97ea64894",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_2\\search_trace.json",
+      "packaged_sha256": "b54468c133d86f3d541cfdf694d760080dc43b928134edd0637b16f97ea64894",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_3\\candidates.csv",
+      "source_sha256": "75f43b93116b80d889e0ef870dd23a45a9d1a9be3228be4c319c2124b7aefcc0",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_3\\candidates.csv",
+      "packaged_sha256": "75f43b93116b80d889e0ef870dd23a45a9d1a9be3228be4c319c2124b7aefcc0",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_3\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_3\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\local_start_3\\search_trace.json",
+      "source_sha256": "75a0156e97123afe064174f5acdf6bac03c0044a0025b27becf6ab808f331c33",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\local_start_3\\search_trace.json",
+      "packaged_sha256": "75a0156e97123afe064174f5acdf6bac03c0044a0025b27becf6ab808f331c33",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\search_trace.json",
+      "source_sha256": "1d6b2af5d1c896432400d88b7c365602f790a2508830c8d93d24083dbbd8785d",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\search_trace.json",
+      "packaged_sha256": "1d6b2af5d1c896432400d88b7c365602f790a2508830c8d93d24083dbbd8785d",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a60\\AD\\selected.json",
+      "source_sha256": "2e25b15fcaebef566fe07e7ce71a975d184ff0f771022711173954a8ef7b885e",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a60\\AD\\selected.json",
+      "packaged_sha256": "2e25b15fcaebef566fe07e7ce71a975d184ff0f771022711173954a8ef7b885e",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\candidates.csv",
+      "source_sha256": "04e4716c64bfc3817790828233dbfabccd906706775fb72680963839a8ec4773",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\candidates.csv",
+      "packaged_sha256": "04e4716c64bfc3817790828233dbfabccd906706775fb72680963839a8ec4773",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_1\\candidates.csv",
+      "source_sha256": "40acd42ffc48906f0e772fe6228f7a1ad5cbda48ef8351d4014c7f5102e1164b",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_1\\candidates.csv",
+      "packaged_sha256": "40acd42ffc48906f0e772fe6228f7a1ad5cbda48ef8351d4014c7f5102e1164b",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_1\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_1\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_1\\search_trace.json",
+      "source_sha256": "b9f2699af81df755686fffb78c670129e6d811639153fb8af55bce9f06c68ee6",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_1\\search_trace.json",
+      "packaged_sha256": "b9f2699af81df755686fffb78c670129e6d811639153fb8af55bce9f06c68ee6",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_2\\candidates.csv",
+      "source_sha256": "3879f5782c3bb2950e8346a7d97f0b77d084559997571b6c8e714f2b563be96b",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_2\\candidates.csv",
+      "packaged_sha256": "3879f5782c3bb2950e8346a7d97f0b77d084559997571b6c8e714f2b563be96b",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_2\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_2\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_2\\search_trace.json",
+      "source_sha256": "c500860df77b82a6a84559bb8dd14bdd6f00b49b1dca6540b9ec6fb747637636",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_2\\search_trace.json",
+      "packaged_sha256": "c500860df77b82a6a84559bb8dd14bdd6f00b49b1dca6540b9ec6fb747637636",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_3\\candidates.csv",
+      "source_sha256": "2c7b57efe530aa5257f6d772fb54ea35072de26e69d32ba52d301a70f0075dfb",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_3\\candidates.csv",
+      "packaged_sha256": "2c7b57efe530aa5257f6d772fb54ea35072de26e69d32ba52d301a70f0075dfb",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_3\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_3\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\local_start_3\\search_trace.json",
+      "source_sha256": "ab9c6bc0dffd6f2de8f5268c8cc5aa67b5fbe6461abd8fa493271eb61f5826b7",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\local_start_3\\search_trace.json",
+      "packaged_sha256": "ab9c6bc0dffd6f2de8f5268c8cc5aa67b5fbe6461abd8fa493271eb61f5826b7",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\search_trace.json",
+      "source_sha256": "5b09562ff73b8f5fe0e217c7c3d72cac3cc2d5da65a9a3d8bf8a8cb02a03721d",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\search_trace.json",
+      "packaged_sha256": "5b09562ff73b8f5fe0e217c7c3d72cac3cc2d5da65a9a3d8bf8a8cb02a03721d",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\II_shape_a90\\AD\\selected.json",
+      "source_sha256": "a7e5b64fe0e6192a1d45bfc81d8d1ff84a4cf8413457610a459fb79018ce2527",
+      "destination": "experiments\\10_distribution_shape\\calibration\\archive\\II_shape_a90\\AD\\selected.json",
+      "packaged_sha256": "a7e5b64fe0e6192a1d45bfc81d8d1ff84a4cf8413457610a459fb79018ce2527",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版\\校准\\previous_parameters.json",
+      "source_sha256": "60b1949f78fadcf265b91e420f1777505f15d48ea777424b771c5cb667c9f20e",
+      "destination": "experiments\\10_distribution_shape\\calibration\\anchors\\previous_parameters.json",
+      "packaged_sha256": "60b1949f78fadcf265b91e420f1777505f15d48ea777424b771c5cb667c9f20e",
+      "adapted": false
+    },
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核\\04_回复1.3与1.4\\1.3_分布形态\\校准\\candidate_scores.csv",
+      "source_sha256": "76d5eaea420fe364257529445d659076d599e93baa8c584ac19e24d01b10ef37",
+      "destination": "experiments\\10_distribution_shape\\calibration\\saa_candidate_scores.csv",
+      "packaged_sha256": "76d5eaea420fe364257529445d659076d599e93baa8c584ac19e24d01b10ef37",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a60\\AD\\candidates.csv",
+      "source_sha256": "0bf4f403fa0781bdc4e714d69c6d254ff1feb196b62e5c7def36c7f10f66212a",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a60\\AD\\candidates.csv",
+      "packaged_sha256": "0bf4f403fa0781bdc4e714d69c6d254ff1feb196b62e5c7def36c7f10f66212a",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a60\\AD\\selected.json",
+      "source_sha256": "5c49fbd70ef61d75929f0d60ab410ed9d1b6a970f9a5c2e9e900f32cf0d86eda",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a60\\AD\\selected.json",
+      "packaged_sha256": "5c49fbd70ef61d75929f0d60ab410ed9d1b6a970f9a5c2e9e900f32cf0d86eda",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a60\\AM\\candidates.csv",
+      "source_sha256": "5255b9bb28451953bc7e7ba233664a42e6ae392bc4e88a5ff92c7b6933045c6b",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a60\\AM\\candidates.csv",
+      "packaged_sha256": "5255b9bb28451953bc7e7ba233664a42e6ae392bc4e88a5ff92c7b6933045c6b",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a60\\AM\\selected.json",
+      "source_sha256": "0ab8aa70959cf4a06b6b106c63b7dc1bfea8fe4a03d27b50a759d0c71ef00e17",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a60\\AM\\selected.json",
+      "packaged_sha256": "0ab8aa70959cf4a06b6b106c63b7dc1bfea8fe4a03d27b50a759d0c71ef00e17",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a60\\DRO_S\\candidates.csv",
+      "source_sha256": "1fd6b0fcf1b4f7f44d6d2ae9774ee1fd3a18dafe345aa6c30a8c4a466c903e15",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a60\\DRO_S\\candidates.csv",
+      "packaged_sha256": "1fd6b0fcf1b4f7f44d6d2ae9774ee1fd3a18dafe345aa6c30a8c4a466c903e15",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a60\\DRO_S\\selected.json",
+      "source_sha256": "192732d5cd63e036b2644b2520c9f532876b58272059dc4e1b2206b152dddc36",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a60\\DRO_S\\selected.json",
+      "packaged_sha256": "192732d5cd63e036b2644b2520c9f532876b58272059dc4e1b2206b152dddc36",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a90\\AD\\candidates.csv",
+      "source_sha256": "c02904968febe80591b803409c696fe5d195bdf0e3bb34016e5ee8568d58b9ed",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a90\\AD\\candidates.csv",
+      "packaged_sha256": "c02904968febe80591b803409c696fe5d195bdf0e3bb34016e5ee8568d58b9ed",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a90\\AD\\selected.json",
+      "source_sha256": "c1376ef269c41eab38ef799e4b9599ad72f4e23c6e411aa7d9adb7bd1da3522a",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a90\\AD\\selected.json",
+      "packaged_sha256": "c1376ef269c41eab38ef799e4b9599ad72f4e23c6e411aa7d9adb7bd1da3522a",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a90\\AM\\candidates.csv",
+      "source_sha256": "08af082692b554a98425dac5faf7feb9d332114f7260d501bb96cd4a08e014c8",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a90\\AM\\candidates.csv",
+      "packaged_sha256": "08af082692b554a98425dac5faf7feb9d332114f7260d501bb96cd4a08e014c8",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a90\\AM\\selected.json",
+      "source_sha256": "2db106fd454977a03c6107074211b5e1c20c2c6a33325bace77ab11a2e0f30a7",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a90\\AM\\selected.json",
+      "packaged_sha256": "2db106fd454977a03c6107074211b5e1c20c2c6a33325bace77ab11a2e0f30a7",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a90\\DRO_S\\candidates.csv",
+      "source_sha256": "3866fe5800abc066067a37d919e50190b8e22487f0f158421190600584c6a98f",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a90\\DRO_S\\candidates.csv",
+      "packaged_sha256": "3866fe5800abc066067a37d919e50190b8e22487f0f158421190600584c6a98f",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\重新校准版\\校准\\II_shape_a90\\DRO_S\\selected.json",
+      "source_sha256": "3674869e6dfdda09b0873f12a89f5877620e25e3e14cbbbade316a6b4b2c327b",
+      "destination": "experiments\\10_distribution_shape\\calibration\\radius_stage\\II_shape_a90\\DRO_S\\selected.json",
+      "packaged_sha256": "3674869e6dfdda09b0873f12a89f5877620e25e3e14cbbbade316a6b4b2c327b",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\04_绘图数据\\02_distributional_shape.csv",
+      "source_sha256": "f8228f5c5258b3371325f7489d1f26672a1597b6837dc2ab902355676e717353",
+      "destination": "experiments\\10_distribution_shape\\reference\\figure_data.csv",
+      "packaged_sha256": "f8228f5c5258b3371325f7489d1f26672a1597b6837dc2ab902355676e717353",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\02_distributional_shape.pdf",
+      "source_sha256": "5789f6266c88899da925486e3d0fac235a3ac2b6d5f7a8abb36d989dad54b15f",
+      "destination": "experiments\\10_distribution_shape\\reference\\figure_7.pdf",
+      "packaged_sha256": "5789f6266c88899da925486e3d0fac235a3ac2b6d5f7a8abb36d989dad54b15f",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\02_distributional_shape.png",
+      "source_sha256": "eb4b1e57506c4c062ba23dec6dcf043625085cd559a363fa995c9a7857f63069",
+      "destination": "experiments\\10_distribution_shape\\reference\\figure_7.png",
+      "packaged_sha256": "eb4b1e57506c4c062ba23dec6dcf043625085cd559a363fa995c9a7857f63069",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\02_distributional_shape.svg",
+      "source_sha256": "00073d67efac66e295200078058fcef1d894d5141267acd37bc29f1a3a11f323",
+      "destination": "experiments\\10_distribution_shape\\reference\\figure_7.svg",
+      "packaged_sha256": "00073d67efac66e295200078058fcef1d894d5141267acd37bc29f1a3a11f323",
+      "adapted": false
+    }
+  ],
+  "source_root_description": "Paths relative to the original local revision archive; no execution dependency.",
+  "adaptations": [
+    "Keep only methods and settings used in the current manuscript.",
+    "Translate method WSAA_D to SAA_D; retain final calibrated mixture weights.",
+    "Use repository-relative paths and write regenerated artifacts under outputs."
+  ]
+}

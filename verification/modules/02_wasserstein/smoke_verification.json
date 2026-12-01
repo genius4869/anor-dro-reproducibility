@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "compared_rows": 60,
+  "maximum_absolute_differences": {
+    "y": 1.4210854715202004e-14,
+    "obj": 4.263256414560601e-14,
+    "regret": 8.049116928532385e-16,
+    "robust_obj": 1.4210854715202004e-14
+  }
+}

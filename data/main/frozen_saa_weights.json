@@ -1,0 +1,110 @@
+{
+  "cost_ratio": {
+    "omega": 0.9,
+    "validation_top5": [
+      0.9,
+      0.91,
+      0.92,
+      0.89,
+      0.93
+    ],
+    "confirmation_mean_regret": 0.07320594674628286,
+    "validation_mean_regret": 0.07140177393484311
+  },
+  "cv_sensitivity": {
+    "omega": 0.9,
+    "validation_top5": [
+      0.9,
+      0.91,
+      0.92,
+      0.93,
+      0.94
+    ],
+    "confirmation_mean_regret": 0.07419179907518832,
+    "validation_mean_regret": 0.07419473694745515
+  },
+  "information_quality": {
+    "omega": 0.7,
+    "validation_top5": [
+      0.7,
+      0.71,
+      0.67,
+      0.68,
+      0.69
+    ],
+    "confirmation_mean_regret": 0.06950942922809988,
+    "validation_mean_regret": 0.06685631433376768
+  },
+  "sample_size_NP10_NR10": {
+    "omega": 0.76,
+    "validation_top5": [
+      0.76,
+      0.77,
+      0.78,
+      0.79,
+      0.8
+    ],
+    "confirmation_mean_regret": 0.08193852076856362,
+    "validation_mean_regret": 0.09122487780062681
+  },
+  "sample_size_NP15_NR10": {
+    "omega": 0.82,
+    "validation_top5": [
+      0.86,
+      0.87,
+      0.88,
+      0.82,
+      0.83
+    ],
+    "confirmation_mean_regret": 0.07296709776262016,
+    "validation_mean_regret": 0.07046819356778815
+  },
+  "sample_size_NP20_NR10": {
+    "omega": 0.91,
+    "validation_top5": [
+      1.0,
+      0.89,
+      0.9,
+      0.91,
+      0.92
+    ],
+    "confirmation_mean_regret": 0.06638675908572877,
+    "validation_mean_regret": 0.057656832737814995
+  },
+  "sample_size_NP25_NR10": {
+    "omega": 1.0,
+    "validation_top5": [
+      1.0,
+      0.93,
+      0.94,
+      0.95,
+      0.96
+    ],
+    "confirmation_mean_regret": 0.04304995558639218,
+    "validation_mean_regret": 0.05439152311470149
+  },
+  "sample_size_NP30_NR10": {
+    "omega": 1.0,
+    "validation_top5": [
+      1.0,
+      0.94,
+      0.93,
+      0.95,
+      0.96
+    ],
+    "confirmation_mean_regret": 0.04586614712447304,
+    "validation_mean_regret": 0.044105384885239886
+  },
+  "shift_sensitivity": {
+    "omega": 1.0,
+    "validation_top5": [
+      1.0,
+      0.89,
+      0.9,
+      0.91,
+      0.92
+    ],
+    "confirmation_mean_regret": 0.07888357908366889,
+    "validation_mean_regret": 0.07894528469485677
+  }
+}

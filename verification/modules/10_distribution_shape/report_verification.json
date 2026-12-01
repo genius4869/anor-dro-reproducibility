@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "figure_values": 20,
+  "max_figure_error": 7.993605777301127e-15,
+  "bootstrap_replicates": 10000,
+  "bootstrap_unit": "information instance; alpha paired before resampling",
+  "strata": "original simulation cell",
+  "sign_test": "two-sided; unadjusted descriptive p-values"
+}

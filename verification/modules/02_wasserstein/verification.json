@@ -1,0 +1,10 @@
+{
+  "validation_instances": 3000,
+  "confirmation_instances": 1500,
+  "test_instances": 1800,
+  "sample_regeneration_max_difference": 0.0,
+  "max_normal_cost_integral_error": 2.1316282072803006e-13,
+  "status": "passed",
+  "independent_probability_and_transport_cases": 27,
+  "max_primal_dual_gap": 8.526512829121202e-14
+}

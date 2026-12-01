@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "stages": [
+    {
+      "stage": "integrity",
+      "exit_code": 0,
+      "seconds": 9.182840100023896
+    },
+    {
+      "stage": "smoke",
+      "exit_code": 0,
+      "seconds": 70.41764819994569
+    },
+    {
+      "stage": "verify",
+      "exit_code": 0,
+      "seconds": 92.42953899991699
+    },
+    {
+      "stage": "report",
+      "exit_code": 0,
+      "seconds": 174.80004530004226
+    }
+  ],
+  "experiments": 11,
+  "working_directory_different": true,
+  "copied_without_generated_outputs": true,
+  "original_research_directory_access_denied": true,
+  "mechanism": "Python audit hook rejects file opens in the original research tree outside the detached copy."
+}

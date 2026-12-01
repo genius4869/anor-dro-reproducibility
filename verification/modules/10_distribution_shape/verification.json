@@ -1,0 +1,25 @@
+{
+  "experiment": "10_distribution_shape",
+  "manuscript_figure": 7,
+  "methods": [
+    "AD",
+    "AM",
+    "DRO_S",
+    "SAA_D",
+    "SAA_S"
+  ],
+  "test_information_rows": 1800,
+  "test_cases": 3600,
+  "results_rows": 18000,
+  "calibration_rows": 800,
+  "source_design": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版",
+  "bootstrap": 10000,
+  "output_directory": "outputs",
+  "frozen_parameters": "calibration/frozen_parameters.json",
+  "passed": true,
+  "regenerated_calibration_and_test": true,
+  "calibration_test_disjoint": true,
+  "max_sample_error": 0.0,
+  "max_cost_error": 6.039613253960852e-14,
+  "max_regret_error": 4.440892098500626e-15
+}

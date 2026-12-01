@@ -1,0 +1,313 @@
+{
+  "selected": {
+    "eps_r": 0.0,
+    "validation_mean_regret": 0.2796470918951253,
+    "confirmation_mean_regret": 0.2690944087118538,
+    "validation_n": 3000,
+    "confirmation_n": 1500,
+    "full_validation_candidates": 14,
+    "coarse_candidates": 18
+  },
+  "finalists": [
+    {
+      "stage": "confirmation",
+      "model": "W-Single",
+      "params": [
+        0.05
+      ],
+      "n": 1500,
+      "score": 0.26909440871200196,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 12.219028499908745,
+      "max_constraint_violation": 9.54571532929549e-10,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.41608425678917343
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.2875116538029269
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.0927587860825595
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.42730228958520605
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.28946854874756317
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.0728974081902608
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.3982713525684927
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.33685514481131196
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.10070023783052306
+        }
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "model": "W-Single",
+      "params": [
+        0.1
+      ],
+      "n": 1500,
+      "score": 0.2690944087121506,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 11.836716200225055,
+      "max_constraint_violation": 9.660539035394322e-10,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.4160842567893957
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.287511653802932
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.0927587860826229
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.4273022895854568
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.28946854874763744
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.07289740819030968
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.39827135256893725
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.33685514481148926
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.10070023783057457
+        }
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "model": "W-Single",
+      "params": [
+        0.0
+      ],
+      "n": 1500,
+      "score": 0.2690944087118538,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 12.600758099928498,
+      "max_constraint_violation": 2.2595258997171186e-12,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.4160842567889527
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.2875116538029225
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.09275878608249594
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.4273022895849568
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.28946854874749056
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.07289740819021179
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.39827135256804685
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.3368551448111415
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.10070023783046538
+        }
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "model": "W-Single",
+      "params": [
+        0.2
+      ],
+      "n": 1500,
+      "score": 0.26909440871244894,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 12.015434300061315,
+      "max_constraint_violation": 1.3251337804831564e-09,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.4160842567898371
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.287511653802942
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.09275878608275011
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.4273022895859569
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.2894685487477848
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.07289740819040678
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.398271352569831
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.3368551448118453
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.10070023783068695
+        }
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "model": "W-Single",
+      "params": [
+        0.15
+      ],
+      "n": 1500,
+      "score": 0.26909440871230017,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 12.206333899870515,
+      "max_constraint_violation": 6.105551619839389e-10,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.4160842567896156
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.2875116538029377
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.09275878608268666
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.4273022895857078
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.2894685487477105
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.07289740819035863
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.39827135256938695
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.336855144811668
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.10070023783062972
+        }
+      ]
+    }
+  ]
+}

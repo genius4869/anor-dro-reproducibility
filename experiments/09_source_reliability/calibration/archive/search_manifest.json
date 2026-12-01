@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "calibration_data_sha256": "cf97721846fbd13c0eb4b5e09e8cec6687b019161a12e6855dbc7e738c384c87",
+  "groups_sha256": "bae38901755427eae3aa87ae76101c5fdda5459855eb2917ee255ce5a49992ae",
+  "history_sha256": {
+    "previous_joint_parameters.json": "cf9155768c0534a26f8e450e60106bf9713bd922863d1d1908328d85910dd363",
+    "previous_radius_parameters.json": "60b1949f78fadcf265b91e420f1777505f15d48ea777424b771c5cb667c9f20e",
+    "previous_diagnostic_parameters.json": "b047b69541cda634bb9ccaa138e889f292158ef9527ace08ba5bf009e2b93617"
+  },
+  "anchor_parameters_sha256": "6446e6a78d88d57ede13144b05a12f27ba52e6fd6437d0d2b71df2d1090e6641",
+  "initial_banks_sha256": "7ffbcb71afc873d5bf078b8fbd948db3139839af4b60f013e983cc4328e6783a",
+  "source_hashes": {
+    "r13_conditional_search.py": "5a3436c6288df7690f90ad921029e1d4d693b91db05dcff031f717ceba930b31",
+    "r13_conditional_core.py": "435fe0565ff3620e97ac143e0fc5fb427f63e374f19650627b42d0d02a328957",
+    "r13_tuned_core.py": "64d91c8152b72ac9fef54a9ed80354c667fdd5c0bd1dead02174fadc068d1cb1",
+    "r13_distributions.py": "c1553e1f1bff6e6fb97249ec404eea24d579a9fabc97c582826d4931add3ef3b",
+    "r12_core.py": "bb4df7525e2c78f791e52d727b9831288e959838cd0eb13f2bdc2ade22110663",
+    "supplement_exact_solvers.py": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+    "hard_intersection_solver.py": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df"
+  },
+  "algorithm": {
+    "lower": {
+      "AD": [
+        0.0,
+        0.0,
+        0.3333333333333333,
+        1.0
+      ],
+      "AM": [
+        0.0,
+        0.0
+      ],
+      "DRO_S": [
+        0.0
+      ],
+      "WSAA_D": [
+        0.0
+      ]
+    },
+    "upper": {
+      "AD": [
+        2.1547407375230656,
+        1.8126810035830119,
+        3.0,
+        2.0
+      ],
+      "AM": [
+        1.925637439676279,
+        3.0
+      ],
+      "DRO_S": [
+        1.925637439676279
+      ],
+      "WSAA_D": [
+        1.0
+      ]
+    },
+    "reevaluate": 16,
+    "local_starts": 3,
+    "local_steps": {
+      "AD": [
+        [
+          0.1,
+          0.1,
+          0.2,
+          0.1
+        ],
+        [
+          0.04,
+          0.04,
+          0.08,
+          0.04
+        ],
+        [
+          0.01,
+          0.01,
+          0.02,
+          0.01
+        ]
+      ],
+      "AM": [
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.04,
+          0.1
+        ],
+        [
+          0.01,
+          0.025
+        ]
+      ],
+      "DRO_S": [
+        [
+          0.1
+        ],
+        [
+          0.04
+        ],
+        [
+          0.01
+        ]
+      ]
+    },
+    "local_sobol": 32,
+    "local_axes": "2*parameter_dimension",
+    "local_seed_rule": "20261121+100*zero_based_start+zero_based_round; shared across groups",
+    "local_full_top": 2,
+    "score_tolerance": 1e-10,
+    "forced_full": "all historical anchors; WSAA_D entire 101-point grid"
+  }
+}

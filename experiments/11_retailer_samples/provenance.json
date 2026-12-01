@@ -1,0 +1,529 @@
+{
+  "files": [
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\SAA-D校准权重更新_20261117\\数据\\instances.jsonl",
+      "source_sha256": "278a553d395d10ec21c356b3569233196b2f51b689c6ceed2a0413a11bc9f2c0",
+      "destination": "experiments\\11_retailer_samples\\data\\instances.jsonl",
+      "packaged_sha256": "278a553d395d10ec21c356b3569233196b2f51b689c6ceed2a0413a11bc9f2c0",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\SAA-D校准权重更新_20261117\\数据\\calibration_instances.jsonl",
+      "source_sha256": "0d33810553890a5c55efb7405f74679ef4a8c6ed9886913943996686edc2615d",
+      "destination": "experiments\\11_retailer_samples\\data\\calibration_instances.jsonl",
+      "packaged_sha256": "0d33810553890a5c55efb7405f74679ef4a8c6ed9886913943996686edc2615d",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\SAA-D校准权重更新_20261117\\正式结果\\results.csv",
+      "source_sha256": "d06f644070ba645bda990fc96808bf9907bbf61f5977579b1835402679cfef0f",
+      "destination": "experiments\\11_retailer_samples\\results\\results.csv",
+      "packaged_sha256": "dd7f4705bc38563efddcaca7a4058fdd162c4ba0be9aec77339cf201aa51a0d2",
+      "adapted": true,
+      "change": "Keep five manuscript methods; calibrated WSAA_D renamed SAA_D; obsolete fixed-mixture and pooled-AD references excluded."
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\selected_parameters.json",
+      "source_sha256": "85a28b4eab9abfbfc17db90242eb5f36c59ceafd01db220188a39b3d0b704a06",
+      "destination": "experiments\\11_retailer_samples\\calibration\\source_selected_parameters.json",
+      "packaged_sha256": "85a28b4eab9abfbfc17db90242eb5f36c59ceafd01db220188a39b3d0b704a06",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\initial_candidate_banks.json",
+      "source_sha256": "182e6848e663bbca4c8825cd21491abb3cd1e2b0a7782449b5e40981761fa558",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\initial_candidate_banks.json",
+      "packaged_sha256": "182e6848e663bbca4c8825cd21491abb3cd1e2b0a7782449b5e40981761fa558",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\AD\\candidates.csv",
+      "source_sha256": "824f9b93035f723d4a32c49b74f2049faa394c41074e04c065248634153a509f",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\AD\\candidates.csv",
+      "packaged_sha256": "824f9b93035f723d4a32c49b74f2049faa394c41074e04c065248634153a509f",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\AD\\search_trace.json",
+      "source_sha256": "565a7b748c472b7b7923446e5baa3456f2647e5110143f645eed3137ad72efcc",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\AD\\search_trace.json",
+      "packaged_sha256": "565a7b748c472b7b7923446e5baa3456f2647e5110143f645eed3137ad72efcc",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\AD\\selected.json",
+      "source_sha256": "121cfc380335b9f6150232c073966f867c3ed554dd75afa04a493144fe48f97b",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\AD\\selected.json",
+      "packaged_sha256": "121cfc380335b9f6150232c073966f867c3ed554dd75afa04a493144fe48f97b",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\AM\\candidates.csv",
+      "source_sha256": "9b63e61ad3b4c4c42b1fc32a82efa3469a21f3e58ab9f9005541916606aabe4f",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\AM\\candidates.csv",
+      "packaged_sha256": "9b63e61ad3b4c4c42b1fc32a82efa3469a21f3e58ab9f9005541916606aabe4f",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\AM\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\AM\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\AM\\search_trace.json",
+      "source_sha256": "18a7ec122c3248db9d0444c7113567c96c92b729facb3706aa07c7b2d6c233b2",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\AM\\search_trace.json",
+      "packaged_sha256": "18a7ec122c3248db9d0444c7113567c96c92b729facb3706aa07c7b2d6c233b2",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\AM\\selected.json",
+      "source_sha256": "f8a001e2b262ef0533f93ae7855ba914b09c20a0531a0cf81c92f8ffcd34f983",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\AM\\selected.json",
+      "packaged_sha256": "f8a001e2b262ef0533f93ae7855ba914b09c20a0531a0cf81c92f8ffcd34f983",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\DRO_S\\candidates.csv",
+      "source_sha256": "be2e0b83dd9a0672e77815277798b4b54ab437547dd6894021e6ac0dca1edcc4",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\DRO_S\\candidates.csv",
+      "packaged_sha256": "be2e0b83dd9a0672e77815277798b4b54ab437547dd6894021e6ac0dca1edcc4",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\DRO_S\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\DRO_S\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\DRO_S\\search_trace.json",
+      "source_sha256": "0b6c7c044e13f6ba51fcbe2ee6c3334d4baeebf6858720810e031d2c5d33e7d6",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\DRO_S\\search_trace.json",
+      "packaged_sha256": "0b6c7c044e13f6ba51fcbe2ee6c3334d4baeebf6858720810e031d2c5d33e7d6",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\DRO_S\\selected.json",
+      "source_sha256": "dc03d41fe87fc35f7103c56f4dac6b5098d009aa1d34241ed983f7ab5bd0d947",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\DRO_S\\selected.json",
+      "packaged_sha256": "dc03d41fe87fc35f7103c56f4dac6b5098d009aa1d34241ed983f7ab5bd0d947",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\WSAA_D\\candidates.csv",
+      "source_sha256": "0a5923b584e70d88548f5eee6c48f184e8e4e91837a1dff3ca100ccf0ec00b7d",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\WSAA_D\\candidates.csv",
+      "packaged_sha256": "0a5923b584e70d88548f5eee6c48f184e8e4e91837a1dff3ca100ccf0ec00b7d",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\WSAA_D\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\WSAA_D\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\WSAA_D\\search_trace.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\WSAA_D\\search_trace.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR10\\WSAA_D\\selected.json",
+      "source_sha256": "f7782e2514e8215c43774375edc9655f92f1e2833719bf17751c9f0e1ed981a3",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR10\\WSAA_D\\selected.json",
+      "packaged_sha256": "f7782e2514e8215c43774375edc9655f92f1e2833719bf17751c9f0e1ed981a3",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\AD\\candidates.csv",
+      "source_sha256": "8bfea3146dfe7ece711c24c80d4db7248480cc0eea1b0976f23d035f45623286",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\AD\\candidates.csv",
+      "packaged_sha256": "8bfea3146dfe7ece711c24c80d4db7248480cc0eea1b0976f23d035f45623286",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\AD\\search_trace.json",
+      "source_sha256": "8ea95d3bcce8b036958d2c74d404cb5791107b9dc3dcfc00cd14d821efdb405c",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\AD\\search_trace.json",
+      "packaged_sha256": "8ea95d3bcce8b036958d2c74d404cb5791107b9dc3dcfc00cd14d821efdb405c",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\AD\\selected.json",
+      "source_sha256": "d4c2d342760d0019428317d00e8d22ac9ff6dfee0e0d99671215220a2df4cfd6",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\AD\\selected.json",
+      "packaged_sha256": "d4c2d342760d0019428317d00e8d22ac9ff6dfee0e0d99671215220a2df4cfd6",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\AM\\candidates.csv",
+      "source_sha256": "483cf3acbb6f4f3c7f31c7b35fd2c4c368032ef83a2840c12f251e090219da0e",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\AM\\candidates.csv",
+      "packaged_sha256": "483cf3acbb6f4f3c7f31c7b35fd2c4c368032ef83a2840c12f251e090219da0e",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\AM\\failures.json",
+      "source_sha256": "2d771144de18d52118f867b54b59daa5fde30d1d17948a98bba24331ab2ce5b6",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\AM\\failures.json",
+      "packaged_sha256": "2d771144de18d52118f867b54b59daa5fde30d1d17948a98bba24331ab2ce5b6",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\AM\\search_trace.json",
+      "source_sha256": "347a0e3d269dfb970535dd7a7d719ebd3d3243a3b6d4a5756b5e302874c1e904",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\AM\\search_trace.json",
+      "packaged_sha256": "347a0e3d269dfb970535dd7a7d719ebd3d3243a3b6d4a5756b5e302874c1e904",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\AM\\selected.json",
+      "source_sha256": "91dee6951c31573fc76fc4d4df152fee01d9102242502b8d887475339f4e3052",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\AM\\selected.json",
+      "packaged_sha256": "91dee6951c31573fc76fc4d4df152fee01d9102242502b8d887475339f4e3052",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\DRO_S\\candidates.csv",
+      "source_sha256": "28e7ff289f3fc9148fd1fbb72c68bdba3e2997f2d64fadc3ba80ba950b8e1eec",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\DRO_S\\candidates.csv",
+      "packaged_sha256": "28e7ff289f3fc9148fd1fbb72c68bdba3e2997f2d64fadc3ba80ba950b8e1eec",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\DRO_S\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\DRO_S\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\DRO_S\\search_trace.json",
+      "source_sha256": "1625acbfb1d5ba526e5d664c5a70366d6ddb5c06f17e84a587673479dc55017d",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\DRO_S\\search_trace.json",
+      "packaged_sha256": "1625acbfb1d5ba526e5d664c5a70366d6ddb5c06f17e84a587673479dc55017d",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\DRO_S\\selected.json",
+      "source_sha256": "3b5e5290d68de1ae0f939c862264a5cca334cb5bf69c249bee03e3c013d2ef96",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\DRO_S\\selected.json",
+      "packaged_sha256": "3b5e5290d68de1ae0f939c862264a5cca334cb5bf69c249bee03e3c013d2ef96",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\WSAA_D\\candidates.csv",
+      "source_sha256": "161ef7475e085b3633b5db4963e5f739d8847048f01011460433921dd3221e4c",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\WSAA_D\\candidates.csv",
+      "packaged_sha256": "161ef7475e085b3633b5db4963e5f739d8847048f01011460433921dd3221e4c",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\WSAA_D\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\WSAA_D\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\WSAA_D\\search_trace.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\WSAA_D\\search_trace.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR100\\WSAA_D\\selected.json",
+      "source_sha256": "86d190b784063fab7b304263b7b23258ece7f3114b66dde8b4c6c6d5a00cbd29",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR100\\WSAA_D\\selected.json",
+      "packaged_sha256": "86d190b784063fab7b304263b7b23258ece7f3114b66dde8b4c6c6d5a00cbd29",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\AD\\candidates.csv",
+      "source_sha256": "979eed5fbefc8ea4fc904d3c03521b14122af9ab383c31926cb70026f3c095c7",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\AD\\candidates.csv",
+      "packaged_sha256": "979eed5fbefc8ea4fc904d3c03521b14122af9ab383c31926cb70026f3c095c7",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\AD\\search_trace.json",
+      "source_sha256": "f499f4b1f06ffa222d5924df71fcced199aeff32bc8b4c7473e7812de8797df7",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\AD\\search_trace.json",
+      "packaged_sha256": "f499f4b1f06ffa222d5924df71fcced199aeff32bc8b4c7473e7812de8797df7",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\AD\\selected.json",
+      "source_sha256": "79148a11c1d88f617a7d0b7cb15e640ae6dbc09d0ca5c429db09f868d6c03f65",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\AD\\selected.json",
+      "packaged_sha256": "79148a11c1d88f617a7d0b7cb15e640ae6dbc09d0ca5c429db09f868d6c03f65",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\AM\\candidates.csv",
+      "source_sha256": "99fe12fcecb41c5828b5ced9e70efa492ea095844fa0a6d42a8d483608f3ab29",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\AM\\candidates.csv",
+      "packaged_sha256": "99fe12fcecb41c5828b5ced9e70efa492ea095844fa0a6d42a8d483608f3ab29",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\AM\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\AM\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\AM\\search_trace.json",
+      "source_sha256": "92885d9e6c785c235ff1bd5df60ca3def94a672348cb10a4d01dc940d7c53442",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\AM\\search_trace.json",
+      "packaged_sha256": "92885d9e6c785c235ff1bd5df60ca3def94a672348cb10a4d01dc940d7c53442",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\AM\\selected.json",
+      "source_sha256": "06d7c11d140002bea10db9f597b3d8868333e9067808348cbea6deec3e795479",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\AM\\selected.json",
+      "packaged_sha256": "06d7c11d140002bea10db9f597b3d8868333e9067808348cbea6deec3e795479",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\DRO_S\\candidates.csv",
+      "source_sha256": "a490787fbba0bacbd0cede81916a6a778e4368ba4c86ad714e86053b4136829b",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\DRO_S\\candidates.csv",
+      "packaged_sha256": "a490787fbba0bacbd0cede81916a6a778e4368ba4c86ad714e86053b4136829b",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\DRO_S\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\DRO_S\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\DRO_S\\search_trace.json",
+      "source_sha256": "76bee5ae71ff49eb8e4ca4bee97931f7025e3da415ee6415afd02bf37f1fa70c",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\DRO_S\\search_trace.json",
+      "packaged_sha256": "76bee5ae71ff49eb8e4ca4bee97931f7025e3da415ee6415afd02bf37f1fa70c",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\DRO_S\\selected.json",
+      "source_sha256": "66bf85e54c93f9ef577a56dc36b439236bc647b02e273fd2b43d7512db048871",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\DRO_S\\selected.json",
+      "packaged_sha256": "66bf85e54c93f9ef577a56dc36b439236bc647b02e273fd2b43d7512db048871",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\WSAA_D\\candidates.csv",
+      "source_sha256": "b5a72a3a714584d74a8b85e2bfd8a43a66ec7ee1c27449d97c5fcb980f4a3e6f",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\WSAA_D\\candidates.csv",
+      "packaged_sha256": "b5a72a3a714584d74a8b85e2bfd8a43a66ec7ee1c27449d97c5fcb980f4a3e6f",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\WSAA_D\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\WSAA_D\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\WSAA_D\\search_trace.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\WSAA_D\\search_trace.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR20\\WSAA_D\\selected.json",
+      "source_sha256": "200bc2d4f584f8dda88f762c97c9a2e7caa59545f99fca3af385cce594e99b9c",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR20\\WSAA_D\\selected.json",
+      "packaged_sha256": "200bc2d4f584f8dda88f762c97c9a2e7caa59545f99fca3af385cce594e99b9c",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\AD\\candidates.csv",
+      "source_sha256": "e17f377a2793664381e56d345a710b99fb62450898a92c27bae31937912df7e3",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\AD\\candidates.csv",
+      "packaged_sha256": "e17f377a2793664381e56d345a710b99fb62450898a92c27bae31937912df7e3",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\AD\\search_trace.json",
+      "source_sha256": "419cf489516125ed0ee39374e2e924a71f1995daa99cbfd5e9eceeb663d3c5d6",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\AD\\search_trace.json",
+      "packaged_sha256": "419cf489516125ed0ee39374e2e924a71f1995daa99cbfd5e9eceeb663d3c5d6",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\AD\\selected.json",
+      "source_sha256": "b1c3ef9b04a941a4efe729b3cd7204685fc20e72d3abb1ac6a16631c2189f1a3",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\AD\\selected.json",
+      "packaged_sha256": "b1c3ef9b04a941a4efe729b3cd7204685fc20e72d3abb1ac6a16631c2189f1a3",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\AM\\candidates.csv",
+      "source_sha256": "ae96cad4b0c3478928477b126da621d16441fc228b5e19ce88c0594b913c3d06",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\AM\\candidates.csv",
+      "packaged_sha256": "ae96cad4b0c3478928477b126da621d16441fc228b5e19ce88c0594b913c3d06",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\AM\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\AM\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\AM\\search_trace.json",
+      "source_sha256": "4b2b14d3af37809b2d96da18ccb9b96136f76050bfab54d890a5e9cf8d05e1f1",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\AM\\search_trace.json",
+      "packaged_sha256": "4b2b14d3af37809b2d96da18ccb9b96136f76050bfab54d890a5e9cf8d05e1f1",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\AM\\selected.json",
+      "source_sha256": "4f401ba4728931da927442e16c97209bc26605295dcce9fdc87dcb263741f488",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\AM\\selected.json",
+      "packaged_sha256": "4f401ba4728931da927442e16c97209bc26605295dcce9fdc87dcb263741f488",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\DRO_S\\candidates.csv",
+      "source_sha256": "68223ddaad0bd286d97c15efdaad923921fc17958cbd6f0bfddf17e25e9e10ed",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\DRO_S\\candidates.csv",
+      "packaged_sha256": "68223ddaad0bd286d97c15efdaad923921fc17958cbd6f0bfddf17e25e9e10ed",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\DRO_S\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\DRO_S\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\DRO_S\\search_trace.json",
+      "source_sha256": "492bec1b0bcdfacd258113c410b9bf0bd22d9ae67f15a0e8a39600425c3244ce",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\DRO_S\\search_trace.json",
+      "packaged_sha256": "492bec1b0bcdfacd258113c410b9bf0bd22d9ae67f15a0e8a39600425c3244ce",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\DRO_S\\selected.json",
+      "source_sha256": "bca4e0d0d0f904a9aa4ce56864624f81490d9cd80dc3b19bf10e78c5ca546afa",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\DRO_S\\selected.json",
+      "packaged_sha256": "bca4e0d0d0f904a9aa4ce56864624f81490d9cd80dc3b19bf10e78c5ca546afa",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\WSAA_D\\candidates.csv",
+      "source_sha256": "9143c88ee1ebcf91451b0b7e066396aaa0a55bad14d3a5848bd348c3aec0d040",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\WSAA_D\\candidates.csv",
+      "packaged_sha256": "9143c88ee1ebcf91451b0b7e066396aaa0a55bad14d3a5848bd348c3aec0d040",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\WSAA_D\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\WSAA_D\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\WSAA_D\\search_trace.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\WSAA_D\\search_trace.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\NR50\\WSAA_D\\selected.json",
+      "source_sha256": "4c520d612117e7e64f697359434f058584ff992895398dab8ecf1629e96b60a3",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\NR50\\WSAA_D\\selected.json",
+      "packaged_sha256": "4c520d612117e7e64f697359434f058584ff992895398dab8ecf1629e96b60a3",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.4_零售商样本量敏感性\\校准\\search_manifest.json",
+      "source_sha256": "a3f3e68923beb2df6698eb20551fe0af24d3875ccde64b210439499d6265b97c",
+      "destination": "experiments\\11_retailer_samples\\calibration\\archive\\search_manifest.json",
+      "packaged_sha256": "a3f3e68923beb2df6698eb20551fe0af24d3875ccde64b210439499d6265b97c",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\04_绘图数据\\03_retailer_sample_size.csv",
+      "source_sha256": "4028de0be6a4840c14dad66c98f2e0890fa0635e08de620f3613f3ad5c4cc4fa",
+      "destination": "experiments\\11_retailer_samples\\reference\\figure_data.csv",
+      "packaged_sha256": "4028de0be6a4840c14dad66c98f2e0890fa0635e08de620f3613f3ad5c4cc4fa",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\03_retailer_sample_size.pdf",
+      "source_sha256": "d3bc5ff79dc61c107ad0bc09bf848934197a5e2997513a593775c067fa8de565",
+      "destination": "experiments\\11_retailer_samples\\reference\\figure_8.pdf",
+      "packaged_sha256": "d3bc5ff79dc61c107ad0bc09bf848934197a5e2997513a593775c067fa8de565",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\03_retailer_sample_size.png",
+      "source_sha256": "c02dbe6520a9c215121d858e81cf61417208d9866a7e114a89620308727da91b",
+      "destination": "experiments\\11_retailer_samples\\reference\\figure_8.png",
+      "packaged_sha256": "c02dbe6520a9c215121d858e81cf61417208d9866a7e114a89620308727da91b",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\03_retailer_sample_size.svg",
+      "source_sha256": "bbdbec67dfcc8af3a6dea245c350dfcf3c6f90603afaa94999c2433cc653f6bf",
+      "destination": "experiments\\11_retailer_samples\\reference\\figure_8.svg",
+      "packaged_sha256": "bbdbec67dfcc8af3a6dea245c350dfcf3c6f90603afaa94999c2433cc653f6bf",
+      "adapted": false
+    }
+  ],
+  "source_root_description": "Paths relative to the original local revision archive; no execution dependency.",
+  "adaptations": [
+    "Keep only methods and settings used in the current manuscript.",
+    "Translate method WSAA_D to SAA_D; retain final calibrated mixture weights.",
+    "Use repository-relative paths and write regenerated artifacts under outputs."
+  ]
+}

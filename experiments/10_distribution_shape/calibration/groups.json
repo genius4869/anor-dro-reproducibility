@@ -1,0 +1,36 @@
+[
+  {
+    "group_id": "II_shape_a60",
+    "experiment": "II",
+    "alpha": 0.6,
+    "cell_ids": [
+      "II_skew_b02_Pbetter",
+      "II_skew_b02_Rbetter",
+      "II_skew_b05_Pbetter",
+      "II_skew_b05_Rbetter",
+      "II_tail_b02_Pbetter",
+      "II_tail_b02_Rbetter",
+      "II_tail_b05_Pbetter",
+      "II_tail_b05_Rbetter"
+    ],
+    "full_per_cell": 100,
+    "coarse_per_cell": 40
+  },
+  {
+    "group_id": "II_shape_a90",
+    "experiment": "II",
+    "alpha": 0.9,
+    "cell_ids": [
+      "II_skew_b02_Pbetter",
+      "II_skew_b02_Rbetter",
+      "II_skew_b05_Pbetter",
+      "II_skew_b05_Rbetter",
+      "II_tail_b02_Pbetter",
+      "II_tail_b02_Rbetter",
+      "II_tail_b05_Pbetter",
+      "II_tail_b05_Rbetter"
+    ],
+    "full_per_cell": 100,
+    "coarse_per_cell": 40
+  }
+]

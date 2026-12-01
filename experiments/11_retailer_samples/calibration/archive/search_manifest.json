@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "calibration_data_sha256": "0d33810553890a5c55efb7405f74679ef4a8c6ed9886913943996686edc2615d",
+  "groups_sha256": "8d21caf6c03d6169eafe20c61197e7b0877bad4db6ddb6c4c1b93b40427e8f26",
+  "initial_banks_sha256": "182e6848e663bbca4c8825cd21491abb3cd1e2b0a7782449b5e40981761fa558",
+  "source_hashes": {
+    "r14_search.py": "d8ae7c97cfc2e9ed77cc720dccea32d72321fb90e7a5fd2ec0a2a71c5dca1f37",
+    "r14_core.py": "09fc4710fbd3047c19abf052073f1d17e40b5bc6c08274e5b118599389f38be9",
+    "r12_core.py": "bb4df7525e2c78f791e52d727b9831288e959838cd0eb13f2bdc2ade22110663",
+    "r13_distributions.py": "c1553e1f1bff6e6fb97249ec404eea24d579a9fabc97c582826d4931add3ef3b",
+    "supplement_exact_solvers.py": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+    "hard_intersection_solver.py": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df"
+  },
+  "algorithm": {
+    "reevaluate": 16,
+    "local_starts": 3,
+    "local_steps": {
+      "AD": [
+        [
+          0.1,
+          0.1,
+          0.2,
+          0.1
+        ],
+        [
+          0.04,
+          0.04,
+          0.08,
+          0.04
+        ],
+        [
+          0.01,
+          0.01,
+          0.02,
+          0.01
+        ]
+      ],
+      "AM": [
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.04,
+          0.1
+        ],
+        [
+          0.01,
+          0.025
+        ]
+      ],
+      "DRO_S": [
+        [
+          0.1
+        ],
+        [
+          0.04
+        ],
+        [
+          0.01
+        ]
+      ]
+    },
+    "local_sobol": 32,
+    "local_axes": "2*parameter_dimension",
+    "local_seed_rule": "20261121+100*zero_based_start+zero_based_round; shared across sample sizes",
+    "local_full_top": 2,
+    "score_tolerance": 1e-10,
+    "forced_full": "original parameter anchors; WSAA_D complete 101-point grid plus exact pooled weight"
+  }
+}

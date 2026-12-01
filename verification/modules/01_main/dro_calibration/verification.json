@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "sample_arrays_exactly_reconstructed": 20,
+  "sample_files": 10,
+  "calibration_cases_per_stage": 5,
+  "trials_per_case": 30,
+  "candidate_counts": {
+    "coarse": {
+      "DRO_AD": 36,
+      "DRO_AM": 36,
+      "DRO_S": 8
+    },
+    "fine": {
+      "DRO_AD": 105,
+      "DRO_AM": 162,
+      "DRO_S": 11
+    }
+  },
+  "archived_selection_matches": true,
+  "frozen_parameters": {
+    "DRO_AD": {
+      "platform_radius_scale": 0.1,
+      "retailer_radius_scale": 0.24,
+      "kappa": 1.1,
+      "rho_platform": 3.0,
+      "rho_retailer": 1.0
+    },
+    "DRO_AM": {
+      "retailer_radius_scale": 0.2,
+      "sigma_scale": 0.75,
+      "kappa": 1.0,
+      "rho_plus": 0.5,
+      "rho_minus": 1.0
+    },
+    "DRO_S": {
+      "single_radius_scale": 0.25
+    }
+  },
+  "selection": "Equal mean of five case regrets; mean-regret tie tolerance 1e-10; retain original reference if in tied set and current grid; otherwise original score ordering."
+}

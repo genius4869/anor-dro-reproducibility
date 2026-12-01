@@ -1,0 +1,30 @@
+[
+  {
+    "group_id": "NR10",
+    "nr": 10,
+    "alpha": 0.6,
+    "full_n": 400,
+    "coarse_n": 160
+  },
+  {
+    "group_id": "NR20",
+    "nr": 20,
+    "alpha": 0.6,
+    "full_n": 400,
+    "coarse_n": 160
+  },
+  {
+    "group_id": "NR50",
+    "nr": 50,
+    "alpha": 0.6,
+    "full_n": 400,
+    "coarse_n": 160
+  },
+  {
+    "group_id": "NR100",
+    "nr": 100,
+    "alpha": 0.6,
+    "full_n": 400,
+    "coarse_n": 160
+  }
+]

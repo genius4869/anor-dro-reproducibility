@@ -1,0 +1,18 @@
+[
+  {
+    "model": "AD",
+    "subset": "coarse",
+    "params": "[2.027506958719, 1.131683054704, 0.278422111686, 0.221508560323]",
+    "instance_id": "calibration_D_-1_+1_0005",
+    "capacity": 500.0,
+    "error": "RuntimeError: HiGHS retries exhausted: [{'options': {}, 'error': 'HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q111'}, {'options': {'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q111'}, {'options': {'simplex_strategy': 4, 'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q111'}, {'options': {'simplex_strategy': 4}, 'error': 'HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q111'}]"
+  },
+  {
+    "model": "AD",
+    "subset": "full",
+    "params": "[0.17, 0.49, 0.08, 0.37]",
+    "instance_id": "calibration_B_+0_-1_0041",
+    "capacity": 500.0,
+    "error": "RuntimeError: HiGHS retries exhausted: [{'options': {}, 'error': 'HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q111'}, {'options': {'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q111'}, {'options': {'simplex_strategy': 4, 'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q111'}, {'options': {'simplex_strategy': 4}, 'error': 'HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q111'}]"
+  }
+]

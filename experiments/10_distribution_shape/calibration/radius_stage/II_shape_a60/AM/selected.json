@@ -1,0 +1,134 @@
+{
+  "group_id": "II_shape_a60",
+  "model": "AM",
+  "params": [
+    0.004683558886,
+    0.376063491032
+  ],
+  "subset": "full",
+  "n": 800,
+  "score": 0.05396267435448312,
+  "failures": 0,
+  "errors": [],
+  "numerical_retries": [
+    {
+      "cell_id": "II_skew_b02_Pbetter",
+      "trial": 95,
+      "instance_id": "cal_II_skew_b02_Pbetter_0095",
+      "retry_count": 1,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS selected solution residual: rows=0.0; cost=1.6593634104015476e-08"
+        }
+      ],
+      "final_options": {
+        "simplex_scale_strategy": 0
+      }
+    }
+  ],
+  "numerical_messages": [],
+  "cells": [
+    {
+      "cell_id": "II_skew_b02_Pbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3220.6573914826754,
+      "regret_sum": 5.647919559960083,
+      "mean_cost": 32.206573914826755,
+      "mean_regret": 0.05647919559960082
+    },
+    {
+      "cell_id": "II_skew_b02_Rbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3231.1820003253215,
+      "regret_sum": 5.993160575458488,
+      "mean_cost": 32.31182000325322,
+      "mean_regret": 0.05993160575458487
+    },
+    {
+      "cell_id": "II_skew_b05_Pbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3236.3439565269678,
+      "regret_sum": 6.162489338898474,
+      "mean_cost": 32.36343956526968,
+      "mean_regret": 0.06162489338898473
+    },
+    {
+      "cell_id": "II_skew_b05_Rbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3184.342896570057,
+      "regret_sum": 4.456687345215668,
+      "mean_cost": 31.843428965700568,
+      "mean_regret": 0.04456687345215668
+    },
+    {
+      "cell_id": "II_tail_b02_Pbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3227.724610438894,
+      "regret_sum": 5.879747068770476,
+      "mean_cost": 32.277246104388944,
+      "mean_regret": 0.05879747068770476
+    },
+    {
+      "cell_id": "II_tail_b02_Rbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3213.169948454707,
+      "regret_sum": 5.4023073502228645,
+      "mean_cost": 32.13169948454707,
+      "mean_regret": 0.054023073502228645
+    },
+    {
+      "cell_id": "II_tail_b05_Pbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3189.8394038591678,
+      "regret_sum": 4.636990460187281,
+      "mean_cost": 31.89839403859168,
+      "mean_regret": 0.04636990460187281
+    },
+    {
+      "cell_id": "II_tail_b05_Rbetter",
+      "n": 100,
+      "failures": 0,
+      "oracle_q": 55.19563140717886,
+      "oracle_cost": 30.48481602758683,
+      "cost_sum": 3200.6263744540706,
+      "regret_sum": 4.990837784873163,
+      "mean_cost": 32.0062637445407,
+      "mean_regret": 0.04990837784873163
+    }
+  ],
+  "elapsed_seconds": 2.844695399980992,
+  "completed_at_utc": "2026-11-12T09:46:23.965877+00:00",
+  "first_requested_stage": "local_start2_scale2_sweep1_coord2",
+  "original_params": [
+    0.21,
+    0.75
+  ],
+  "original_score": 0.08618210633325182,
+  "original_failures": 0,
+  "search_elapsed_seconds": 357.04239400010556,
+  "candidate_evaluations": 208,
+  "coarse_candidates": 133,
+  "full_candidates": 75
+}

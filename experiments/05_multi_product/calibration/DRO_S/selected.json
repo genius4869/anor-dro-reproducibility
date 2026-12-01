@@ -1,0 +1,137 @@
+{
+  "model": "DRO_S",
+  "params": [
+    0.071557622057,
+    0.098575349732
+  ],
+  "subset": "full",
+  "score": 0.1274849148529794,
+  "failures": 0,
+  "errors": [],
+  "numerical_retries": [],
+  "cells": [
+    {
+      "scenario": "A",
+      "capacity": 100.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 23993.680217540303,
+      "regret_sum": 0.7710719041489328,
+      "mean_cost": 239.93680217540302,
+      "mean_regret": 0.007710719041489328
+    },
+    {
+      "scenario": "A",
+      "capacity": 160.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 13293.421799594602,
+      "regret_sum": 3.184828664338113,
+      "mean_cost": 132.93421799594603,
+      "mean_regret": 0.03184828664338113
+    },
+    {
+      "scenario": "A",
+      "capacity": 500.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 12184.149195950167,
+      "regret_sum": 10.967475563280813,
+      "mean_cost": 121.84149195950167,
+      "mean_regret": 0.10967475563280812
+    },
+    {
+      "scenario": "B",
+      "capacity": 100.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 24839.0967864483,
+      "regret_sum": 4.321737457826956,
+      "mean_cost": 248.390967864483,
+      "mean_regret": 0.04321737457826955
+    },
+    {
+      "scenario": "B",
+      "capacity": 160.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 15052.6363023093,
+      "regret_sum": 16.840022171548615,
+      "mean_cost": 150.526363023093,
+      "mean_regret": 0.16840022171548616
+    },
+    {
+      "scenario": "B",
+      "capacity": 500.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 14305.133633878999,
+      "regret_sum": 30.284399954209714,
+      "mean_cost": 143.05133633878998,
+      "mean_regret": 0.3028439995420971
+    },
+    {
+      "scenario": "C",
+      "capacity": 100.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 24043.01156789144,
+      "regret_sum": 0.9782586720099461,
+      "mean_cost": 240.4301156789144,
+      "mean_regret": 0.00978258672009946
+    },
+    {
+      "scenario": "C",
+      "capacity": 160.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 13662.456640577198,
+      "regret_sum": 6.0493128740486455,
+      "mean_cost": 136.624566405772,
+      "mean_regret": 0.06049312874048646
+    },
+    {
+      "scenario": "C",
+      "capacity": 500.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 12784.175909021926,
+      "regret_sum": 16.432235436890828,
+      "mean_cost": 127.84175909021926,
+      "mean_regret": 0.16432235436890827
+    },
+    {
+      "scenario": "D",
+      "capacity": 100.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 25132.588416451075,
+      "regret_sum": 5.554373130309377,
+      "mean_cost": 251.32588416451074,
+      "mean_regret": 0.055543731303093764
+    },
+    {
+      "scenario": "D",
+      "capacity": 160.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 15529.163196528743,
+      "regret_sum": 20.538870118695094,
+      "mean_cost": 155.29163196528742,
+      "mean_regret": 0.20538870118695093
+    },
+    {
+      "scenario": "D",
+      "capacity": 500.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 15049.014101815837,
+      "regret_sum": 37.059311876268225,
+      "mean_cost": 150.49014101815837,
+      "mean_regret": 0.37059311876268225
+    }
+  ],
+  "elapsed_seconds": 6.158656599931419,
+  "completed_at_utc": "2026-11-11T09:55:00.806226+00:00",
+  "first_requested_stage": "local_start3_scale1_sweep2_coord1"
+}

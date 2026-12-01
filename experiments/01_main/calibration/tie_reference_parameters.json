@@ -1,0 +1,22 @@
+{
+  "DRO_AD": {
+    "platform_radius_scale": 0.08,
+    "retailer_radius_scale": 0.32,
+    "kappa": 1.1,
+    "rho_platform": 3.0,
+    "rho_retailer": 1.0
+  },
+  "DRO_AM": {
+    "retailer_radius_scale": 0.21,
+    "sigma_scale": 0.75,
+    "kappa": 1.0,
+    "rho_plus": 0.5,
+    "rho_minus": 1.0
+  },
+  "DRO_S": {
+    "single_radius_scale": 0.2
+  },
+  "DRO_W": {
+    "wasserstein_radius": 0.1
+  }
+}

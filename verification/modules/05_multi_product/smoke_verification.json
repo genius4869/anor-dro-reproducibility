@@ -1,0 +1,11 @@
+{
+  "compared_rows": 60,
+  "maximum_absolute_differences": {
+    "q1": 7.105427357601002e-15,
+    "q2": 1.4210854715202004e-14,
+    "cost": 2.842170943040401e-14,
+    "regret": 9.80118763926896e-17,
+    "robust_cost": 5.684341886080802e-14
+  },
+  "status": "passed"
+}

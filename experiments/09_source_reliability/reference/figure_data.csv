@@ -1,0 +1,16 @@
+﻿setting,environment,model,mean_regret_pct,n
+A,Platform more reliable,AD,7.318850151900199,1200
+A,Platform more reliable,AM,28.56008411257741,1200
+A,Platform more reliable,DRO-S,37.2014224753585,1200
+A,Platform more reliable,SAA-D,7.84763565199684,1200
+A,Platform more reliable,SAA-S,39.82608782054985,1200
+B,Retailer more reliable,AD,9.42947752272487,1200
+B,Retailer more reliable,AM,9.333997274601181,1200
+B,Retailer more reliable,DRO-S,8.70925663675695,1200
+B,Retailer more reliable,SAA-D,10.7705517582212,1200
+B,Retailer more reliable,SAA-S,10.7705517582212,1200
+C,Equal shifts,AD,18.09593429739697,1200
+C,Equal shifts,AM,19.89583232834177,1200
+C,Equal shifts,DRO-S,20.45157279299784,1200
+C,Equal shifts,SAA-D,17.61484362029172,1200
+C,Equal shifts,SAA-S,22.6053646750001,1200

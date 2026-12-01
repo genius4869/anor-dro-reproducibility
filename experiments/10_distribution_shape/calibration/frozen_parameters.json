@@ -1,0 +1,69 @@
+{
+  "parameters": {
+    "II_shape_a60": {
+      "AD": [
+        0.404018109579,
+        0.360322385759,
+        2.98,
+        1.1
+      ],
+      "AM": [
+        0.004683558886,
+        0.376063491032
+      ],
+      "DRO_S": [
+        0.2
+      ],
+      "SAA_D": [
+        0.61
+      ],
+      "SAA_S": []
+    },
+    "II_shape_a90": {
+      "AD": [
+        0.0,
+        0.01,
+        2.56,
+        1.1
+      ],
+      "AM": [
+        0.007990529527,
+        0.347466054186
+      ],
+      "DRO_S": [
+        0.026387533121
+      ],
+      "SAA_D": [
+        0.5700000000000001
+      ],
+      "SAA_S": []
+    }
+  },
+  "parameter_order": {
+    "AD": [
+      "lambda_P",
+      "lambda_R",
+      "rho_P/rho_R",
+      "kappa"
+    ],
+    "AM": [
+      "lambda_R",
+      "mean_width_multiplier"
+    ],
+    "DRO_S": [
+      "lambda_R"
+    ],
+    "SAA_D": [
+      "omega_platform"
+    ]
+  },
+  "support": [
+    0,
+    200
+  ],
+  "cost_total": 4,
+  "tie_absolute": 1e-08,
+  "tie_relative": 1e-10,
+  "original_frozen_at_utc": "2026-11-12T10:43:50.062297+00:00",
+  "source_selected_sha256": "cf9155768c0534a26f8e450e60106bf9713bd922863d1d1908328d85910dd363"
+}

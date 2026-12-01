@@ -1,0 +1,26 @@
+{
+  "group_id": "NR100",
+  "nr": 100,
+  "model": "DRO_S",
+  "params": [
+    0.66641028208
+  ],
+  "score": 0.14867059530451032,
+  "n": 400,
+  "baseline_params": {
+    "original": [
+      0.2
+    ]
+  },
+  "baseline_scores": {
+    "original": 0.1533083776325826
+  },
+  "baseline_failures": {
+    "original": 0
+  },
+  "original_score": 0.1533083776325826,
+  "saa_score": 0.12569446778605287,
+  "coarse_candidates": 475,
+  "full_candidates": 35,
+  "failed_candidates": 0
+}

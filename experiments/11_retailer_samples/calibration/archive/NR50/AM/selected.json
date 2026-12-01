@@ -1,0 +1,28 @@
+{
+  "group_id": "NR50",
+  "nr": 50,
+  "model": "AM",
+  "params": [
+    0.534310807438,
+    1.385824774904
+  ],
+  "score": 0.11721966344889713,
+  "n": 400,
+  "baseline_params": {
+    "original": [
+      0.21,
+      0.75
+    ]
+  },
+  "baseline_scores": {
+    "original": 0.13238079863472396
+  },
+  "baseline_failures": {
+    "original": 0
+  },
+  "original_score": 0.13238079863472396,
+  "saa_score": 0.10649363387035506,
+  "coarse_candidates": 649,
+  "full_candidates": 35,
+  "failed_candidates": 0
+}

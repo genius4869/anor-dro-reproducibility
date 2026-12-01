@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "rows": 180,
+  "sample_instances": 36,
+  "max_absolute_errors": {
+    "q": 7.105427357601002e-15,
+    "cost": 7.105427357601002e-15,
+    "regret": 2.220446049250313e-16,
+    "robust_cost": 1.4210854715202004e-14
+  }
+}

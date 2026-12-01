@@ -1,0 +1,14 @@
+{
+  "stage": "smoke",
+  "instances": 11,
+  "decisions": 55,
+  "maximum_errors": {
+    "q": 6.816236464146641e-11,
+    "cost": 3.7900349525443744e-11,
+    "regret": 1.243255498550866e-12,
+    "robust_cost": 1.2079226507921703e-13
+  },
+  "status": "passed",
+  "independent_probability_lp_checks": 44,
+  "maximum_primal_dual_error": 1.1368683772161603e-13
+}

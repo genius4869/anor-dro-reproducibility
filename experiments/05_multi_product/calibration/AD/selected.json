@@ -1,0 +1,266 @@
+{
+  "model": "AD",
+  "params": [
+    0.17,
+    0.51,
+    0.08,
+    0.37
+  ],
+  "subset": "full",
+  "score": 0.03689311981260566,
+  "failures": 0,
+  "errors": [],
+  "numerical_retries": [
+    {
+      "instance_id": "calibration_A_+0_+0_0051",
+      "capacity": 500.0,
+      "retry_count": 1,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q111"
+        }
+      ],
+      "final_options": {
+        "simplex_scale_strategy": 0
+      }
+    },
+    {
+      "instance_id": "calibration_A_+0_+0_0069",
+      "capacity": 500.0,
+      "retry_count": 1,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q111"
+        }
+      ],
+      "final_options": {
+        "simplex_scale_strategy": 0
+      }
+    },
+    {
+      "instance_id": "calibration_B_+0_-1_0026",
+      "capacity": 500.0,
+      "retry_count": 2,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q111"
+        },
+        {
+          "options": {
+            "simplex_scale_strategy": 0
+          },
+          "error": "HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q111"
+        }
+      ],
+      "final_options": {
+        "simplex_strategy": 4,
+        "simplex_scale_strategy": 0
+      }
+    },
+    {
+      "instance_id": "calibration_C_-1_+0_0008",
+      "capacity": 100.0,
+      "retry_count": 1,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS selected solution residual: rows=5.530012003873708e-10; cost=2.7542219611637326e-07"
+        }
+      ],
+      "final_options": {
+        "simplex_scale_strategy": 0
+      }
+    },
+    {
+      "instance_id": "calibration_C_+1_+0_0033",
+      "capacity": 100.0,
+      "retry_count": 2,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS selected solution residual: rows=8.217239155783318e-08; cost=2.1799764376624254e-08"
+        },
+        {
+          "options": {
+            "simplex_scale_strategy": 0
+          },
+          "error": "HiGHS selected solution residual: rows=1.1025027220057382e-06; cost=3.132435043803721e-13"
+        }
+      ],
+      "final_options": {
+        "simplex_strategy": 4,
+        "simplex_scale_strategy": 0
+      }
+    },
+    {
+      "instance_id": "calibration_C_+1_+0_0048",
+      "capacity": 100.0,
+      "retry_count": 1,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS selected solution residual: rows=5.229594535194337e-12; cost=7.307737643023793e-08"
+        }
+      ],
+      "final_options": {
+        "simplex_scale_strategy": 0
+      }
+    },
+    {
+      "instance_id": "calibration_D_+1_-1_0014",
+      "capacity": 500.0,
+      "retry_count": 1,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q111"
+        }
+      ],
+      "final_options": {
+        "simplex_scale_strategy": 0
+      }
+    },
+    {
+      "instance_id": "calibration_D_+1_+1_0015",
+      "capacity": 500.0,
+      "retry_count": 1,
+      "log": [
+        {
+          "options": {},
+          "error": "HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q111"
+        }
+      ],
+      "final_options": {
+        "simplex_scale_strategy": 0
+      }
+    }
+  ],
+  "cells": [
+    {
+      "scenario": "A",
+      "capacity": 100.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 23913.838042855474,
+      "regret_sum": 0.43574270691030714,
+      "mean_cost": 239.13838042855474,
+      "mean_regret": 0.004357427069103071
+    },
+    {
+      "scenario": "A",
+      "capacity": 160.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 13177.336126889257,
+      "regret_sum": 2.2837604195277574,
+      "mean_cost": 131.77336126889256,
+      "mean_regret": 0.022837604195277573
+    },
+    {
+      "scenario": "A",
+      "capacity": 500.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 11735.273347970433,
+      "regret_sum": 6.8793263711981805,
+      "mean_cost": 117.35273347970433,
+      "mean_regret": 0.0687932637119818
+    },
+    {
+      "scenario": "B",
+      "capacity": 100.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 24042.62561144736,
+      "regret_sum": 0.9766376933095364,
+      "mean_cost": 240.42625611447363,
+      "mean_regret": 0.009766376933095365
+    },
+    {
+      "scenario": "B",
+      "capacity": 160.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 13311.263550737494,
+      "regret_sum": 3.3233180662773267,
+      "mean_cost": 133.11263550737493,
+      "mean_regret": 0.03323318066277327
+    },
+    {
+      "scenario": "B",
+      "capacity": 500.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 11781.176884563147,
+      "regret_sum": 7.2973940994572,
+      "mean_cost": 117.81176884563146,
+      "mean_regret": 0.07297394099457201
+    },
+    {
+      "scenario": "C",
+      "capacity": 100.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 23924.325398771296,
+      "regret_sum": 0.4797885592970443,
+      "mean_cost": 239.24325398771296,
+      "mean_regret": 0.004797885592970443
+    },
+    {
+      "scenario": "C",
+      "capacity": 160.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 13201.989429636458,
+      "regret_sum": 2.4751217453270336,
+      "mean_cost": 132.01989429636458,
+      "mean_regret": 0.024751217453270337
+    },
+    {
+      "scenario": "C",
+      "capacity": 500.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 11757.294337647489,
+      "regret_sum": 7.079883143326339,
+      "mean_cost": 117.57294337647488,
+      "mean_regret": 0.07079883143326339
+    },
+    {
+      "scenario": "D",
+      "capacity": 100.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 24064.757036885043,
+      "regret_sum": 1.0695874802493004,
+      "mean_cost": 240.64757036885044,
+      "mean_regret": 0.010695874802493004
+    },
+    {
+      "scenario": "D",
+      "capacity": 160.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 13395.678680499157,
+      "regret_sum": 3.978556486636462,
+      "mean_cost": 133.95678680499157,
+      "mean_regret": 0.03978556486636462
+    },
+    {
+      "scenario": "D",
+      "capacity": 500.0,
+      "n": 100,
+      "failures": 0,
+      "cost_sum": 11857.51295859868,
+      "regret_sum": 7.992627003610301,
+      "mean_cost": 118.5751295859868,
+      "mean_regret": 0.07992627003610302
+    }
+  ],
+  "elapsed_seconds": 17.998135900124907,
+  "completed_at_utc": "2026-11-11T09:54:52.503444+00:00",
+  "first_requested_stage": "local_start1_scale2_sweep1_coord2"
+}

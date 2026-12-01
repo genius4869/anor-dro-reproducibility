@@ -1,0 +1,13 @@
+{
+  "source_zip": "ANOR_reproducibility_package_20261201.zip",
+  "source_zip_sha256": "816c4066b4b5b92ba3f46a58578c35150a3692974c3e510d2a7b4fb9fc5a88d7",
+  "source_files_verified": 924,
+  "modified_source_files": [
+    "README.md",
+    "整理清单与使用说明.md"
+  ],
+  "code_samples_parameters_and_results_unchanged": true,
+  "repository": "https://github.com/genius4869/anor-dro-reproducibility",
+  "added_file": ".gitattributes",
+  "reason": "Update local-delivery wording for repository publication; preserve file bytes in Git."
+}

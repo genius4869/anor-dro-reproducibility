@@ -1,0 +1,122 @@
+[
+  {
+    "stage": "local_start1_scale1_sweep1_coord1",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      3.0,
+      1.1
+    ],
+    "score": 0.029028851418146075
+  },
+  {
+    "stage": "local_start1_scale1_sweep1_coord2",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      3.0,
+      1.1
+    ],
+    "score": 0.029028851418146075
+  },
+  {
+    "stage": "local_start1_scale1_sweep1_coord3",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      3.0,
+      1.1
+    ],
+    "score": 0.029028851418146075
+  },
+  {
+    "stage": "local_start1_scale1_sweep1_coord4",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      3.0,
+      1.1
+    ],
+    "score": 0.029028851418146075
+  },
+  {
+    "stage": "local_start1_scale2_sweep1_coord1",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      3.0,
+      1.1
+    ],
+    "score": 0.029028851418146075
+  },
+  {
+    "stage": "local_start1_scale2_sweep1_coord2",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      3.0,
+      1.1
+    ],
+    "score": 0.029028851418146075
+  },
+  {
+    "stage": "local_start1_scale2_sweep1_coord3",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      2.98,
+      1.1
+    ],
+    "score": 0.02902884205137769
+  },
+  {
+    "stage": "local_start1_scale2_sweep1_coord4",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      2.98,
+      1.1
+    ],
+    "score": 0.02902884205137769
+  },
+  {
+    "stage": "local_start1_scale2_sweep2_coord1",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      2.98,
+      1.1
+    ],
+    "score": 0.02902884205137769
+  },
+  {
+    "stage": "local_start1_scale2_sweep2_coord2",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      2.98,
+      1.1
+    ],
+    "score": 0.02902884205137769
+  },
+  {
+    "stage": "local_start1_scale2_sweep2_coord3",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      2.98,
+      1.1
+    ],
+    "score": 0.02902884205137769
+  },
+  {
+    "stage": "local_start1_scale2_sweep2_coord4",
+    "params": [
+      0.404018109579,
+      0.360322385759,
+      2.98,
+      1.1
+    ],
+    "score": 0.02902884205137769
+  }
+]

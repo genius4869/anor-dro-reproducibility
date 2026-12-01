@@ -1,0 +1,229 @@
+{
+  "schema_version": 2,
+  "frozen_at_utc": "2026-11-12T10:43:50.062297+00:00",
+  "objective": "mean population regret on independent calibration samples within each group",
+  "parameters": {
+    "I_reliability": {
+      "AD": [
+        0.207242081692,
+        0.276036854466,
+        1.591766153773,
+        1.261959102005
+      ],
+      "AM": [
+        0.006349417034,
+        0.488729421422
+      ],
+      "DRO_S": [
+        0.377599131
+      ]
+    },
+    "II_shape_a60": {
+      "AD": [
+        0.404018109579,
+        0.360322385759,
+        2.98,
+        1.1
+      ],
+      "AM": [
+        0.004683558886,
+        0.376063491032
+      ],
+      "DRO_S": [
+        0.2
+      ]
+    },
+    "II_shape_a90": {
+      "AD": [
+        0.0,
+        0.01,
+        2.56,
+        1.1
+      ],
+      "AM": [
+        0.007990529527,
+        0.347466054186
+      ],
+      "DRO_S": [
+        0.026387533121
+      ]
+    }
+  },
+  "scores": {
+    "I_reliability": {
+      "AD": 0.16756079456837233,
+      "AM": 0.21584352175150356,
+      "DRO_S": 0.2353712978104956
+    },
+    "II_shape_a60": {
+      "AD": 0.02902884205137769,
+      "AM": 0.05396267435448312,
+      "DRO_S": 0.06038863914091261
+    },
+    "II_shape_a90": {
+      "AD": 0.10854864042572343,
+      "AM": 0.1322488619456688,
+      "DRO_S": 0.17544716892569898
+    }
+  },
+  "original_scores": {
+    "I_reliability": {
+      "AD": 0.20402502629443944,
+      "AM": 0.23584608384772654,
+      "DRO_S": 0.23537129801073794
+    },
+    "II_shape_a60": {
+      "AD": 0.04366857253701919,
+      "AM": 0.08618210633325182,
+      "DRO_S": 0.06038863914091261
+    },
+    "II_shape_a90": {
+      "AD": 0.19481882856420668,
+      "AM": 2.044194167667659,
+      "DRO_S": 2.902967858995262
+    }
+  },
+  "previous_scores": {
+    "I_reliability": {
+      "AD": 0.17129212109106715,
+      "AM": 0.21584352175150356,
+      "DRO_S": 0.2353712978104956
+    },
+    "II_shape_a60": {
+      "AD": 0.029028851418146075,
+      "AM": 0.05396267435448312,
+      "DRO_S": 0.06038863914091261
+    },
+    "II_shape_a90": {
+      "AD": 0.10854864178125238,
+      "AM": 0.1322488619456688,
+      "DRO_S": 0.17544716892569898
+    }
+  },
+  "tuned_models": [
+    "AD"
+  ],
+  "inherited_models": [
+    "AM",
+    "DRO_S"
+  ],
+  "inherited_provenance": {
+    "source": "校准/previous_parameters.json",
+    "previous_parameters_sha256": "60b1949f78fadcf265b91e420f1777505f15d48ea777424b771c5cb667c9f20e",
+    "previous_frozen_at_utc": "2026-11-12T10:08:18.231211+00:00",
+    "previous_source_hashes": {
+      "r13_calibration.py": "97c8398354f3017ac44b4caf37c99116c1aa5c374216110decf1a26fa2f182f2",
+      "r13_tuned_core.py": "193ea388ea122d84443122a73310496d198a2a2159a781fe6581309caa777627",
+      "r13_distributions.py": "c1553e1f1bff6e6fb97249ec404eea24d579a9fabc97c582826d4931add3ef3b",
+      "r12_core.py": "1b74d2fd071a3f14ef532a334fb7c118ea47d71364d39fbca988217a6d59a467",
+      "supplement_exact_solvers.py": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+      "hard_intersection_solver.py": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df"
+    }
+  },
+  "group_count": 3,
+  "selected_count": 9,
+  "newly_calibrated_count": 3,
+  "calibration_unique_instances": 2600,
+  "calibration_data_sha256": "a6362fcb81f0706aaf0c3c24a0b0ef11bfbfb4d2ca3dfaf24fab7a4bce60ccef",
+  "groups_sha256": "64c7ba65bea99b36942e4120c55af5fc747e602cd0add2c5908b5f4b764bd6df",
+  "source_hashes": {
+    "r13_calibration.py": "db87df7ebe65861f1608169818ee09f7ba854ca445ba95ef1999c58dbe2e1c36",
+    "r13_tuned_core.py": "64d91c8152b72ac9fef54a9ed80354c667fdd5c0bd1dead02174fadc068d1cb1",
+    "r13_distributions.py": "c1553e1f1bff6e6fb97249ec404eea24d579a9fabc97c582826d4931add3ef3b",
+    "r12_core.py": "bb4df7525e2c78f791e52d727b9831288e959838cd0eb13f2bdc2ade22110663",
+    "supplement_exact_solvers.py": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+    "hard_intersection_solver.py": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df"
+  },
+  "algorithm": {
+    "tuned_models": [
+      "AD"
+    ],
+    "inherited_models": [
+      "AM",
+      "DRO_S"
+    ],
+    "parameter_order": [
+      "lambda_P",
+      "lambda_R",
+      "rho_P_over_rho_R",
+      "kappa"
+    ],
+    "sobol_points": 128,
+    "seed": 20261111,
+    "lower": [
+      0.0,
+      0.0,
+      0.3333333333333333,
+      1.0
+    ],
+    "upper": [
+      2.1547407375230656,
+      1.8126810035830119,
+      3.0,
+      2.0
+    ],
+    "original_point": [
+      0.08,
+      0.32,
+      3.0,
+      1.1
+    ],
+    "anchor_rule": "original and previous radii crossed with w=1/3,1,3 and kappa=1,1.1,2",
+    "fixed_rho_r": 1.0,
+    "budget_rule": "Gamma=kappa*min(w,1)*positive_KS_gap",
+    "sample_sizes": {
+      "I_reliability": {
+        "cell_count": 36,
+        "full_per_cell": 50,
+        "coarse_per_cell": 20,
+        "full_n": 1800,
+        "coarse_n": 720
+      },
+      "II_shape_a60": {
+        "cell_count": 8,
+        "full_per_cell": 100,
+        "coarse_per_cell": 40,
+        "full_n": 800,
+        "coarse_n": 320
+      },
+      "II_shape_a90": {
+        "cell_count": 8,
+        "full_per_cell": 100,
+        "coarse_per_cell": 40,
+        "full_n": 800,
+        "coarse_n": 320
+      }
+    },
+    "reevaluate": 10,
+    "local_starts": 3,
+    "sweeps_per_scale": 2,
+    "local_steps": [
+      [
+        0.05,
+        0.05,
+        0.1,
+        0.1
+      ],
+      [
+        0.01,
+        0.01,
+        0.02,
+        0.02
+      ]
+    ],
+    "coordinates": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "neighbour_multipliers": [
+      -2,
+      -1,
+      1,
+      2
+    ],
+    "score_tolerance": 1e-10
+  },
+  "elapsed_seconds": 942.2517499001697
+}

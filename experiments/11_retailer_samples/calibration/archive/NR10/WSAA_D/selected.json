@@ -1,0 +1,26 @@
+{
+  "group_id": "NR10",
+  "nr": 10,
+  "model": "WSAA_D",
+  "params": [
+    0.81
+  ],
+  "score": 0.05127343483509484,
+  "n": 400,
+  "baseline_params": {
+    "pooled_sample_weight": [
+      0.6
+    ]
+  },
+  "baseline_scores": {
+    "pooled_sample_weight": 0.06773097278581255
+  },
+  "baseline_failures": {
+    "pooled_sample_weight": 0
+  },
+  "original_score": null,
+  "saa_score": 0.06773097278581255,
+  "coarse_candidates": 0,
+  "full_candidates": 101,
+  "failed_candidates": 0
+}

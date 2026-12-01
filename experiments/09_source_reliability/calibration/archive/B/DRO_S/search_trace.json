@@ -1,0 +1,200 @@
+[
+  {
+    "round": 1,
+    "start_index": 1,
+    "seed": 20261121,
+    "center_params": [
+      0.385127487935
+    ],
+    "center_score": 0.0877815838771548,
+    "coarse_candidate_count": 34,
+    "promoted_params": [
+      [
+        0.38045917169
+      ],
+      [
+        0.3787431169
+      ]
+    ],
+    "selected_params": [
+      0.385127487935
+    ],
+    "selected_score": 0.0877815838771548
+  },
+  {
+    "round": 1,
+    "start_index": 2,
+    "seed": 20261221,
+    "center_params": [
+      0.192563743968
+    ],
+    "center_score": 0.09025105760546338,
+    "coarse_candidate_count": 34,
+    "promoted_params": [
+      [
+        0.188218461428
+      ],
+      [
+        0.177472667288
+      ]
+    ],
+    "selected_params": [
+      0.192563743968
+    ],
+    "selected_score": 0.09025105760546338
+  },
+  {
+    "round": 1,
+    "start_index": 3,
+    "seed": 20261321,
+    "center_params": [
+      0.009628187198
+    ],
+    "center_score": 0.09358226053125678,
+    "coarse_candidate_count": 19,
+    "promoted_params": [
+      [
+        0.006023991745
+      ],
+      [
+        0.010725728687
+      ]
+    ],
+    "selected_params": [
+      0.006023991745
+    ],
+    "selected_score": 0.09358226034105364
+  },
+  {
+    "round": 2,
+    "start_index": 1,
+    "seed": 20261122,
+    "center_params": [
+      0.385127487935
+    ],
+    "center_score": 0.0877815838771548,
+    "coarse_candidate_count": 34,
+    "promoted_params": [
+      [
+        0.383004736386
+      ],
+      [
+        0.380892627694
+      ]
+    ],
+    "selected_params": [
+      0.385127487935
+    ],
+    "selected_score": 0.0877815838771548
+  },
+  {
+    "round": 2,
+    "start_index": 2,
+    "seed": 20261222,
+    "center_params": [
+      0.192563743968
+    ],
+    "center_score": 0.09025105760546338,
+    "coarse_candidate_count": 34,
+    "promoted_params": [
+      [
+        0.191164601747
+      ],
+      [
+        0.189153545205
+      ]
+    ],
+    "selected_params": [
+      0.192563743968
+    ],
+    "selected_score": 0.09025105760546338
+  },
+  {
+    "round": 2,
+    "start_index": 3,
+    "seed": 20261322,
+    "center_params": [
+      0.006023991745
+    ],
+    "center_score": 0.09358226034105364,
+    "coarse_candidate_count": 20,
+    "promoted_params": [
+      [
+        0.002496943962
+      ],
+      [
+        0.004635853436
+      ]
+    ],
+    "selected_params": [
+      0.002496943962
+    ],
+    "selected_score": 0.09358225962338061
+  },
+  {
+    "round": 3,
+    "start_index": 1,
+    "seed": 20261123,
+    "center_params": [
+      0.385127487935
+    ],
+    "center_score": 0.0877815838771548,
+    "coarse_candidate_count": 34,
+    "promoted_params": [
+      [
+        0.384716312241
+      ],
+      [
+        0.384148461137
+      ]
+    ],
+    "selected_params": [
+      0.385127487935
+    ],
+    "selected_score": 0.0877815838771548
+  },
+  {
+    "round": 3,
+    "start_index": 2,
+    "seed": 20261223,
+    "center_params": [
+      0.192563743968
+    ],
+    "center_score": 0.09025105760546338,
+    "coarse_candidate_count": 34,
+    "promoted_params": [
+      [
+        0.19242267719
+      ],
+      [
+        0.191806934853
+      ]
+    ],
+    "selected_params": [
+      0.192563743968
+    ],
+    "selected_score": 0.09025105760546338
+  },
+  {
+    "round": 3,
+    "start_index": 3,
+    "seed": 20261323,
+    "center_params": [
+      0.002496943962
+    ],
+    "center_score": 0.09358225962338061,
+    "coarse_candidate_count": 22,
+    "promoted_params": [
+      [
+        0.000614092279
+      ],
+      [
+        0.000663202949
+      ]
+    ],
+    "selected_params": [
+      0.000614092279
+    ],
+    "selected_score": 0.09358225586495357
+  }
+]

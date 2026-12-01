@@ -1,0 +1,265 @@
+{
+  "manuscript_source": "原稿LaTeX源码/r1_supplement_results.tex",
+  "manuscript_sha256": "f21776cb20e62db9648ad0ba649583088f12db8379d085a669bd0d6b3ad0b231",
+  "files": [
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\数据\\test_instances.json",
+      "source_sha256": "8ec2d5d96485966f51bb8557a6476620a3b16cc0bb8c6bcd1e23d885d21db8b1",
+      "destination": "experiments\\05_multi_product\\data\\test_instances.json",
+      "sha256": "8ec2d5d96485966f51bb8557a6476620a3b16cc0bb8c6bcd1e23d885d21db8b1",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\数据\\calibration_instances.json",
+      "source_sha256": "abca3ece63aa9d7b1d8979715e40830ce222e7408ae86ff3088a3bfcf5058bb3",
+      "destination": "experiments\\05_multi_product\\data\\calibration_instances.json",
+      "sha256": "abca3ece63aa9d7b1d8979715e40830ce222e7408ae86ff3088a3bfcf5058bb3",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\数据\\test_samples.csv",
+      "source_sha256": "6daa7b50456c27213f84252820645d7156c74ecef2014f6da90f59877f4c30f0",
+      "destination": "experiments\\05_multi_product\\data\\test_samples.csv",
+      "sha256": "6daa7b50456c27213f84252820645d7156c74ecef2014f6da90f59877f4c30f0",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\数据\\calibration_samples.csv",
+      "source_sha256": "ae65990db3d8082a3087145b2d9eb1ef41ce7edc6a7d2059563e6be93cf76dfe",
+      "destination": "experiments\\05_multi_product\\data\\calibration_samples.csv",
+      "sha256": "ae65990db3d8082a3087145b2d9eb1ef41ce7edc6a7d2059563e6be93cf76dfe",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\数据\\distribution_parameters.csv",
+      "source_sha256": "72cfc709acd55e4f33a071c84b1784a60e6e433582eb4ab1b206a77f2854a3cb",
+      "destination": "experiments\\05_multi_product\\data\\distribution_parameters.csv",
+      "sha256": "72cfc709acd55e4f33a071c84b1784a60e6e433582eb4ab1b206a77f2854a3cb",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\数据\\oracle.json",
+      "source_sha256": "a818ded984dfc06699c2c8c80353adc6c112f9f44540fddaa767f58ca0ea51b3",
+      "destination": "experiments\\05_multi_product\\data\\oracle.json",
+      "sha256": "a818ded984dfc06699c2c8c80353adc6c112f9f44540fddaa767f58ca0ea51b3",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\正式结果\\results.csv",
+      "source_sha256": "71c1a322d9d126d66fbc9107063c41b63ade32099a9eacbdd22032fb405ed88b",
+      "destination": "experiments\\05_multi_product\\results\\results.csv",
+      "sha256": "71c1a322d9d126d66fbc9107063c41b63ade32099a9eacbdd22032fb405ed88b",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\表格\\main_performance.csv",
+      "source_sha256": "66635d518e171351614f8b0eb13a1105ea1df682c0ef3ab39d1cc9e4da448551",
+      "destination": "experiments\\05_multi_product\\reference\\main_performance.csv",
+      "sha256": "66635d518e171351614f8b0eb13a1105ea1df682c0ef3ab39d1cc9e4da448551",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\表格\\paired_SAA-D.csv",
+      "source_sha256": "3d88d0adcb18ca231b37ebaf38e4772b3e61b6c1e73c84486c60eee02e818c30",
+      "destination": "experiments\\05_multi_product\\reference\\paired_SAA-D.csv",
+      "sha256": "3d88d0adcb18ca231b37ebaf38e4772b3e61b6c1e73c84486c60eee02e818c30",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\表格\\paired_other_methods.csv",
+      "source_sha256": "0b6f82c86e38f39b61fe97750c7cc0d609dc4a56b704a0e19126b84c9c97aaa7",
+      "destination": "experiments\\05_multi_product\\reference\\paired_other_methods.csv",
+      "sha256": "048603b05513e4dd6f020a4bf011ffd77c7a8cbbcbe670239a956116326d1bec",
+      "adaptation": "Retain adopted comparisons; omit historical Holm-family columns not used in the manuscript."
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\表格\\summary.csv",
+      "source_sha256": "9ed31f17e2df630f5b7dc238a4cd871145c00dff881ec6374026df0d5fd79c5a",
+      "destination": "experiments\\05_multi_product\\reference\\summary.csv",
+      "sha256": "9ed31f17e2df630f5b7dc238a4cd871145c00dff881ec6374026df0d5fd79c5a",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\校准\\frozen_SAA-D_weights.json",
+      "source_sha256": "dccb917014f9fd8f6f018eced56ea3007b9875c8277838a72ab50e78c3b0561a",
+      "destination": "experiments\\05_multi_product\\configs\\frozen_SAA-D_weights.json",
+      "sha256": "dccb917014f9fd8f6f018eced56ea3007b9875c8277838a72ab50e78c3b0561a",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\SAA-D校准权重更新_20261117\\校准\\candidate_scores.csv",
+      "source_sha256": "dc86f066c8bde7a2172474fe92f9eabbef3987313f32ef4967d33fdefdc1e225",
+      "destination": "experiments\\05_multi_product\\calibration\\SAA_D_candidates.csv",
+      "sha256": "dc86f066c8bde7a2172474fe92f9eabbef3987313f32ef4967d33fdefdc1e225",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\selected_parameters.json",
+      "source_sha256": "f58967710a185a8809a119175d1b1d500aa4b3b077e0fabc1d295f8d22e3b90b",
+      "destination": "experiments\\05_multi_product\\configs\\frozen_parameters.json",
+      "sha256": "330bff2d99f42bd3ce1d93ee9db83254dca206e2e30391d75e1770a1d33f5de2",
+      "adaptation": "Retain adopted three calibrated models; add adopted SAA-D weights; online shares AD."
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AD\\candidates.csv",
+      "source_sha256": "94c5d14e32741bcb91c8aa208fdfc2ceb5a37ba4d755c832fad308beebe8575a",
+      "destination": "experiments\\05_multi_product\\calibration\\AD\\candidates.csv",
+      "sha256": "94c5d14e32741bcb91c8aa208fdfc2ceb5a37ba4d755c832fad308beebe8575a",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AD\\candidate_cells.csv",
+      "source_sha256": "90b81db2891d0678c03a567bdc7762e901d406d7c0a12735a924909f2c98bfb2",
+      "destination": "experiments\\05_multi_product\\calibration\\AD\\candidate_cells.csv",
+      "sha256": "90b81db2891d0678c03a567bdc7762e901d406d7c0a12735a924909f2c98bfb2",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AD\\search_trace.json",
+      "source_sha256": "6566050558a5e5c30bdffea8eec960aacda74907d16ab93ff5ff9e020ea47370",
+      "destination": "experiments\\05_multi_product\\calibration\\AD\\search_trace.json",
+      "sha256": "6566050558a5e5c30bdffea8eec960aacda74907d16ab93ff5ff9e020ea47370",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AD\\selected.json",
+      "source_sha256": "71144a30f41a2744e94443b3e8525552f0e2a80105bccdaab4bfb3eb0bfd81f1",
+      "destination": "experiments\\05_multi_product\\calibration\\AD\\selected.json",
+      "sha256": "71144a30f41a2744e94443b3e8525552f0e2a80105bccdaab4bfb3eb0bfd81f1",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AD\\failures.json",
+      "source_sha256": "9c547743402448269e662167b65f8e8199749e8be5dcec943841202b254cff44",
+      "destination": "experiments\\05_multi_product\\calibration\\AD\\failures.json",
+      "sha256": "9c547743402448269e662167b65f8e8199749e8be5dcec943841202b254cff44",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AM\\candidates.csv",
+      "source_sha256": "95fdef2b837e4d8d38c26d04856ab4698c0a761e02ac79cd8e16d4060bcc8783",
+      "destination": "experiments\\05_multi_product\\calibration\\AM\\candidates.csv",
+      "sha256": "95fdef2b837e4d8d38c26d04856ab4698c0a761e02ac79cd8e16d4060bcc8783",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AM\\candidate_cells.csv",
+      "source_sha256": "1364b34b85f3cb2d6927d4f81bcd36ba38895e68567a996c982ec7a4b950c307",
+      "destination": "experiments\\05_multi_product\\calibration\\AM\\candidate_cells.csv",
+      "sha256": "1364b34b85f3cb2d6927d4f81bcd36ba38895e68567a996c982ec7a4b950c307",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AM\\search_trace.json",
+      "source_sha256": "2d84ced152733aee07d0bfb45953dffe73e6965736e8afb571f21fed6cca3d59",
+      "destination": "experiments\\05_multi_product\\calibration\\AM\\search_trace.json",
+      "sha256": "2d84ced152733aee07d0bfb45953dffe73e6965736e8afb571f21fed6cca3d59",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AM\\selected.json",
+      "source_sha256": "287cffa7e53337e4e7aff68f7238ae593a48a1edd801f2f1a582603acf4678c8",
+      "destination": "experiments\\05_multi_product\\calibration\\AM\\selected.json",
+      "sha256": "287cffa7e53337e4e7aff68f7238ae593a48a1edd801f2f1a582603acf4678c8",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\AM\\failures.json",
+      "source_sha256": "94573fd790d7007078cda2436aed77f7c8da261feef180a0c9b58b430a3bfa30",
+      "destination": "experiments\\05_multi_product\\calibration\\AM\\failures.json",
+      "sha256": "94573fd790d7007078cda2436aed77f7c8da261feef180a0c9b58b430a3bfa30",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\DRO_S\\candidates.csv",
+      "source_sha256": "637e34b195155a2f10db9770326fa5033fef1f02fe842b0d639e39731184356b",
+      "destination": "experiments\\05_multi_product\\calibration\\DRO_S\\candidates.csv",
+      "sha256": "637e34b195155a2f10db9770326fa5033fef1f02fe842b0d639e39731184356b",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\DRO_S\\candidate_cells.csv",
+      "source_sha256": "98a57d2ddb89f2f983cd46795c691f1d12c72fcfe28382bb317bc558efc1f0b7",
+      "destination": "experiments\\05_multi_product\\calibration\\DRO_S\\candidate_cells.csv",
+      "sha256": "98a57d2ddb89f2f983cd46795c691f1d12c72fcfe28382bb317bc558efc1f0b7",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\DRO_S\\search_trace.json",
+      "source_sha256": "57f9505eadacb93e4df832c6419558261e7ada4ea4caf093fcc5d07bbc4111dc",
+      "destination": "experiments\\05_multi_product\\calibration\\DRO_S\\search_trace.json",
+      "sha256": "57f9505eadacb93e4df832c6419558261e7ada4ea4caf093fcc5d07bbc4111dc",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\DRO_S\\selected.json",
+      "source_sha256": "5cfdb7c5b7a50e3162050dbcd5ca043c8f1ab0be1477eef7973051796c8ce418",
+      "destination": "experiments\\05_multi_product\\calibration\\DRO_S\\selected.json",
+      "sha256": "5cfdb7c5b7a50e3162050dbcd5ca043c8f1ab0be1477eef7973051796c8ce418",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\校准\\DRO_S\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\05_multi_product\\calibration\\DRO_S\\failures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\代码\\supplement_exact_solvers.py",
+      "source_sha256": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+      "destination": "src\\multiproduct\\supplement_exact_solvers.py",
+      "sha256": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\代码\\hard_intersection_solver.py",
+      "source_sha256": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df",
+      "destination": "src\\multiproduct\\hard_intersection_solver.py",
+      "sha256": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df",
+      "adaptation": "none"
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\代码\\r12_core.py",
+      "source_sha256": "1b74d2fd071a3f14ef532a334fb7c118ea47d71364d39fbca988217a6d59a467",
+      "destination": "src\\multiproduct\\r12_core.py",
+      "sha256": "721cc854b9bdb887b05cdf979f223ec6cc2a06d7443abad60d69109059b9288b",
+      "adaptation": "see code_adaptations"
+    },
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核\\03_回复1.2多产品\\代码\\recalibrate_wsaa.py",
+      "source_sha256": "646825b833f9061f6f1a285c9457ab3ab9a324014233888a2b6d55fb860ccf09",
+      "destination": "src\\multiproduct\\weighted_saa.py",
+      "sha256": "5e3d96109d2a1bf5347045b48bd71da514a19f230d69b2bf8072fd6cb2bcb669",
+      "adaptation": "Extract only adopted weighted empirical solver, LP cross-check, and original bootstrap."
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\代码\\r12_multi_product_experiment.py",
+      "source_sha256": "6e34e74246797e1a7440d81c130129e7685cc10b0e3cead2506a8b244bac8622",
+      "destination": "src\\multiproduct\\calibration.py",
+      "sha256": "8d3348df9229a242462a0bf9e3e26f732273b5fab695dd77ae43ba096eba1eca",
+      "adaptation": "Extract radius search and serialization functions; portable output paths and only adopted models."
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\代码\\r12_verify.py",
+      "source_sha256": "4e7348acfcc31e2b05dd3f48c516761d54ec7371f178359678df9dbc6a9cb342",
+      "destination": "src\\multiproduct\\independent_checks.py",
+      "sha256": "7bfea9c72fc9ed2c45793602692fd101fceabbd9f009de96830858bf1caf4494",
+      "adaptation": "Extract independent probability and cutting-plane checks for robust and fixed-radius methods."
+    },
+    {
+      "source": "审稿人1.2_共享资源多产品扩展\\补充实验\\代码\\r12_report.py",
+      "source_sha256": "dc23bb1c98dd29954a7d74ab723fbdfc8f2d785b2a637c91d4b2eadc5cba30e3",
+      "destination": "src\\multiproduct\\paired_statistics.py",
+      "sha256": "b63c3cb839838cd07e2aac6eb8e6e777b43d44bd59d0c3d0b1c0454aeb5d75a8",
+      "adaptation": "Extract original stratified bootstrap only; omit historical plotting and comparisons."
+    }
+  ],
+  "code_adaptations": [
+    "The LP and lexicographic numerical retry implementations are unchanged.",
+    "Only the five methods in the current manuscript are packaged.",
+    "The adopted SAA-D solver uses product weights 0.76 and 0.87, with the original vectorized exact reduction.",
+    "Archived result files are read-only inputs; new computations write outputs.",
+    "The new run.py exposes report, verify, smoke, evaluate and calibrate and writes to outputs; it does not change source data or LP mathematics."
+  ]
+}

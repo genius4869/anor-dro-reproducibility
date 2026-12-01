@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "model": "W-Single",
+      "instances": 1500,
+      "maximum_score_difference": 5.551115123125783e-17,
+      "score": 0.26909440871185386
+    },
+    {
+      "model": "W-Dual",
+      "instances": 1500,
+      "maximum_score_difference": 1.3877787807814457e-17,
+      "score": 0.06901606382300242
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "experiment": "original",
+  "n_platform": 15,
+  "n_retailer": 10,
+  "h": 1.6,
+  "s": 2.4,
+  "alpha": 0.6,
+  "parent_mean": 50.0,
+  "parent_sd": 20.0,
+  "ad": {
+    "platform_multiplier": 0.08,
+    "retailer_multiplier": 0.32,
+    "weights": [
+      3.0,
+      1.0
+    ],
+    "kappa": 1.1
+  },
+  "am": {
+    "retailer_multiplier": 0.21,
+    "mean_multiplier": 0.75,
+    "weights": [
+      0.5,
+      1.0
+    ],
+    "kappa": 1.0
+  },
+  "saa_platform_weight": 0.82,
+  "omega_grid": [
+    0.0,
+    1.0,
+    0.01
+  ],
+  "calibration_instances": 800,
+  "test_instances": 800,
+  "original_seed": 20260806,
+  "bounded_seed": 20261108,
+  "calibration_seed": 20261117,
+  "bootstrap_replicates": 10000,
+  "ad_conflict_tolerance": 1e-10,
+  "am_conflict_tolerance": 1e-08,
+  "benchmark_policy": "AD/AM baseline parameters are independently frozen; no new AD/AM search in these controlled comparisons.",
+  "target_support": "[0,infinity)",
+  "model_upper": "max(200,largest source observation)",
+  "expected_table": [
+    [
+      "normal",
+      0.0,
+      178,
+      6.25,
+      5.1,
+      5.1
+    ],
+    [
+      "normal",
+      0.3,
+      186,
+      6.87,
+      11.28,
+      7.62
+    ],
+    [
+      "lognormal",
+      0.0,
+      177,
+      4.37,
+      4.15,
+      3.77
+    ],
+    [
+      "lognormal",
+      0.3,
+      193,
+      8.22,
+      11.63,
+      9.87
+    ]
+  ]
+}

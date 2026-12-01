@@ -1,0 +1,28 @@
+[
+  {
+    "group_id": "NR100",
+    "model": "AM",
+    "subset": "coarse",
+    "params": [
+      0.257097876475,
+      0.437652611174
+    ],
+    "cell_id": "normal_t30_d1",
+    "trial": 13,
+    "instance_id": "calibration_normal_t30_d1_0013_NR100",
+    "error": "RuntimeError: HiGHS retries exhausted: [{'options': {}, 'error': 'HiGHS direct: Not Set; run_status=HighsStatus.kError; stage=lex_q0'}, {'options': {'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Solve error; run_status=HighsStatus.kError; stage=lex_q0'}, {'options': {'simplex_strategy': 4, 'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Solve error; run_status=HighsStatus.kError; stage=lex_q0'}, {'options': {'simplex_strategy': 4}, 'error': 'HiGHS direct: Not Set; run_status=HighsStatus.kError; stage=lex_q0'}]"
+  },
+  {
+    "group_id": "NR100",
+    "model": "AM",
+    "subset": "full",
+    "params": [
+      0.359670998079,
+      0.440349687822
+    ],
+    "cell_id": "lognormal_t30_d1",
+    "trial": 34,
+    "instance_id": "calibration_lognormal_t30_d1_0034_NR100",
+    "error": "RuntimeError: HiGHS retries exhausted: [{'options': {}, 'error': 'HiGHS direct: Not Set; run_status=HighsStatus.kError; stage=lex_q0'}, {'options': {'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Solve error; run_status=HighsStatus.kError; stage=lex_q0'}, {'options': {'simplex_strategy': 4, 'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Solve error; run_status=HighsStatus.kError; stage=lex_q0'}, {'options': {'simplex_strategy': 4}, 'error': 'HiGHS direct: Not Set; run_status=HighsStatus.kError; stage=lex_q0'}]"
+  }
+]

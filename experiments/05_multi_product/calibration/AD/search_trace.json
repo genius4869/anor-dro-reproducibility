@@ -1,0 +1,482 @@
+[
+  {
+    "stage": "local_start1_scale1_sweep1_coord1",
+    "params": [
+      0.08,
+      0.32,
+      0.08,
+      0.32
+    ],
+    "score": 0.03728902125215499
+  },
+  {
+    "stage": "local_start1_scale1_sweep1_coord2",
+    "params": [
+      0.08,
+      0.42,
+      0.08,
+      0.32
+    ],
+    "score": 0.03723546791412613
+  },
+  {
+    "stage": "local_start1_scale1_sweep1_coord3",
+    "params": [
+      0.08,
+      0.42,
+      0.08,
+      0.32
+    ],
+    "score": 0.03723546791412613
+  },
+  {
+    "stage": "local_start1_scale1_sweep1_coord4",
+    "params": [
+      0.08,
+      0.42,
+      0.08,
+      0.37
+    ],
+    "score": 0.03710393285798778
+  },
+  {
+    "stage": "local_start1_scale1_sweep2_coord1",
+    "params": [
+      0.18,
+      0.42,
+      0.08,
+      0.37
+    ],
+    "score": 0.03707643496865184
+  },
+  {
+    "stage": "local_start1_scale1_sweep2_coord2",
+    "params": [
+      0.18,
+      0.52,
+      0.08,
+      0.37
+    ],
+    "score": 0.03698296688857601
+  },
+  {
+    "stage": "local_start1_scale1_sweep2_coord3",
+    "params": [
+      0.18,
+      0.52,
+      0.08,
+      0.37
+    ],
+    "score": 0.03698296688857601
+  },
+  {
+    "stage": "local_start1_scale1_sweep2_coord4",
+    "params": [
+      0.18,
+      0.52,
+      0.08,
+      0.37
+    ],
+    "score": 0.03698296688857601
+  },
+  {
+    "stage": "local_start1_scale2_sweep1_coord1",
+    "params": [
+      0.17,
+      0.52,
+      0.08,
+      0.37
+    ],
+    "score": 0.036911314991599324
+  },
+  {
+    "stage": "local_start1_scale2_sweep1_coord2",
+    "params": [
+      0.17,
+      0.51,
+      0.08,
+      0.37
+    ],
+    "score": 0.03689311981260566
+  },
+  {
+    "stage": "local_start1_scale2_sweep1_coord3",
+    "params": [
+      0.17,
+      0.51,
+      0.08,
+      0.37
+    ],
+    "score": 0.03689311981260566
+  },
+  {
+    "stage": "local_start1_scale2_sweep1_coord4",
+    "params": [
+      0.17,
+      0.51,
+      0.08,
+      0.37
+    ],
+    "score": 0.03689311981260566
+  },
+  {
+    "stage": "local_start1_scale2_sweep2_coord1",
+    "params": [
+      0.17,
+      0.51,
+      0.08,
+      0.37
+    ],
+    "score": 0.03689311981260566
+  },
+  {
+    "stage": "local_start1_scale2_sweep2_coord2",
+    "params": [
+      0.17,
+      0.51,
+      0.08,
+      0.37
+    ],
+    "score": 0.03689311981260566
+  },
+  {
+    "stage": "local_start1_scale2_sweep2_coord3",
+    "params": [
+      0.17,
+      0.51,
+      0.08,
+      0.37
+    ],
+    "score": 0.03689311981260566
+  },
+  {
+    "stage": "local_start1_scale2_sweep2_coord4",
+    "params": [
+      0.17,
+      0.51,
+      0.08,
+      0.37
+    ],
+    "score": 0.03689311981260566
+  },
+  {
+    "stage": "local_start2_scale1_sweep1_coord1",
+    "params": [
+      0.15683464726,
+      1.28070283687,
+      0.078731250026,
+      1.336944426837
+    ],
+    "score": 0.03727846422291041
+  },
+  {
+    "stage": "local_start2_scale1_sweep1_coord2",
+    "params": [
+      0.15683464726,
+      1.18070283687,
+      0.078731250026,
+      1.336944426837
+    ],
+    "score": 0.03727846422287318
+  },
+  {
+    "stage": "local_start2_scale1_sweep1_coord3",
+    "params": [
+      0.15683464726,
+      1.18070283687,
+      0.078731250026,
+      1.336944426837
+    ],
+    "score": 0.03727846422287318
+  },
+  {
+    "stage": "local_start2_scale1_sweep1_coord4",
+    "params": [
+      0.15683464726,
+      1.18070283687,
+      0.078731250026,
+      1.286944426837
+    ],
+    "score": 0.037260923249401924
+  },
+  {
+    "stage": "local_start2_scale1_sweep2_coord1",
+    "params": [
+      0.15683464726,
+      1.18070283687,
+      0.078731250026,
+      1.286944426837
+    ],
+    "score": 0.037260923249401924
+  },
+  {
+    "stage": "local_start2_scale1_sweep2_coord2",
+    "params": [
+      0.15683464726,
+      1.18070283687,
+      0.078731250026,
+      1.286944426837
+    ],
+    "score": 0.037260923249401924
+  },
+  {
+    "stage": "local_start2_scale1_sweep2_coord3",
+    "params": [
+      0.15683464726,
+      1.18070283687,
+      0.078731250026,
+      1.286944426837
+    ],
+    "score": 0.037260923249401924
+  },
+  {
+    "stage": "local_start2_scale1_sweep2_coord4",
+    "params": [
+      0.15683464726,
+      1.18070283687,
+      0.078731250026,
+      1.286944426837
+    ],
+    "score": 0.037260923249401924
+  },
+  {
+    "stage": "local_start2_scale2_sweep1_coord1",
+    "params": [
+      0.15683464726,
+      1.18070283687,
+      0.078731250026,
+      1.286944426837
+    ],
+    "score": 0.037260923249401924
+  },
+  {
+    "stage": "local_start2_scale2_sweep1_coord2",
+    "params": [
+      0.15683464726,
+      1.16070283687,
+      0.078731250026,
+      1.286944426837
+    ],
+    "score": 0.03726092324931574
+  },
+  {
+    "stage": "local_start2_scale2_sweep1_coord3",
+    "params": [
+      0.15683464726,
+      1.16070283687,
+      0.078731250026,
+      1.286944426837
+    ],
+    "score": 0.03726092324931574
+  },
+  {
+    "stage": "local_start2_scale2_sweep1_coord4",
+    "params": [
+      0.15683464726,
+      1.16070283687,
+      0.078731250026,
+      1.276944426837
+    ],
+    "score": 0.03726092325371346
+  },
+  {
+    "stage": "local_start2_scale2_sweep2_coord1",
+    "params": [
+      0.15683464726,
+      1.16070283687,
+      0.078731250026,
+      1.276944426837
+    ],
+    "score": 0.03726092325371346
+  },
+  {
+    "stage": "local_start2_scale2_sweep2_coord2",
+    "params": [
+      0.15683464726,
+      1.16070283687,
+      0.078731250026,
+      1.276944426837
+    ],
+    "score": 0.03726092325371346
+  },
+  {
+    "stage": "local_start2_scale2_sweep2_coord3",
+    "params": [
+      0.15683464726,
+      1.16070283687,
+      0.078731250026,
+      1.276944426837
+    ],
+    "score": 0.03726092325371346
+  },
+  {
+    "stage": "local_start2_scale2_sweep2_coord4",
+    "params": [
+      0.15683464726,
+      1.16070283687,
+      0.078731250026,
+      1.276944426837
+    ],
+    "score": 0.03726092325371346
+  },
+  {
+    "stage": "local_start3_scale1_sweep1_coord1",
+    "params": [
+      0.05,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "score": 0.038270074788108586
+  },
+  {
+    "stage": "local_start3_scale1_sweep1_coord2",
+    "params": [
+      0.05,
+      0.1,
+      0.0,
+      0.0
+    ],
+    "score": 0.03826334251437074
+  },
+  {
+    "stage": "local_start3_scale1_sweep1_coord3",
+    "params": [
+      0.05,
+      0.1,
+      0.05,
+      0.0
+    ],
+    "score": 0.03718881527295886
+  },
+  {
+    "stage": "local_start3_scale1_sweep1_coord4",
+    "params": [
+      0.05,
+      0.1,
+      0.05,
+      0.0
+    ],
+    "score": 0.03718881527295886
+  },
+  {
+    "stage": "local_start3_scale1_sweep2_coord1",
+    "params": [
+      0.05,
+      0.1,
+      0.05,
+      0.0
+    ],
+    "score": 0.03718881527295886
+  },
+  {
+    "stage": "local_start3_scale1_sweep2_coord2",
+    "params": [
+      0.05,
+      0.2,
+      0.05,
+      0.0
+    ],
+    "score": 0.03709029064514351
+  },
+  {
+    "stage": "local_start3_scale1_sweep2_coord3",
+    "params": [
+      0.05,
+      0.2,
+      0.05,
+      0.0
+    ],
+    "score": 0.03709029064514351
+  },
+  {
+    "stage": "local_start3_scale1_sweep2_coord4",
+    "params": [
+      0.05,
+      0.2,
+      0.05,
+      0.0
+    ],
+    "score": 0.03709029064514351
+  },
+  {
+    "stage": "local_start3_scale2_sweep1_coord1",
+    "params": [
+      0.05,
+      0.2,
+      0.05,
+      0.0
+    ],
+    "score": 0.03709029064514351
+  },
+  {
+    "stage": "local_start3_scale2_sweep1_coord2",
+    "params": [
+      0.05,
+      0.21,
+      0.05,
+      0.0
+    ],
+    "score": 0.0370902901510172
+  },
+  {
+    "stage": "local_start3_scale2_sweep1_coord3",
+    "params": [
+      0.05,
+      0.21,
+      0.05,
+      0.0
+    ],
+    "score": 0.0370902901510172
+  },
+  {
+    "stage": "local_start3_scale2_sweep1_coord4",
+    "params": [
+      0.05,
+      0.21,
+      0.05,
+      0.0
+    ],
+    "score": 0.0370902901510172
+  },
+  {
+    "stage": "local_start3_scale2_sweep2_coord1",
+    "params": [
+      0.05,
+      0.21,
+      0.05,
+      0.0
+    ],
+    "score": 0.0370902901510172
+  },
+  {
+    "stage": "local_start3_scale2_sweep2_coord2",
+    "params": [
+      0.05,
+      0.21,
+      0.05,
+      0.0
+    ],
+    "score": 0.0370902901510172
+  },
+  {
+    "stage": "local_start3_scale2_sweep2_coord3",
+    "params": [
+      0.05,
+      0.21,
+      0.05,
+      0.0
+    ],
+    "score": 0.0370902901510172
+  },
+  {
+    "stage": "local_start3_scale2_sweep2_coord4",
+    "params": [
+      0.05,
+      0.21,
+      0.05,
+      0.0
+    ],
+    "score": 0.0370902901510172
+  }
+]

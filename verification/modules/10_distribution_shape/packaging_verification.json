@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "checks": {
+    "verification.json": {
+      "experiment": "10_distribution_shape",
+      "manuscript_figure": 7,
+      "methods": [
+        "AD",
+        "AM",
+        "DRO_S",
+        "SAA_D",
+        "SAA_S"
+      ],
+      "test_information_rows": 1800,
+      "test_cases": 3600,
+      "results_rows": 18000,
+      "calibration_rows": 800,
+      "source_design": "审稿人1.3_来源可靠性与分布形态差异\\AD联合校准版",
+      "bootstrap": 10000,
+      "output_directory": "outputs",
+      "frozen_parameters": "calibration/frozen_parameters.json",
+      "passed": true,
+      "regenerated_calibration_and_test": true,
+      "calibration_test_disjoint": true,
+      "max_sample_error": 0.0,
+      "max_cost_error": 6.039613253960852e-14,
+      "max_regret_error": 4.440892098500626e-15
+    },
+    "smoke_verification.json": {
+      "passed": true,
+      "rows": 90,
+      "sample_instances": 9,
+      "max_absolute_errors": {
+        "q": 5.258016244624741e-13,
+        "cost": 1.5631940186722204e-13,
+        "regret": 5.134781488891349e-15,
+        "robust_cost": 1.4210854715202004e-14
+      }
+    },
+    "report_verification.json": {
+      "passed": true,
+      "figure_values": 20,
+      "max_figure_error": 7.993605777301127e-15,
+      "bootstrap_replicates": 10000,
+      "bootstrap_unit": "information instance; alpha paired before resampling",
+      "strata": "original simulation cell",
+      "sign_test": "two-sided; unadjusted descriptive p-values"
+    },
+    "calibration_preflight.json": {
+      "passed": true,
+      "prepare_only": true,
+      "calibration_rows": 800,
+      "output": "outputs\\calibration_run"
+    }
+  },
+  "full_calibration_rerun": false,
+  "full_evaluation_rerun": false,
+  "figure_visually_inspected": true
+}

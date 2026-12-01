@@ -1,0 +1,68 @@
+[
+  {
+    "group_id": "A",
+    "scenario": "A",
+    "experiment": "I",
+    "alpha": 0.6,
+    "cell_ids": [
+      "I_normal_A_t15_dpm_drm",
+      "I_normal_A_t15_dpp_drp",
+      "I_normal_A_t30_dpm_drm",
+      "I_normal_A_t30_dpp_drp",
+      "I_normal_A_t45_dpm_drm",
+      "I_normal_A_t45_dpp_drp",
+      "I_lognormal_A_t15_dpm_drm",
+      "I_lognormal_A_t15_dpp_drp",
+      "I_lognormal_A_t30_dpm_drm",
+      "I_lognormal_A_t30_dpp_drp",
+      "I_lognormal_A_t45_dpm_drm",
+      "I_lognormal_A_t45_dpp_drp"
+    ],
+    "full_per_cell": 50,
+    "coarse_per_cell": 20
+  },
+  {
+    "group_id": "B",
+    "scenario": "B",
+    "experiment": "I",
+    "alpha": 0.6,
+    "cell_ids": [
+      "I_normal_B_t15_dpm_drm",
+      "I_normal_B_t15_dpp_drp",
+      "I_normal_B_t30_dpm_drm",
+      "I_normal_B_t30_dpp_drp",
+      "I_normal_B_t45_dpm_drm",
+      "I_normal_B_t45_dpp_drp",
+      "I_lognormal_B_t15_dpm_drm",
+      "I_lognormal_B_t15_dpp_drp",
+      "I_lognormal_B_t30_dpm_drm",
+      "I_lognormal_B_t30_dpp_drp",
+      "I_lognormal_B_t45_dpm_drm",
+      "I_lognormal_B_t45_dpp_drp"
+    ],
+    "full_per_cell": 50,
+    "coarse_per_cell": 20
+  },
+  {
+    "group_id": "C",
+    "scenario": "C",
+    "experiment": "I",
+    "alpha": 0.6,
+    "cell_ids": [
+      "I_normal_C_t15_dpm_drm",
+      "I_normal_C_t15_dpp_drp",
+      "I_normal_C_t30_dpm_drm",
+      "I_normal_C_t30_dpp_drp",
+      "I_normal_C_t45_dpm_drm",
+      "I_normal_C_t45_dpp_drp",
+      "I_lognormal_C_t15_dpm_drm",
+      "I_lognormal_C_t15_dpp_drp",
+      "I_lognormal_C_t30_dpm_drm",
+      "I_lognormal_C_t30_dpp_drp",
+      "I_lognormal_C_t45_dpm_drm",
+      "I_lognormal_C_t45_dpp_drp"
+    ],
+    "full_per_cell": 50,
+    "coarse_per_cell": 20
+  }
+]

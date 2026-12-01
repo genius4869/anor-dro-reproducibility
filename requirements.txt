@@ -1,0 +1,5 @@
+# Tested with Python 3.12.9. SciPy is pinned: multi-product LPs use its HiGHS wrapper.
+numpy==2.4.4
+scipy==1.15.3
+pandas==2.2.3
+matplotlib==3.10.3

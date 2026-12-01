@@ -1,0 +1,10 @@
+[
+  {
+    "model": "AM",
+    "subset": "coarse",
+    "params": "[0.565968584281, 2.861720929854, 1.755586679426, 2.00973961316]",
+    "instance_id": "calibration_B_+0_-1_0017",
+    "capacity": 500.0,
+    "error": "RuntimeError: HiGHS retries exhausted: [{'options': {}, 'error': 'HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q28'}, {'options': {'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Infeasible; run_status=HighsStatus.kOk; stage=lex_q28'}, {'options': {'simplex_strategy': 4, 'simplex_scale_strategy': 0}, 'error': 'HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q28'}, {'options': {'simplex_strategy': 4}, 'error': 'HiGHS direct: Unknown; run_status=HighsStatus.kWarning; stage=lex_q28'}]"
+  }
+]

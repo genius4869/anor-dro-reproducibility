@@ -1,0 +1,16 @@
+{
+  "test_sample_regeneration_error": 5.684341886080802e-14,
+  "calibration_sample_regeneration_error": 2.842170943040401e-14,
+  "status": "passed",
+  "instances": 800,
+  "test_observations": 20000,
+  "calibration_observations": 20000,
+  "decision_rows": 4000,
+  "conflict_counts": {
+    "AD": 717,
+    "AM": 46
+  },
+  "maximum_cost_recalculation_error": 8.526512829121202e-14,
+  "maximum_gap_error": 8.326672684688674e-17,
+  "maximum_quadrature_error": 1.9895196601282805e-13
+}

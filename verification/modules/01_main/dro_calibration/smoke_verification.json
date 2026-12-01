@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "per_model": 10,
+  "maximum_stored_order_error": 0.0,
+  "maximum_stored_cost_error": 0.0,
+  "maximum_primal_dual_error": 9.947598300641403e-14
+}

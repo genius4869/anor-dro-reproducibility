@@ -1,0 +1,140 @@
+{
+  "assembled": "2026-12-01",
+  "status": "passed_module_checks",
+  "scope": "11 experiments in the current revised manuscript; no GitHub upload",
+  "module_records": {
+    "01_main": [
+      "verification\\modules\\01_main\\generation_verification.json",
+      "verification\\modules\\01_main\\report_status.json",
+      "verification\\modules\\01_main\\saa_calibration_verification.json",
+      "verification\\modules\\01_main\\smoke_verification.json",
+      "verification\\modules\\01_main\\verification.json",
+      "verification\\modules\\01_main\\dro_calibration\\smoke_verification.json",
+      "verification\\modules\\01_main\\dro_calibration\\verification.json"
+    ],
+    "02_wasserstein": [
+      "verification\\modules\\02_wasserstein\\calibration_verification.json",
+      "verification\\modules\\02_wasserstein\\paper_result_check.json",
+      "verification\\modules\\02_wasserstein\\smoke_verification.json",
+      "verification\\modules\\02_wasserstein\\verification.json"
+    ],
+    "03_repair_comparison": [
+      "verification\\modules\\03_repair_comparison\\calibration_check.json",
+      "verification\\modules\\03_repair_comparison\\evaluation_check.json",
+      "verification\\modules\\03_repair_comparison\\report_check.json",
+      "verification\\modules\\03_repair_comparison\\smoke_check.json",
+      "verification\\modules\\03_repair_comparison\\verification.json"
+    ],
+    "04_statistical_calibration": [
+      "verification\\modules\\04_statistical_calibration\\calibration_check.json",
+      "verification\\modules\\04_statistical_calibration\\evaluation_check.json",
+      "verification\\modules\\04_statistical_calibration\\report_check.json",
+      "verification\\modules\\04_statistical_calibration\\smoke_check.json",
+      "verification\\modules\\04_statistical_calibration\\verification.json"
+    ],
+    "05_multi_product": [
+      "verification\\modules\\05_multi_product\\paper_result_check.json",
+      "verification\\modules\\05_multi_product\\saa_calibration_verification.json",
+      "verification\\modules\\05_multi_product\\smoke_verification.json",
+      "verification\\modules\\05_multi_product\\verification.json"
+    ],
+    "06_original_sensitivity": [
+      "verification\\modules\\06_original_sensitivity\\generation_verification.json",
+      "verification\\modules\\06_original_sensitivity\\report_status.json",
+      "verification\\modules\\06_original_sensitivity\\saa_calibration_verification.json",
+      "verification\\modules\\06_original_sensitivity\\smoke_verification.json",
+      "verification\\modules\\06_original_sensitivity\\verification.json"
+    ],
+    "07_saa_weight": [
+      "verification\\modules\\07_saa_weight\\generation_verification.json",
+      "verification\\modules\\07_saa_weight\\report_status.json",
+      "verification\\modules\\07_saa_weight\\saa_calibration_verification.json",
+      "verification\\modules\\07_saa_weight\\smoke_verification.json",
+      "verification\\modules\\07_saa_weight\\verification.json"
+    ],
+    "08_information_quality": [
+      "verification\\modules\\08_information_quality\\generation_verification.json",
+      "verification\\modules\\08_information_quality\\report_status.json",
+      "verification\\modules\\08_information_quality\\saa_calibration_verification.json",
+      "verification\\modules\\08_information_quality\\smoke_verification.json",
+      "verification\\modules\\08_information_quality\\verification.json"
+    ],
+    "09_source_reliability": [
+      "verification\\modules\\09_source_reliability\\packaging_verification.json",
+      "verification\\modules\\09_source_reliability\\report_verification.json",
+      "verification\\modules\\09_source_reliability\\smoke_verification.json",
+      "verification\\modules\\09_source_reliability\\verification.json"
+    ],
+    "10_distribution_shape": [
+      "verification\\modules\\10_distribution_shape\\packaging_verification.json",
+      "verification\\modules\\10_distribution_shape\\report_verification.json",
+      "verification\\modules\\10_distribution_shape\\smoke_verification.json",
+      "verification\\modules\\10_distribution_shape\\verification.json"
+    ],
+    "11_retailer_samples": [
+      "verification\\modules\\11_retailer_samples\\packaging_verification.json",
+      "verification\\modules\\11_retailer_samples\\report_verification.json",
+      "verification\\modules\\11_retailer_samples\\smoke_verification.json",
+      "verification\\modules\\11_retailer_samples\\verification.json"
+    ]
+  },
+  "complete_formal_replays": [
+    "03: 800 instances, 2400 model decisions",
+    "04: 800 instances, 4000 model decisions"
+  ],
+  "representative_formal_solves": {
+    "01": 90,
+    "02": 60,
+    "05": 60,
+    "06": 535,
+    "07": 90,
+    "08": 190,
+    "09_10_11_combined": 390
+  },
+  "calibration_replays": [
+    "Main/original sensitivity SAA-D groups: full grid scores and selected weights",
+    "03 and 04: all 101 SAA-D weights",
+    "05: all 10201 product-weight pairs on 400 calibration instances",
+    "02: both selected Wasserstein configurations on all 1500 confirmation instances",
+    "Main DRO: all candidate grids and stored-score selection; selected-candidate 30-solve smoke check"
+  ],
+  "not_fully_rerun_during_packaging": [
+    "All large DRO/Wasserstein radius searches",
+    "All formal decisions outside experiments 03 and 04"
+  ],
+  "sample_reconstruction": "All retained sample streams were reconstructed; per-module maxima are recorded separately.",
+  "manuscript_checks": "Current Tables 3-10, Figures 1-8 and quoted paired/ordering quantities; module records show exact counts.",
+  "numerical_alignment": "Main W-S records use the current exact radius-zero source from Experiment 02; see wsingle_source_alignment.json.",
+  "original_manuscript_files_checked": 30,
+  "original_manuscript_modified": false,
+  "detached_directory_check": {
+    "status": "passed",
+    "stages": [
+      {
+        "stage": "integrity",
+        "exit_code": 0,
+        "seconds": 9.182840100023896
+      },
+      {
+        "stage": "smoke",
+        "exit_code": 0,
+        "seconds": 70.41764819994569
+      },
+      {
+        "stage": "verify",
+        "exit_code": 0,
+        "seconds": 92.42953899991699
+      },
+      {
+        "stage": "report",
+        "exit_code": 0,
+        "seconds": 174.80004530004226
+      }
+    ],
+    "experiments": 11,
+    "working_directory_different": true,
+    "copied_without_generated_outputs": true,
+    "original_research_directory_access_denied": true,
+    "mechanism": "Python audit hook rejects file opens in the original research tree outside the detached copy."
+  }
+}

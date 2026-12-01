@@ -1,0 +1,134 @@
+{
+  "configuration": {
+    "single_source": "retailer only",
+    "dual_source": "two Wasserstein balls with endogenous weighted repair",
+    "weights": [
+      3.0,
+      1.0
+    ],
+    "kappa": 1.1,
+    "radius_bounds": [
+      0.0,
+      300.0
+    ],
+    "single_initial_grid": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      12.0,
+      18.0,
+      25.0,
+      40.0,
+      60.0,
+      90.0,
+      140.0,
+      200.0,
+      300.0
+    ],
+    "dual_cartesian_grid": [
+      0.0,
+      0.5,
+      2.0,
+      5.0,
+      12.0,
+      25.0,
+      60.0,
+      140.0,
+      300.0
+    ],
+    "dual_sobol_points": 64,
+    "sobol_seed": 20261116,
+    "coarse_trials_per_condition": 20,
+    "full_validation_top_k": 8,
+    "local_leaders": 2,
+    "local_grid_offsets": [
+      -1,
+      0,
+      1
+    ],
+    "local_steps": [
+      5.0,
+      1.0,
+      0.2,
+      0.05
+    ],
+    "confirmation_top_k": 5,
+    "selection": "equal alpha-by-distribution mean regret; independent confirmation selects among five validation finalists",
+    "score_tie_tolerance": 1e-10,
+    "test": "existing 1800 cost_ratio instances, alpha=0.4/0.5/0.6",
+    "support": "all models use max(200, max(platform), max(retailer)) per instance",
+    "cost": "normal conditioned on D>=0, no upper truncation; original lognormal and uniform unchanged",
+    "ad": {
+      "radius_multipliers": [
+        0.1,
+        0.24
+      ],
+      "radii": [
+        0.046409295679327424,
+        0.13240057104675737
+      ],
+      "weights": [
+        3.0,
+        1.0
+      ],
+      "kappa": 1.1,
+      "solver": "exact node LP, recalibrated with main experiment; shared objective tolerance and minimum-order selection"
+    },
+    "tie_break": "minimize y with robust objective <= optimum + 1e-8 + 1e-10*abs(optimum)"
+  },
+  "models": {
+    "AD": {
+      "radius_multipliers": [
+        0.1,
+        0.24
+      ],
+      "radii": [
+        0.046409295679327424,
+        0.13240057104675737
+      ],
+      "weights": [
+        3.0,
+        1.0
+      ],
+      "kappa": 1.1,
+      "solver": "exact node LP, recalibrated with main experiment; shared objective tolerance and minimum-order selection"
+    },
+    "W-Single": {
+      "eps_r": 0.0,
+      "validation_mean_regret": 0.2796470918951253,
+      "confirmation_mean_regret": 0.2690944087118538,
+      "validation_n": 3000,
+      "confirmation_n": 1500,
+      "full_validation_candidates": 14,
+      "coarse_candidates": 18
+    },
+    "W-Dual": {
+      "eps_r": 0.68508171,
+      "validation_mean_regret": 0.0681498695408302,
+      "confirmation_mean_regret": 0.06901606382300243,
+      "validation_n": 3000,
+      "confirmation_n": 1500,
+      "full_validation_candidates": 60,
+      "coarse_candidates": 145,
+      "eps_p": 0.79327564,
+      "weights": [
+        3.0,
+        1.0
+      ],
+      "kappa": 1.1
+    },
+    "AM": {
+      "retailer_radius_scale": 0.2,
+      "sigma_scale": 0.75,
+      "kappa": 1.0,
+      "rho_plus": 0.5,
+      "rho_minus": 1.0
+    }
+  }
+}

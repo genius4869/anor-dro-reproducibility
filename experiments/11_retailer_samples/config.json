@@ -1,0 +1,21 @@
+{
+  "experiment": "11_retailer_samples",
+  "manuscript_figure": 8,
+  "methods": [
+    "AD",
+    "AM",
+    "DRO_S",
+    "SAA_D",
+    "SAA_S"
+  ],
+  "test_information_rows": 3200,
+  "test_cases": 3200,
+  "results_rows": 16000,
+  "calibration_rows": 1600,
+  "source_design": "审稿人1.4_零售商样本量敏感性",
+  "bootstrap": 10000,
+  "output_directory": "outputs",
+  "frozen_parameters": "calibration/frozen_parameters.json",
+  "calibration_independent_base_instances": 400,
+  "test_independent_base_instances": 800
+}

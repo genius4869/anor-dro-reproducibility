@@ -1,0 +1,4 @@
+﻿platform_radius_scale,retailer_radius_scale,kappa,rho_platform,rho_retailer,stage,candidate_id,model,pooled_mean_regret,max_case_mean_regret,pooled_q95_regret,max_trial_regret,total_failures,case_count,seconds,sigma_scale,rho_plus,rho_minus,single_radius_scale,selection_reason,score_tie_tolerance,tied_candidate_count
+0.1,0.25,1.2,3.0,1.0,coarse,31,DRO_AD,0.0703645978613603,0.10825326366312531,0.2228350822126533,0.7717609677918642,0,5,2.3976007999153808,,,,,original score ordering,1e-10,1
+,0.2,1.1,,,coarse,34,DRO_AM,0.23538607052946955,0.49255272430355757,0.6765321976040112,1.5569400240137337,0,5,1.7848674999549985,1.0,0.5,1.0,,original score ordering,1e-10,4
+,,,,,coarse,3,DRO_S,0.32780645658108976,0.5352914043465916,0.8190062140561443,1.5569400240137337,0,5,1.762576299952343,,,,0.2,original configuration in numerical optimum set,1e-10,1

@@ -1,0 +1,324 @@
+{
+  "selected": {
+    "eps_r": 0.68508171,
+    "validation_mean_regret": 0.0681498695408302,
+    "confirmation_mean_regret": 0.06901606382300243,
+    "validation_n": 3000,
+    "confirmation_n": 1500,
+    "full_validation_candidates": 60,
+    "coarse_candidates": 145,
+    "eps_p": 0.79327564,
+    "weights": [
+      3.0,
+      1.0
+    ],
+    "kappa": 1.1
+  },
+  "finalists": [
+    {
+      "stage": "confirmation",
+      "model": "W-Dual",
+      "params": [
+        0.79327564,
+        0.68508171
+      ],
+      "n": 1500,
+      "score": 0.06901606382300243,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 21.1390887000598,
+      "max_constraint_violation": 1.1968204205459188e-12,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.08138287239665119
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.07688167517137438
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.05956052899417135
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.07322800714391861
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.057791448517714575
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.04577237346307013
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.09045380054845506
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.07968037398807724
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.05639349418358926
+        }
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "model": "W-Dual",
+      "params": [
+        0.79327564,
+        0.83508171
+      ],
+      "n": 1500,
+      "score": 0.06901606383278172,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 23.133797000162303,
+      "max_constraint_violation": 7.29066584881366e-10,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.0813828725967066
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.07688167513867032
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.05956052899434861
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.07322800714084271
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.05779144846977149
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.045772373463677
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.09045380051806261
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.0796803739858572
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.05639349418709898
+        }
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "model": "W-Dual",
+      "params": [
+        0.79327564,
+        0.78508171
+      ],
+      "n": 1500,
+      "score": 0.06901606383126853,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 23.280241299886256,
+      "max_constraint_violation": 1.9326762412674725e-12,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.0813828725406076
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.076881675146175
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.059560528994290075
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.07322800714187012
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.05779144849174155
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.04577237346347848
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.09045380053083944
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.07968037398656848
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.056393494185845994
+        }
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "model": "W-Dual",
+      "params": [
+        0.79327564,
+        0.58508171
+      ],
+      "n": 1500,
+      "score": 0.06902999236649411,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 22.55621360009536,
+      "max_constraint_violation": 1.0942358130705543e-12,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.08138287218101516
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.07688167522783204
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.05956052899405018
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.07322800714597004
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.057791448533506456
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.04577237346264641
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.09057915758209983
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.07968037398971535
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.05639349418161146
+        }
+      ]
+    },
+    {
+      "stage": "confirmation",
+      "model": "W-Dual",
+      "params": [
+        0.79327564,
+        0.63508171
+      ],
+      "n": 1500,
+      "score": 0.06902999231744873,
+      "failures": 0,
+      "errors": [],
+      "elapsed_seconds": 22.94332590000704,
+      "max_constraint_violation": 1.446398556481654e-12,
+      "group_scores": [
+        {
+          "alpha": 0.4,
+          "distribution": "lognormal",
+          "regret": 0.08138287230104187
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "normal",
+          "regret": 0.07688167519330456
+        },
+        {
+          "alpha": 0.4,
+          "distribution": "uniform",
+          "regret": 0.05956052899411112
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "lognormal",
+          "regret": 0.07322800714494324
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "normal",
+          "regret": 0.05779144852636753
+        },
+        {
+          "alpha": 0.5,
+          "distribution": "uniform",
+          "regret": 0.04577237346286031
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "lognormal",
+          "regret": 0.09057915706295974
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "normal",
+          "regret": 0.0796803739888814
+        },
+        {
+          "alpha": 0.6,
+          "distribution": "uniform",
+          "regret": 0.05639349418256895
+        }
+      ]
+    }
+  ]
+}

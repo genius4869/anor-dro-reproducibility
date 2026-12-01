@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "table6_cells_matched": 16,
+  "paired_rows_matched": 32,
+  "max_paired_difference": 1.7763568394002505e-15,
+  "ad_wins_vs_dual": 980
+}

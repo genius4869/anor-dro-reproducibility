@@ -1,0 +1,445 @@
+{
+  "files": [
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核\\04_回复1.3与1.4\\1.3_来源可靠性\\数据\\instances.jsonl",
+      "source_sha256": "0a73ccc8297e944df6c2008d9a70703783d26a813c8638ac62841c23adb3490f",
+      "destination": "experiments\\09_source_reliability\\data\\instances.jsonl",
+      "packaged_sha256": "0a73ccc8297e944df6c2008d9a70703783d26a813c8638ac62841c23adb3490f",
+      "adapted": false
+    },
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核\\04_回复1.3与1.4\\1.3_来源可靠性\\数据\\calibration_instances.jsonl",
+      "source_sha256": "cf97721846fbd13c0eb4b5e09e8cec6687b019161a12e6855dbc7e738c384c87",
+      "destination": "experiments\\09_source_reliability\\data\\calibration_instances.jsonl",
+      "packaged_sha256": "cf97721846fbd13c0eb4b5e09e8cec6687b019161a12e6855dbc7e738c384c87",
+      "adapted": false
+    },
+    {
+      "source": "审稿人2.5_SAAD权重校准全面复核\\04_回复1.3与1.4\\1.3_来源可靠性\\正式结果\\results.csv",
+      "source_sha256": "b4e746b3bba88f1bfba34c9e1a9264145dcaab621c9bd42815f0f67b0e15dc66",
+      "destination": "experiments\\09_source_reliability\\results\\results.csv",
+      "packaged_sha256": "583c81437be709bf80c59077b55f715cdf7ee027781b01e21ef9baa79e51bc46",
+      "adapted": true,
+      "change": "Keep five manuscript methods; calibrated WSAA_D renamed SAA_D; obsolete fixed-mixture and pooled-AD references excluded."
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\selected_parameters.json",
+      "source_sha256": "3043ad22d46fd81f0f9957c344da8a6f7e9cd7e17b0f76bdea123ff210670692",
+      "destination": "experiments\\09_source_reliability\\calibration\\source_selected_parameters.json",
+      "packaged_sha256": "3043ad22d46fd81f0f9957c344da8a6f7e9cd7e17b0f76bdea123ff210670692",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\AD\\candidates.csv",
+      "source_sha256": "8783777dc500c7c8c52b75d1de2f6ab8d9fab18da966b660fad5747219e928f2",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\AD\\candidates.csv",
+      "packaged_sha256": "8783777dc500c7c8c52b75d1de2f6ab8d9fab18da966b660fad5747219e928f2",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\AD\\search_trace.json",
+      "source_sha256": "c3a8b961f410ec00254869f1d94607ef124b69d25442206c8ec4e59dcee67f04",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\AD\\search_trace.json",
+      "packaged_sha256": "c3a8b961f410ec00254869f1d94607ef124b69d25442206c8ec4e59dcee67f04",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\AD\\selected.json",
+      "source_sha256": "a486e20c74412f402dc2af190e8ab99bf12eea77126c7552731d53bd9dc6db6e",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\AD\\selected.json",
+      "packaged_sha256": "a486e20c74412f402dc2af190e8ab99bf12eea77126c7552731d53bd9dc6db6e",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\AM\\candidates.csv",
+      "source_sha256": "682e21fd7f5cb8e562fddab9d5257a1f4c39592b3cebe01d054b4372b5a03be8",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\AM\\candidates.csv",
+      "packaged_sha256": "682e21fd7f5cb8e562fddab9d5257a1f4c39592b3cebe01d054b4372b5a03be8",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\AM\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\AM\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\AM\\search_trace.json",
+      "source_sha256": "1f076bb14b04101fa0f1c83112be56052c430b7f9182472cd09788d9e6003120",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\AM\\search_trace.json",
+      "packaged_sha256": "1f076bb14b04101fa0f1c83112be56052c430b7f9182472cd09788d9e6003120",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\AM\\selected.json",
+      "source_sha256": "94edae0643e52701aac536906e8e8a52cd4b2efe3aad8dd4b38d2397fc8ac80b",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\AM\\selected.json",
+      "packaged_sha256": "94edae0643e52701aac536906e8e8a52cd4b2efe3aad8dd4b38d2397fc8ac80b",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\DRO_S\\candidates.csv",
+      "source_sha256": "6544d1452bcd2f4f7f9bffce53319629ed17d4dd5b37b7bd702c0990d292000e",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\DRO_S\\candidates.csv",
+      "packaged_sha256": "6544d1452bcd2f4f7f9bffce53319629ed17d4dd5b37b7bd702c0990d292000e",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\DRO_S\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\DRO_S\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\DRO_S\\search_trace.json",
+      "source_sha256": "722831449c4597271343b262a3b5c271ac6767cd91efa5ef67570a4cf4871cd5",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\DRO_S\\search_trace.json",
+      "packaged_sha256": "722831449c4597271343b262a3b5c271ac6767cd91efa5ef67570a4cf4871cd5",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\DRO_S\\selected.json",
+      "source_sha256": "a0c70d2b04d1584a6b406cec28137d89db4dd603af5e4994c36c32b2046eb7a9",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\DRO_S\\selected.json",
+      "packaged_sha256": "a0c70d2b04d1584a6b406cec28137d89db4dd603af5e4994c36c32b2046eb7a9",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\WSAA_D\\candidates.csv",
+      "source_sha256": "745a792e031e30eff2faa59de0129fbf3be96a7ecc053b0f1e49a76910dac65d",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\WSAA_D\\candidates.csv",
+      "packaged_sha256": "745a792e031e30eff2faa59de0129fbf3be96a7ecc053b0f1e49a76910dac65d",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\WSAA_D\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\WSAA_D\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\WSAA_D\\search_trace.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\WSAA_D\\search_trace.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\A\\WSAA_D\\selected.json",
+      "source_sha256": "bc48df2a10cc912d02362682aaecf3879450c94d2498a4a207e748f35267942d",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\A\\WSAA_D\\selected.json",
+      "packaged_sha256": "bc48df2a10cc912d02362682aaecf3879450c94d2498a4a207e748f35267942d",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\anchor_parameters.json",
+      "source_sha256": "6446e6a78d88d57ede13144b05a12f27ba52e6fd6437d0d2b71df2d1090e6641",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\anchor_parameters.json",
+      "packaged_sha256": "6446e6a78d88d57ede13144b05a12f27ba52e6fd6437d0d2b71df2d1090e6641",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\AD\\candidates.csv",
+      "source_sha256": "b7a4967a5ea5db9b6138adde40b615de2619bb8abb6776845cef3f6595ef0b20",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\AD\\candidates.csv",
+      "packaged_sha256": "b7a4967a5ea5db9b6138adde40b615de2619bb8abb6776845cef3f6595ef0b20",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\AD\\search_trace.json",
+      "source_sha256": "ca28be847827aa799603872039ed55fa24035f9bd48fb85611d909f270e95b2b",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\AD\\search_trace.json",
+      "packaged_sha256": "ca28be847827aa799603872039ed55fa24035f9bd48fb85611d909f270e95b2b",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\AD\\selected.json",
+      "source_sha256": "287568517606ef4c7da6896ce1a52a718dd11d67466eff512d13d2d2683c7c16",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\AD\\selected.json",
+      "packaged_sha256": "287568517606ef4c7da6896ce1a52a718dd11d67466eff512d13d2d2683c7c16",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\AM\\candidates.csv",
+      "source_sha256": "ae8117e0dc1b2b589de82b31e44c1b46e3aef090cd20aac4101f0f6774aeef8c",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\AM\\candidates.csv",
+      "packaged_sha256": "ae8117e0dc1b2b589de82b31e44c1b46e3aef090cd20aac4101f0f6774aeef8c",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\AM\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\AM\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\AM\\search_trace.json",
+      "source_sha256": "51249a33a87a71bd8833e0f9b08afb8bad72c9176fb4ded7f5d1e1b40d57e93d",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\AM\\search_trace.json",
+      "packaged_sha256": "51249a33a87a71bd8833e0f9b08afb8bad72c9176fb4ded7f5d1e1b40d57e93d",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\AM\\selected.json",
+      "source_sha256": "e946f527a721856acb533f1e96bc6f15d5851db2edc79b24d41f3e28b0f41898",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\AM\\selected.json",
+      "packaged_sha256": "e946f527a721856acb533f1e96bc6f15d5851db2edc79b24d41f3e28b0f41898",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\DRO_S\\candidates.csv",
+      "source_sha256": "8803c58c742a1baf1ab0d49dcc9eb93105938764bb876eef7083283dc949712c",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\DRO_S\\candidates.csv",
+      "packaged_sha256": "8803c58c742a1baf1ab0d49dcc9eb93105938764bb876eef7083283dc949712c",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\DRO_S\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\DRO_S\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\DRO_S\\search_trace.json",
+      "source_sha256": "eb20493201bb9a47ae0274faef270b689dbda01a7fdf0585eeba2815a89c54a9",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\DRO_S\\search_trace.json",
+      "packaged_sha256": "eb20493201bb9a47ae0274faef270b689dbda01a7fdf0585eeba2815a89c54a9",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\DRO_S\\selected.json",
+      "source_sha256": "360a3cb34d5783778ea5b865893817317fd5236391d51a2a13cbcb1218b52ad1",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\DRO_S\\selected.json",
+      "packaged_sha256": "360a3cb34d5783778ea5b865893817317fd5236391d51a2a13cbcb1218b52ad1",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\WSAA_D\\candidates.csv",
+      "source_sha256": "ac1276a64a48fc1bb954cd40d56adc3e97dad6db7ae907f72a5c6efa913a7299",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\WSAA_D\\candidates.csv",
+      "packaged_sha256": "ac1276a64a48fc1bb954cd40d56adc3e97dad6db7ae907f72a5c6efa913a7299",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\WSAA_D\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\WSAA_D\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\WSAA_D\\search_trace.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\WSAA_D\\search_trace.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\B\\WSAA_D\\selected.json",
+      "source_sha256": "8172e4fbb43644313942f8f2a8937311cfa2b7c4ed026576a966967fd6f48eed",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\B\\WSAA_D\\selected.json",
+      "packaged_sha256": "8172e4fbb43644313942f8f2a8937311cfa2b7c4ed026576a966967fd6f48eed",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\AD\\candidates.csv",
+      "source_sha256": "d41def8cfca8acf93e879e8acf6b0cfe97e182b9483d7d977dce7bfc05faabe7",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\AD\\candidates.csv",
+      "packaged_sha256": "d41def8cfca8acf93e879e8acf6b0cfe97e182b9483d7d977dce7bfc05faabe7",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\AD\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\AD\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\AD\\search_trace.json",
+      "source_sha256": "822eab2d399ffeb2162cdb514d93ff360a39f9b46b6899b8016de7aca2657654",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\AD\\search_trace.json",
+      "packaged_sha256": "822eab2d399ffeb2162cdb514d93ff360a39f9b46b6899b8016de7aca2657654",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\AD\\selected.json",
+      "source_sha256": "f61a6f21d084f7312bb0a01f5f5bc2dd4a4385ead9e618cc46eb7bebb3565285",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\AD\\selected.json",
+      "packaged_sha256": "f61a6f21d084f7312bb0a01f5f5bc2dd4a4385ead9e618cc46eb7bebb3565285",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\AM\\candidates.csv",
+      "source_sha256": "4a4a7ef41d7bb67bfa41ef6cffb7c016c066912a7984f5b0ad58d5dc657e39df",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\AM\\candidates.csv",
+      "packaged_sha256": "4a4a7ef41d7bb67bfa41ef6cffb7c016c066912a7984f5b0ad58d5dc657e39df",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\AM\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\AM\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\AM\\search_trace.json",
+      "source_sha256": "6bfc53310a0a7665e17390c56023f8d93433edfaba01fce0dad7933034cf675f",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\AM\\search_trace.json",
+      "packaged_sha256": "6bfc53310a0a7665e17390c56023f8d93433edfaba01fce0dad7933034cf675f",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\AM\\selected.json",
+      "source_sha256": "b753a53b9e17f36982ea9dfc637765e871938fcc631ca81a945805184dbb61ae",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\AM\\selected.json",
+      "packaged_sha256": "b753a53b9e17f36982ea9dfc637765e871938fcc631ca81a945805184dbb61ae",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\DRO_S\\candidates.csv",
+      "source_sha256": "8a74480786cc9a7058338c4717aded5d7b88dc4093bfc75766c8a348e2c45c72",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\DRO_S\\candidates.csv",
+      "packaged_sha256": "8a74480786cc9a7058338c4717aded5d7b88dc4093bfc75766c8a348e2c45c72",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\DRO_S\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\DRO_S\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\DRO_S\\search_trace.json",
+      "source_sha256": "ce0ed9db06f83b876f48dddfc052516e5c634683e6b356b103c6190cde1def59",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\DRO_S\\search_trace.json",
+      "packaged_sha256": "ce0ed9db06f83b876f48dddfc052516e5c634683e6b356b103c6190cde1def59",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\DRO_S\\selected.json",
+      "source_sha256": "aeb63e1755260ea9f19fda8486df5dc674fdb4b5c2cf1097374518858aa337d8",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\DRO_S\\selected.json",
+      "packaged_sha256": "aeb63e1755260ea9f19fda8486df5dc674fdb4b5c2cf1097374518858aa337d8",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\WSAA_D\\candidates.csv",
+      "source_sha256": "fed71522b191ceed63199a72dffffd25263fc86c26d87823a165c8c0225254e0",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\WSAA_D\\candidates.csv",
+      "packaged_sha256": "fed71522b191ceed63199a72dffffd25263fc86c26d87823a165c8c0225254e0",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\WSAA_D\\failures.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\WSAA_D\\failures.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\WSAA_D\\search_trace.json",
+      "source_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\WSAA_D\\search_trace.json",
+      "packaged_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\C\\WSAA_D\\selected.json",
+      "source_sha256": "8000e8ac591359bf0566b47a1402f2bcb68ed60d7f13514070ef28b74fc804ff",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\C\\WSAA_D\\selected.json",
+      "packaged_sha256": "8000e8ac591359bf0566b47a1402f2bcb68ed60d7f13514070ef28b74fc804ff",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\initial_candidate_banks.json",
+      "source_sha256": "7ffbcb71afc873d5bf078b8fbd948db3139839af4b60f013e983cc4328e6783a",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\initial_candidate_banks.json",
+      "packaged_sha256": "7ffbcb71afc873d5bf078b8fbd948db3139839af4b60f013e983cc4328e6783a",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\search_manifest.json",
+      "source_sha256": "84ad0a9f1225676841a53f3f9db705ae86a72daa0d5cc647916712a177702867",
+      "destination": "experiments\\09_source_reliability\\calibration\\archive\\search_manifest.json",
+      "packaged_sha256": "84ad0a9f1225676841a53f3f9db705ae86a72daa0d5cc647916712a177702867",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\previous_joint_parameters.json",
+      "source_sha256": "cf9155768c0534a26f8e450e60106bf9713bd922863d1d1908328d85910dd363",
+      "destination": "experiments\\09_source_reliability\\calibration\\anchors\\previous_joint_parameters.json",
+      "packaged_sha256": "cf9155768c0534a26f8e450e60106bf9713bd922863d1d1908328d85910dd363",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\previous_radius_parameters.json",
+      "source_sha256": "60b1949f78fadcf265b91e420f1777505f15d48ea777424b771c5cb667c9f20e",
+      "destination": "experiments\\09_source_reliability\\calibration\\anchors\\previous_radius_parameters.json",
+      "packaged_sha256": "60b1949f78fadcf265b91e420f1777505f15d48ea777424b771c5cb667c9f20e",
+      "adapted": false
+    },
+    {
+      "source": "审稿人1.3_来源可靠性与分布形态差异\\按来源环境分别校准\\校准\\previous_diagnostic_parameters.json",
+      "source_sha256": "b047b69541cda634bb9ccaa138e889f292158ef9527ace08ba5bf009e2b93617",
+      "destination": "experiments\\09_source_reliability\\calibration\\anchors\\previous_diagnostic_parameters.json",
+      "packaged_sha256": "b047b69541cda634bb9ccaa138e889f292158ef9527ace08ba5bf009e2b93617",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\04_绘图数据\\01_source_reliability.csv",
+      "source_sha256": "2a4ee8672394f89eece255d2e1ccb94d9b395ac142f37d94ec7f8d44870eb2a1",
+      "destination": "experiments\\09_source_reliability\\reference\\figure_data.csv",
+      "packaged_sha256": "2a4ee8672394f89eece255d2e1ccb94d9b395ac142f37d94ec7f8d44870eb2a1",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\01_source_reliability.pdf",
+      "source_sha256": "2b593e7651150d42adc2e9472c1b3745b1b3a404a0ba0d050371391f4ded4453",
+      "destination": "experiments\\09_source_reliability\\reference\\figure_6.pdf",
+      "packaged_sha256": "2b593e7651150d42adc2e9472c1b3745b1b3a404a0ba0d050371391f4ded4453",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\01_source_reliability.png",
+      "source_sha256": "ce8f033fe64d548c57961be1de21932d49acb85a8ba15a1cfa36257d2336664b",
+      "destination": "experiments\\09_source_reliability\\reference\\figure_6.png",
+      "packaged_sha256": "ce8f033fe64d548c57961be1de21932d49acb85a8ba15a1cfa36257d2336664b",
+      "adapted": false
+    },
+    {
+      "source": "灵敏度图表调整_20261130\\03_预览图片\\01_source_reliability.svg",
+      "source_sha256": "249f8cdec06860c3d3e3fc280325d57def278d032d067c8b5b9804197008dcf8",
+      "destination": "experiments\\09_source_reliability\\reference\\figure_6.svg",
+      "packaged_sha256": "249f8cdec06860c3d3e3fc280325d57def278d032d067c8b5b9804197008dcf8",
+      "adapted": false
+    }
+  ],
+  "source_root_description": "Paths relative to the original local revision archive; no execution dependency.",
+  "adaptations": [
+    "Keep only methods and settings used in the current manuscript.",
+    "Translate method WSAA_D to SAA_D; retain final calibrated mixture weights.",
+    "Use repository-relative paths and write regenerated artifacts under outputs."
+  ]
+}

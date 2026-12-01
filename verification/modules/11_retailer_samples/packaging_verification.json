@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "checks": {
+    "verification.json": {
+      "experiment": "11_retailer_samples",
+      "manuscript_figure": 8,
+      "methods": [
+        "AD",
+        "AM",
+        "DRO_S",
+        "SAA_D",
+        "SAA_S"
+      ],
+      "test_information_rows": 3200,
+      "test_cases": 3200,
+      "results_rows": 16000,
+      "calibration_rows": 1600,
+      "source_design": "审稿人1.4_零售商样本量敏感性",
+      "bootstrap": 10000,
+      "output_directory": "outputs",
+      "frozen_parameters": "calibration/frozen_parameters.json",
+      "passed": true,
+      "regenerated_calibration_and_test": true,
+      "calibration_test_disjoint": true,
+      "max_sample_error": 0.0,
+      "max_cost_error": 6.394884621840902e-14,
+      "max_regret_error": 2.1094237467877974e-15
+    },
+    "smoke_verification.json": {
+      "passed": true,
+      "rows": 120,
+      "sample_instances": 24,
+      "max_absolute_errors": {
+        "q": 7.105427357601002e-15,
+        "cost": 7.105427357601002e-15,
+        "regret": 9.84455572616838e-17,
+        "robust_cost": 1.4210854715202004e-14
+      }
+    },
+    "report_verification.json": {
+      "passed": true,
+      "figure_values": 40,
+      "max_figure_error": 9.769962616701378e-15,
+      "bootstrap_replicates": 10000,
+      "bootstrap_unit": "information instance; alpha paired before resampling",
+      "strata": "original simulation cell",
+      "sign_test": "two-sided; unadjusted descriptive p-values"
+    },
+    "calibration_preflight.json": {
+      "passed": true,
+      "prepare_only": true,
+      "calibration_rows": 1600,
+      "output": "outputs\\calibration_run"
+    }
+  },
+  "full_calibration_rerun": false,
+  "full_evaluation_rerun": false,
+  "figure_visually_inspected": true
+}

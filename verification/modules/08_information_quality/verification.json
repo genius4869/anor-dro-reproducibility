@@ -1,0 +1,7 @@
+{
+  "rows": 35600,
+  "instances": 10000,
+  "max_target_cost_error": 8.22488743779104e-11,
+  "max_integral_error": 2.2737367544323206e-13,
+  "status": "passed"
+}

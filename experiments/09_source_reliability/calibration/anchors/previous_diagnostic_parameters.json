@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-11-13T08:14:54.769783+00:00",
+  "parameters": {
+    "rep0": {
+      "I_reliability": [
+        0.30773219666,
+        0.307538149052,
+        2.312098383158,
+        1.540791883133
+      ],
+      "II_shape_a60": [
+        0.404018109579,
+        0.360322385759,
+        2.98,
+        1.1
+      ],
+      "II_shape_a90": [
+        0.0,
+        0.01,
+        2.56,
+        1.1
+      ]
+    },
+    "rep1": {
+      "I_reliability": [
+        0.163198847441,
+        0.358524886396,
+        0.822839349974,
+        1.047758278623
+      ],
+      "II_shape_a60": [
+        0.142439859113,
+        0.052418175321,
+        1.222305982075,
+        1.059834351614
+      ],
+      "II_shape_a90": [
+        0.001192513065,
+        0.634784580472,
+        2.15093798276,
+        1.141642995681
+      ]
+    },
+    "rep2": {
+      "I_reliability": [
+        0.207242081692,
+        0.276036854466,
+        1.591766153773,
+        1.261959102005
+      ],
+      "II_shape_a60": [
+        0.306852267675,
+        0.221781515304,
+        2.656612219339,
+        1.208287367392
+      ],
+      "II_shape_a90": [
+        0.0,
+        0.01,
+        2.58,
+        1.1
+      ]
+    }
+  },
+  "records": [
+    {
+      "replicate": "rep0",
+      "group_id": "I_reliability",
+      "params": [
+        0.30773219666,
+        0.307538149052,
+        2.312098383158,
+        1.540791883133
+      ],
+      "score": 0.16619187974758198,
+      "n": 1800,
+      "previous_params": [
+        0.207242081692,
+        0.276036854466,
+        1.591766153773,
+        1.261959102005
+      ],
+      "previous_score": 0.16756079456837233,
+      "original_score": 0.20402502629443944,
+      "radius_only_score": 0.17129212109106715,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.16810383184206829,
+      "coarse_candidates": 844,
+      "full_candidates": 35,
+      "failed_candidates": 0
+    },
+    {
+      "replicate": "rep0",
+      "group_id": "II_shape_a60",
+      "params": [
+        0.404018109579,
+        0.360322385759,
+        2.98,
+        1.1
+      ],
+      "score": 0.02902884205137769,
+      "n": 800,
+      "previous_params": [
+        0.404018109579,
+        0.360322385759,
+        2.98,
+        1.1
+      ],
+      "previous_score": 0.02902884205137769,
+      "original_score": 0.04366857253701919,
+      "radius_only_score": 0.029028851418146075,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.031328581737924036,
+      "coarse_candidates": 836,
+      "full_candidates": 29,
+      "failed_candidates": 0
+    },
+    {
+      "replicate": "rep0",
+      "group_id": "II_shape_a90",
+      "params": [
+        0.0,
+        0.01,
+        2.56,
+        1.1
+      ],
+      "score": 0.10854864042572343,
+      "n": 800,
+      "previous_params": [
+        0.0,
+        0.01,
+        2.56,
+        1.1
+      ],
+      "previous_score": 0.10854864042572343,
+      "original_score": 0.19481882856420668,
+      "radius_only_score": 0.10854864178125238,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.0665372313810293,
+      "coarse_candidates": 834,
+      "full_candidates": 33,
+      "failed_candidates": 0
+    },
+    {
+      "replicate": "rep1",
+      "group_id": "I_reliability",
+      "params": [
+        0.163198847441,
+        0.358524886396,
+        0.822839349974,
+        1.047758278623
+      ],
+      "score": 0.1694316634782838,
+      "n": 1800,
+      "previous_params": [
+        0.207242081692,
+        0.276036854466,
+        1.591766153773,
+        1.261959102005
+      ],
+      "previous_score": 0.17304158931375085,
+      "original_score": 0.205745503584879,
+      "radius_only_score": 0.17823633836203553,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.16574133159264162,
+      "coarse_candidates": 838,
+      "full_candidates": 33,
+      "failed_candidates": 0
+    },
+    {
+      "replicate": "rep1",
+      "group_id": "II_shape_a60",
+      "params": [
+        0.142439859113,
+        0.052418175321,
+        1.222305982075,
+        1.059834351614
+      ],
+      "score": 0.03057773937637225,
+      "n": 800,
+      "previous_params": [
+        0.404018109579,
+        0.360322385759,
+        2.98,
+        1.1
+      ],
+      "previous_score": 0.031665959752596756,
+      "original_score": 0.044757040196877255,
+      "radius_only_score": 0.03166596294459,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.033427642158292345,
+      "coarse_candidates": 838,
+      "full_candidates": 33,
+      "failed_candidates": 0
+    },
+    {
+      "replicate": "rep1",
+      "group_id": "II_shape_a90",
+      "params": [
+        0.001192513065,
+        0.634784580472,
+        2.15093798276,
+        1.141642995681
+      ],
+      "score": 0.1070762038200244,
+      "n": 800,
+      "previous_params": [
+        0.0,
+        0.01,
+        2.56,
+        1.1
+      ],
+      "previous_score": 0.10865200679208244,
+      "original_score": 0.20150858034840044,
+      "radius_only_score": 0.10865200792614996,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.06344563108610783,
+      "coarse_candidates": 836,
+      "full_candidates": 30,
+      "failed_candidates": 0
+    },
+    {
+      "replicate": "rep2",
+      "group_id": "I_reliability",
+      "params": [
+        0.207242081692,
+        0.276036854466,
+        1.591766153773,
+        1.261959102005
+      ],
+      "score": 0.17552797072389728,
+      "n": 1800,
+      "previous_params": [
+        0.207242081692,
+        0.276036854466,
+        1.591766153773,
+        1.261959102005
+      ],
+      "previous_score": 0.17552797072389728,
+      "original_score": 0.21032604734058571,
+      "radius_only_score": 0.18288292113830068,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.16965543885997533,
+      "coarse_candidates": 842,
+      "full_candidates": 36,
+      "failed_candidates": 0
+    },
+    {
+      "replicate": "rep2",
+      "group_id": "II_shape_a60",
+      "params": [
+        0.306852267675,
+        0.221781515304,
+        2.656612219339,
+        1.208287367392
+      ],
+      "score": 0.03190502598193816,
+      "n": 800,
+      "previous_params": [
+        0.404018109579,
+        0.360322385759,
+        2.98,
+        1.1
+      ],
+      "previous_score": 0.03218770056574801,
+      "original_score": 0.04412880092462095,
+      "radius_only_score": 0.03218769790487423,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.03576887325257061,
+      "coarse_candidates": 839,
+      "full_candidates": 35,
+      "failed_candidates": 0
+    },
+    {
+      "replicate": "rep2",
+      "group_id": "II_shape_a90",
+      "params": [
+        0.0,
+        0.01,
+        2.58,
+        1.1
+      ],
+      "score": 0.1197954625568693,
+      "n": 800,
+      "previous_params": [
+        0.0,
+        0.01,
+        2.56,
+        1.1
+      ],
+      "previous_score": 0.11979546327632665,
+      "original_score": 0.2077402281125488,
+      "radius_only_score": 0.1197954647828224,
+      "baseline_failures": {
+        "previous_joint": 0,
+        "original": 0,
+        "radius_only": 0
+      },
+      "saa_score": 0.07481919174912016,
+      "coarse_candidates": 834,
+      "full_candidates": 30,
+      "failed_candidates": 0
+    }
+  ],
+  "objective": "mean population regret within each full calibration replicate/group",
+  "selection_rule": "minimum successful complete-calibration score with 1e-10 lexicographic tie rule; not a global-optimum claim",
+  "calibration_data_sha256": {
+    "rep0": "a6362fcb81f0706aaf0c3c24a0b0ef11bfbfb4d2ca3dfaf24fab7a4bce60ccef",
+    "rep1": "b936a681cb4b9cb9504928173f5bc3a434fb8b7ef7bc94f7a29cc76e1de17872",
+    "rep2": "940c515a8522bb5e16aa19cc832371b349c28ad5230a21dc0f7e998eb561c105"
+  },
+  "groups_sha256": "7ad6727a87ca1721f3d8dc0c4dc262160a454edbacca97480c3d59782b7448c9",
+  "source_hashes": {
+    "r13_diag_search.py": "db4a9d4355822fd52303e62835de46f72416393aa247aed420737d5a238422f1",
+    "r13_tuned_core.py": "64d91c8152b72ac9fef54a9ed80354c667fdd5c0bd1dead02174fadc068d1cb1",
+    "r13_distributions.py": "c1553e1f1bff6e6fb97249ec404eea24d579a9fabc97c582826d4931add3ef3b",
+    "r12_core.py": "bb4df7525e2c78f791e52d727b9831288e959838cd0eb13f2bdc2ade22110663",
+    "supplement_exact_solvers.py": "e5adb184c00a8c656c6b3c7717d2b3209ebc2d6bba0dbe0dd97b132aa99e3704",
+    "hard_intersection_solver.py": "f5d1e3ff332730f41dafaaecab8a933631c9fb545d1ee185e23cf6833c9027df"
+  },
+  "previous_parameters_sha256": "cf9155768c0534a26f8e450e60106bf9713bd922863d1d1908328d85910dd363",
+  "search_manifest_sha256": "a734a8bcfeb2fd04476952855cf3712b6aa07d05bdea4bb3562ca0760a5190bc",
+  "elapsed_seconds": 2145.8841864001006
+}

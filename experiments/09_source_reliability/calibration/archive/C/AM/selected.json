@@ -1,0 +1,35 @@
+{
+  "group_id": "C",
+  "model": "AM",
+  "params": [
+    0.000282126486,
+    0.468710853718
+  ],
+  "score": 0.20335188531803342,
+  "n": 600,
+  "baseline_params": {
+    "original": [
+      0.21,
+      0.75
+    ],
+    "previous_joint": [
+      0.006349417034,
+      0.488729421422
+    ]
+  },
+  "baseline_scores": {
+    "original": 0.2488931746399743,
+    "previous_joint": 0.20404104289111735
+  },
+  "baseline_failures": {
+    "original": 0,
+    "previous_joint": 0
+  },
+  "previous_score": 0.20404104289111735,
+  "original_score": 0.2488931746399743,
+  "pooled_score": null,
+  "saa_score": 0.17351805132919354,
+  "coarse_candidates": 647,
+  "full_candidates": 35,
+  "failed_candidates": 0
+}
